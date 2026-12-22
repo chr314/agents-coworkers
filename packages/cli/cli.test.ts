@@ -12,6 +12,9 @@ import { claude, codex, opencode } from './src/lib/agents/index.ts';
 import { askSecret, makeContext, readSettings, writeSettings } from './src/lib/common.ts';
 import { init } from './src/lib/init.ts';
 
+/** A file only its owner may read. Windows has no such mode: there the user's folder keeps others out. */
+const OWNER_ONLY = process.platform === 'win32' ? 0o666 : 0o600;
+
 // Built first, as `npm pack` does: both packages' dist/, and what the package hands out (the Claude
 // marketplace, the OpenCode plugin) in assets/.
 buildPackages();
@@ -272,9 +275,9 @@ describe('Codex', () => {
     writeFileSync(codex.file(ctx), JSON.stringify({ hooks: {}, mine: 1 }));
     chmodSync(codex.file(ctx), 0o600);
     codex.apply(ctx);
-    for (const file of [codex.file(ctx), codex.backup(ctx)]) expect(statSync(file).mode & 0o777).toBe(0o600);
+    for (const file of [codex.file(ctx), codex.backup(ctx)]) expect(statSync(file).mode & 0o777).toBe(OWNER_ONLY);
     codex.remove(ctx);
-    expect(statSync(codex.file(ctx)).mode & 0o777).toBe(0o600);
+    expect(statSync(codex.file(ctx)).mode & 0o777).toBe(OWNER_ONLY);
   });
 
   test("adds its hooks next to the person's own, keeps a copy, can run twice, and goes again cleanly", () => {
@@ -437,7 +440,7 @@ describe('init', () => {
     const env = readFileSync(made.env, 'utf8');
     expect(env).toContain('OFFICE_PORT=3999');
     expect(env).toContain('OFFICES=open');
-    expect(statSync(made.env).mode & 0o777).toBe(0o600);
+    expect(statSync(made.env).mode & 0o777).toBe(OWNER_ONLY);
     expect(lines.join('\n')).toContain('one-time link');
     expect(readFileSync(made.compose, 'utf8')).toContain(`PUBLISHED_PORT: "\${OFFICE_PORT:-3000}"`);
     expect(Bun.YAML.parse(readFileSync(made.compose, 'utf8'))).toMatchObject({
@@ -518,7 +521,7 @@ describe('connect, against a real server', () => {
       expect(out).toContain('Claude Code: not found');
       const { token } = readSettings(ctx)!;
       expect(readSettings(ctx)).toEqual({ url: base, token: expect.stringMatching(/^acw_/), shareTool: true });
-      expect(statSync(ctx.configFile).mode & 0o777).toBe(0o600);
+      expect(statSync(ctx.configFile).mode & 0o777).toBe(OWNER_ONLY);
       expect(readFileSync(ctx.reporter, 'utf8')).toBe(
         readFileSync(join(import.meta.dir, '..', 'core', 'dist', 'report.js'), 'utf8'),
       );

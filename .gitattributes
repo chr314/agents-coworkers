@@ -1,0 +1,2 @@
+# The same bytes on every system: a test compares the plugin's copy of the core with a fresh build of it.
+* text=auto eol=lf

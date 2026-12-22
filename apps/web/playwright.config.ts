@@ -11,7 +11,11 @@ export default defineConfig({
   testDir: 'e2e',
   fullyParallel: false,
   workers: 1,
-  retries: process.env.CI ? 1 : 0,
+  // The tests are one story on one server, so a second try would start on what the first left behind.
+  retries: 0,
+  // CI draws the office without a graphics card, on few cores: a page can take many seconds to load.
+  timeout: 120_000,
+  expect: { timeout: 20_000 },
   reporter: process.env.CI ? [['list'], ['html', { open: 'never' }]] : 'list',
   use: {
     baseURL: `http://127.0.0.1:${port}`,
