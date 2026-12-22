@@ -15,7 +15,7 @@
     "@hono/bun": "1.0.2",
     "@modelcontextprotocol/server": "2.6.0",
     "drizzle-orm": "0.45.4",
-    "hono": "5.0.3"
+    "hono": "5.0.4"
   },
   "devDependencies": {
     "drizzle-kit": "0.31.11"

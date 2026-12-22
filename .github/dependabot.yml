@@ -19,6 +19,10 @@ updates:
       dependencies:
         patterns: ["*"]
         update-types: [minor, patch]
+    ignore:
+      # @opentui/solid needs solid-js 1.
+      - dependency-name: solid-js
+        update-types: ["version-update:semver-major"]
 
   # Claude Code, for the plugin's checks in CI.
   - package-ecosystem: npm
