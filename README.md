@@ -9,7 +9,10 @@ It only learns that an agent is, say, editing, reading or waiting, plus whatever
 is written in the chat and in requests. The [privacy page](docs/privacy.md) lists
 every field that is sent, and how to check.
 
-<!-- Launch video: drop the mp4 here in GitHub's editor, on a line of its own. -->
+
+https://github.com/user-attachments/assets/178463fe-8e68-4cb9-a13c-849c47cde088
+
+
 
 Every Claude Code, Codex and OpenCode session a teammate runs shows up as a
 little pixel-art character that sits at a desk and visibly thinks, types, reads,
