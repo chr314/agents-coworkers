@@ -1,0 +1,23 @@
+{
+  "name": "@agents-coworkers/server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun --watch src/index.ts",
+    "start": "bun src/index.ts",
+    "typecheck": "tsc -p .",
+    "db:generate": "drizzle-kit generate"
+  },
+  "dependencies": {
+    "@agents-coworkers/core": "workspace:*",
+    "@agents-coworkers/protocol": "workspace:*",
+    "@hono/bun": "1.0.2",
+    "@modelcontextprotocol/server": "2.6.0",
+    "drizzle-orm": "0.45.4",
+    "hono": "5.0.3"
+  },
+  "devDependencies": {
+    "drizzle-kit": "0.31.11"
+  }
+}

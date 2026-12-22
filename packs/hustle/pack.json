@@ -1,0 +1,14 @@
+{
+  "id": "hustle",
+  "name": "Grindset",
+  "about": "Up since four, scaling the coffee break and selling a course about it: the office as a hustle.",
+  "rooms": {
+    "penthouse": "rooms/penthouse.json"
+  },
+  "lines": {
+    "clean": "lines/clean.json",
+    "cheeky": "lines/cheeky.json",
+    "rude": "lines/rude.json"
+  },
+  "furniture": "furniture/furniture.json"
+}

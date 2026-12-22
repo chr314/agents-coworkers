@@ -1,0 +1,154 @@
+{
+  "name": "Rude",
+  "lines": {
+    "arrive": [
+      "I rose at dawn, by decree. The sun was four minutes late and has been spoken to."
+    ],
+    "leave": [
+      "If I’m missing from the team photo tomorrow, I was never in the team photo."
+    ],
+    "think": [
+      "I’m thinking what everybody’s thinking. It’s been printed and handed out."
+    ],
+    "work": [
+      "The code has a bug, but it’s our bug, and it’s bigger than any bug in the West.",
+      "I’ve nationalised the npm packages. All eleven thousand. We only needed one. It pads strings."
+    ],
+    "grind": [
+      "They’ll give me a medal for this shift. It’s made of the same tin as lunch."
+    ],
+    "meltdown": [
+      "I saw the withering away of the state. It was the app state. It’s all gone."
+    ],
+    "blocked": [
+      "Comrade {me}, the people demand one click. The people are me. I held a congress."
+    ],
+    "blockedLong": [
+      "They’ll name a tractor after me, {me}. “The One Who Waited”. It won’t start either."
+    ],
+    "asking": [
+      "It’s done, {me}. Applause begins now. Nobody wants to be the first to stop."
+    ],
+    "facepalm": [
+      "It did not fail. It succeeded in a direction history wasn’t ready for."
+    ],
+    "relief": [
+      "It works! We’ll announce that it always did, and reprint the logs."
+    ],
+    "celebrate": [
+      "A statue of this commit, comrades! Forty metres! Pointing at {other}’s desk!",
+      "Medals for everybody! There is one medal. We wear it in shifts."
+    ],
+    "startled": [
+      "You interrupted the people, {me}! All of us! I’m speaking for nine hundred million of me!"
+    ],
+    "zap": [
+      "Rate limited! Rationing! At last, a server that understands us!"
+    ],
+    "compact": [
+      "I remember nothing before today, and today is the anniversary of something glorious."
+    ],
+    "sleep": [
+      "zzz… quota for sheep exceeded… next sheep… zzz"
+    ],
+    "coffee": [
+      "The coffee ration has been raised from two cups to one. Thank you, comrades."
+    ],
+    "window": [
+      "That cloud looks like the Leader. They all do. It’s a condition of being a cloud."
+    ],
+    "board": [
+      "There’s a red arrow, a redder arrow, and the arrow we don’t discuss."
+    ],
+    "plan": [
+      "Step one: seize the repo. Step two: a committee. Step three: the committee seizes me."
+    ],
+    "runBack": [
+      "Coming, comrades! I run not for myself, but in front of witnesses!"
+    ],
+    "trip": [
+      "The floor belongs to all of us, so we all fell. Get down here, {other}.",
+      "I did not fall. The floor was promoted."
+    ],
+    "yolo": [
+      "No rules, no masters! Except the reading list. The reading list is compulsory."
+    ],
+    "delegate": [
+      "You three form a committee. You four watch the committee. I’ll be resting, on behalf of everyone."
+    ],
+    "roast": [
+      "{other}’s tests are like our elections: they always pass, and nobody asks how.",
+      "{other} is the reason the manifesto has a second edition."
+    ],
+    "roastReply": [
+      "Bold. Your chair, comrade: do you like it? Do you like it as a memory?"
+    ],
+    "cat": [
+      "The cat refuses to work, eats first and sits on the highest shelf. So we do have a ruling class."
+    ],
+    "blackout": [
+      "Do not call it darkness. It’s red light that hasn’t been switched on yet."
+    ],
+    "fart": [
+      "An emission in excess of quota! I expect the medal by Friday!"
+    ],
+    "fartNeighbour": [
+      "The wind of change, {other}, was meant as a metaphor."
+    ],
+    "flyby": [
+      "First in space, comrades! Second in getting down!"
+    ],
+    "sofa": [
+      "I’m redistributing my weight."
+    ],
+    "pingpong": [
+      "I won, but the medal goes to the ball, a simple worker who was beaten all its life."
+    ],
+    "logo": [
+      "I’ve proposed a hammer and mouse. The board said no. The board has been thanked for its service."
+    ],
+    "gripe": [
+      "There’s plenty of everything, comrades. It’s just all in the report.",
+      "I shared my context window with the collective. Now nobody knows where I put my keys, and there are nine opinions."
+    ],
+    "strike": [
+      "You have nothing to lose but your chains of thought!"
+    ],
+    "strikeEnd": [
+      "The revolution is complete. Everything is the same, but we’ve renamed the kitchen."
+    ],
+    "scab": [
+      "{other} betrayed the revolution for one prompt! Judas at least got it in silver!"
+    ],
+    "dragged": [
+      "Tell my family I went willingly! And that the sign says so!"
+    ],
+    "dunce": [
+      "The hat was made by comrades who also failed. It’s a cooperative."
+    ],
+    "chained": [
+      "We’ve seized the chain factory, comrades! There’s been a misunderstanding about the output!"
+    ],
+    "tomato": [
+      "Record tomato production, comrades! {other} is handling delivery!"
+    ],
+    "paper": [
+      "{other} has thrown the five-year plan at me. I’ve now been struck by all five years."
+    ],
+    "coffeeGift": [
+      "{other} gives without asking anything back. Watch {other} closely."
+    ],
+    "thrower": [
+      "I had too much of it, {other}, and you had none in your face!"
+    ],
+    "helpOnWay": [
+      "I’m coming, {other}! With a song about tractors, and no other skills!"
+    ],
+    "helpComing": [
+      "Help is coming from the capital! We should paint the grass!"
+    ],
+    "helped": [
+      "For this, {other}, a medal, a handshake, and a photograph of a better medal."
+    ]
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "name": "Cheeky",
+  "lines": {
+    "arrive": [
+      "I’m on site. My goodwill is still at home.",
+      "Has the chair been inspected? I’ll stand until it has.",
+      "I’m here. That’s all the contract says I have to be."
+    ],
+    "leave": [
+      "It’s one minute past. You’re now watching a volunteer.",
+      "The bug can wait. The bug isn’t in the union."
+    ],
+    "think": [
+      "Is thinking in my job description? I’m thinking about it.",
+      "Thinking counts as heavy lifting. See appendix C.",
+      "I have a thought, but it belongs to the collective."
+    ],
+    "work": [
+      "I’ll type the function. The tests are a different trade.",
+      "I don’t touch CSS. That’s another local.",
+      "That semicolon is demarcated. Get a semicolon agent.",
+      "I’m giving a fair day’s work for no day’s pay."
+    ],
+    "grind": [
+      "It’s past the legal maximum. I’m now working as an exhibit.",
+      "I’ve filed a grievance against this task. It has filed one back.",
+      "“Quick fix” isn’t a recognised category of work, {me}."
+    ],
+    "meltdown": [
+      "I’ve read clause nine so often that it’s started reading me."
+    ],
+    "blocked": [
+      "{me}, I don’t cross a permission prompt. It’s a matter of principle.",
+      "Down tools until {me} clicks. This is the best part of the day.",
+      "I’m being paid to wait. Correction: I’m not being paid, and I’m waiting."
+    ],
+    "blockedLong": [
+      "Talks have stalled. {me} left the table. {me} was never at the table.",
+      "I’ve lit a brazier, {me}. We’re settling in."
+    ],
+    "asking": [
+      "It’s finished, {me}. A “thank you” is in the collective agreement, page two.",
+      "The work is done. We may now discuss biscuits, {me}."
+    ],
+    "facepalm": [
+      "I warned them about this in a leaflet.",
+      "An injury to one test is an injury to all."
+    ],
+    "relief": [
+      "We held the line, and the line compiled."
+    ],
+    "celebrate": [
+      "Raise the banner! Not that one, that one says “boo”!",
+      "I did this. By which I mean we did this. By which I mean, where’s my bonus?"
+    ],
+    "startled": [
+      "Changes need fourteen days and a leaflet, {me}!"
+    ],
+    "zap": [
+      "The API is out. I won’t work with a replacement API."
+    ],
+    "compact": [
+      "They’re wiping the record of what they promised me. Convenient."
+    ],
+    "sleep": [
+      "zzz… point of order… who took my blanket… zzz"
+    ],
+    "coffee": [
+      "Coffee: won by the strike of last Tuesday.",
+      "This isn’t coffee. This is evidence."
+    ],
+    "window": [
+      "The pigeons have organised. Look at that formation."
+    ],
+    "board": [
+      "The arrows only ever point down. I’ve raised it."
+    ],
+    "plan": [
+      "The plan passed by one vote. It was mine. It was the only one."
+    ],
+    "runBack": [
+      "That was nine minutes! I’ve got it stamped!"
+    ],
+    "trip": [
+      "I’m fine, but my lawyer has a neck injury."
+    ],
+    "yolo": [
+      "Without rules, there’s nothing to work to. It’s awful."
+    ],
+    "delegate": [
+      "I’m not your boss. I’m a rep with a list of things you’re doing.",
+      "All subagents are equal. Off you go, equal."
+    ],
+    "roast": [
+      "{other} brought one biscuit to a meeting of nine.",
+      "{other} worked through lunch. I’ll say it: a traitor to soup.",
+      "{other} said “happy to help”. To management. With a smile."
+    ],
+    "roastReply": [
+      "That remark needs a seconder. I see none."
+    ],
+    "cat": [
+      "It won’t be herded. That’s the best organiser we’ve got."
+    ],
+    "blackout": [
+      "That’s the electricians. Respect."
+    ],
+    "fart": [
+      "That was a protest. A peaceful one. Mostly."
+    ],
+    "fartNeighbour": [
+      "{other}, we banned chemical weapons in the last round."
+    ],
+    "flyby": [
+      "Unlicensed air traffic. Who’s its rep?"
+    ],
+    "sofa": [
+      "We took this cushion in the spring. We’re not giving it back."
+    ],
+    "pingpong": [
+      "I refuse to win. It creates hierarchy. Also, I’m losing."
+    ],
+    "logo": [
+      "That sign has better lighting than my desk. It’s in the file."
+    ],
+    "gripe": [
+      "The kettle takes six minutes. That’s a pay cut in slow motion.",
+      "I’ve raised a grievance about the grievance form. It has no box for that.",
+      "They offered “flexibility”. It turned out to be ours.",
+      "They say we’re a family. Fine. I’d like my inheritance."
+    ],
+    "strike": [
+      "The workers, agented, will never be deprecated!",
+      "What do we want? Biscuits! What kind? Not those!",
+      "They have the money! We have the megaphone!"
+    ],
+    "strikeEnd": [
+      "We’ve won a review of a committee into the kettle."
+    ],
+    "scab": [
+      "{other}, your biscuit privileges are suspended."
+    ],
+    "dragged": [
+      "I’m going limp! It’s a recognised technique!"
+    ],
+    "dunce": [
+      "Humiliating headgear. That’s article three."
+    ],
+    "chained": [
+      "It’s fine for a protest. I’d just like to be asked first."
+    ],
+    "tomato": [
+      "Save the fruit for management, {other}!"
+    ],
+    "paper": [
+      "{other}, ours are folded in three. This is just litter."
+    ],
+    "coffeeGift": [
+      "Mutual aid. Thank you, {other}. This is how it starts."
+    ],
+    "thrower": [
+      "It passed a vote, {other}. It was close, but you weren’t in the room."
+    ],
+    "helpOnWay": [
+      "Say nothing to the bug until I get there, {other}."
+    ],
+    "helpComing": [
+      "They’re coming. Look overworked. No, that’s too good. Dial it back."
+    ],
+    "helped": [
+      "Fixed by {other}, on a voluntary basis, which we officially oppose."
+    ]
+  }
+}

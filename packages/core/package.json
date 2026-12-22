@@ -1,0 +1,38 @@
+{
+  "name": "@agents-coworkers/core",
+  "version": "0.1.0",
+  "description": "What every agents-coworkers integration shares, with no dependencies: the status events and the adapters that make them from Claude Code, Codex and OpenCode, the hook entry point, and the office chat client.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chr314/agents-coworkers.git",
+    "directory": "packages/core"
+  },
+  "homepage": "https://github.com/chr314/agents-coworkers#readme",
+  "exports": {
+    "./package.json": "./package.json",
+    "./*": {
+      "source": "./src/*.ts",
+      "bun": "./src/*.ts",
+      "types": "./dist/*.d.ts",
+      "default": "./dist/*.js"
+    }
+  },
+  "files": [
+    "src/",
+    "dist/",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "rm -rf dist && tsc -p tsconfig.build.json",
+    "prepack": "npm run build",
+    "typecheck": "tsc -p ."
+  },
+  "devDependencies": {
+    "@agents-coworkers/protocol": "workspace:*"
+  }
+}

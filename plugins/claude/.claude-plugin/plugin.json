@@ -1,0 +1,21 @@
+{
+  "name": "agents-coworkers",
+  "version": "0.1.0",
+  "description": "Shows your Claude Code sessions as characters on the office display, and adds a team chat pane (/office) and a link to watch the office in your browser (/office open). Status events carry only coarse status (thinking, editing, waiting...), never project names, prompts, commands or files; the chat sends only what you type into it.",
+  "homepage": "https://github.com/chr314/agents-coworkers",
+  "repository": "https://github.com/chr314/agents-coworkers",
+  "userConfig": {
+    "server_url": {
+      "type": "string",
+      "title": "Server URL",
+      "description": "Base URL of your team's agents-coworkers server, e.g. https://office.example.com"
+    },
+    "token": {
+      "type": "string",
+      "title": "Personal token",
+      "description": "Your personal token (starts with acw_). npx agents-coworkers connect sets it for you.",
+      "sensitive": true
+    }
+  },
+  "types": "./types/index.d.ts"
+}

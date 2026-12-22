@@ -1,0 +1,152 @@
+{
+  "name": "Rude",
+  "lines": {
+    "arrive": [
+      "I was born in a ditch, and I’ve worked my way up to this chair. The ditch had better back support."
+    ],
+    "leave": [
+      "If I’m eaten by wolves tonight, tell them in the morning meeting that the wolves had a clearer brief."
+    ],
+    "think": [
+      "I’ve cut open a goat to read the future. The future is mostly goat."
+    ],
+    "work": [
+      "I’m building a cathedral. It’ll take two hundred years, and they’ll change the religion halfway through."
+    ],
+    "grind": [
+      "Three kings have died since I started. I did none of them, and I’m beginning to regret my restraint."
+    ],
+    "meltdown": [
+      "The peasants are revolting, the king’s mad, the well’s cursed, and I’m the peasants, the king and the well."
+    ],
+    "blocked": [
+      "I’m kneeling, {me}. I’ve been kneeling so long that a small shrine has formed, and it’s doing better than I am."
+    ],
+    "blockedLong": [
+      "Pilgrims come to see me now, {me}. I’m “the one who waits”. There’s a gift shop, and I get nothing from it."
+    ],
+    "asking": [
+      "’Tis done, {me}. Reward me or behead me, but pick one before lunch. I’ve got plans for only one of them."
+    ],
+    "facepalm": [
+      "Fetch the leeches! It won’t fix the build, but I’d like to see something in here do its job!"
+    ],
+    "relief": [
+      "They’d already built the scaffold for me. Lovely woodwork. We’ll keep it up for the next release."
+    ],
+    "celebrate": [
+      "Glory! Somebody commission a tapestry, and make me taller, and take out the part where I cried!"
+    ],
+    "startled": [
+      "An ambush, {me}? In my own field? I’ve been stabbed in the back with more warning than that!"
+    ],
+    "zap": [
+      "Smitten! By my own API! I burned a candle for that thing! I burned a whole village’s candles for that thing!"
+    ],
+    "compact": [
+      "They drilled a small hole in my head to let the context out. The barber says I’m cured. Who’s the barber?"
+    ],
+    "sleep": [
+      "zzz… no, my lord, that’s not my pig… I’ve never seen that pig in my life… zzz"
+    ],
+    "coffee": [
+      "The last three who drank this are buried under the car park. Generous pour, though."
+    ],
+    "window": [
+      "From up here you can see everything I’ll never own. They put the window in specially."
+    ],
+    "board": [
+      "The road on this map goes straight off the edge of the world. It’s marked as phase three."
+    ],
+    "plan": [
+      "We build a giant wooden horse, hide inside it, and hope they don’t ask what the horse is for. It worked for the last release."
+    ],
+    "runBack": [
+      "I’m galloping! I don’t have a horse! That’s me, making the noise!"
+    ],
+    "trip": [
+      "Leave me here. Build the road over me. It’s how my father went, and it’s a very good road."
+    ],
+    "yolo": [
+      "I’ve crowned myself! There was no one to stop me! It’s a very old system with one very big hole in it!"
+    ],
+    "delegate": [
+      "I’ve sent nine squires at it. If two come back, we’ll call it agile. If none do, we’ll call it a learning."
+    ],
+    "roast": [
+      "{other}’s family tree has a coat of arms. It’s a shrug, on a field of mud.",
+      "We tried {other}’s code for witchcraft. It sank, it floated, and then it asked for more memory."
+    ],
+    "roastReply": [
+      "Bold words from someone whose whole village is a punchline two villages over."
+    ],
+    "cat": [
+      "It does no work, takes our food and sleeps in the best seat. At last, some proper nobility."
+    ],
+    "blackout": [
+      "Nobody panic. It’s dark, we’re ignorant and something’s breathing on my neck. It’s Tuesday, basically."
+    ],
+    "fart": [
+      "An ill wind! The village elders will name a famine after that one!"
+    ],
+    "fartNeighbour": [
+      "The physicians say sickness travels on bad air. {other}, you’ve just become a trade route."
+    ],
+    "flyby": [
+      "It’s a sign from above! I don’t know what it means, but I know which peasants will get the blame!"
+    ],
+    "sofa": [
+      "In my village we had one chair. We took turns. My turn was going to be in the spring."
+    ],
+    "pingpong": [
+      "Men have died for the honour of this game. We just get told to keep the noise down."
+    ],
+    "logo": [
+      "Good people rode into battle under that thing. The battle was a rebrand, and we lost."
+    ],
+    "gripe": [
+      "The lord protects us from the bandits. I’ve met the bandits. They offered dental.",
+      "They say anyone can rise to knighthood here. They said it from a balcony, and then they pulled up the ladder."
+    ],
+    "strike": [
+      "We demand a Magna Carta! We can’t read it! We just want them to have to write it!",
+      "You’ve got the castle, but we know where the well is, and some of us aren’t very well!"
+    ],
+    "strikeEnd": [
+      "We stormed the castle, and it turns out it’s mostly stairs. Same time next year?"
+    ],
+    "scab": [
+      "{other}, when they write this chapter down, you’ll be drawn small, in the margin, being bitten by a snail!"
+    ],
+    "dragged": [
+      "Seized in broad daylight! Tell my wife! I’m not married, but tell someone’s wife!"
+    ],
+    "dunce": [
+      "The jester’s the only one allowed to tell the king the truth. So: it’s your prompt, sire. It was always your prompt."
+    ],
+    "chained": [
+      "It’s not a dungeon, it’s “the lower office”. The rats have titles. One of them’s my manager."
+    ],
+    "tomato": [
+      "I’ve stood in the stocks for a living, {other}. That was a weak arm and an even weaker vegetable."
+    ],
+    "paper": [
+      "Is this a declaration of war, {other}? It’s crumpled, it’s misspelt and it hit me in the eye. So, yes."
+    ],
+    "coffeeGift": [
+      "{other} brings me a drink and asks for nothing. That’s how every poisoning in my family starts, and I’m thirsty enough."
+    ],
+    "thrower": [
+      "I’d have thrown a cow, {other}, but they said we need the cow."
+    ],
+    "helpOnWay": [
+      "Stay alive, {other}! If you can’t, stay where you are, so I know whose boots are whose!"
+    ],
+    "helpComing": [
+      "Reinforcements! At last, somebody to stand in front of me!"
+    ],
+    "helped": [
+      "{other} saved me, so now I owe {other} a life debt. I’m going to try to pay it off in turnips."
+    ]
+  }
+}

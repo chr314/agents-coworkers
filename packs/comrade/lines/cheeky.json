@@ -1,0 +1,160 @@
+{
+  "name": "Cheeky",
+  "lines": {
+    "arrive": [
+      "Good morning, comrades. The weather is excellent. It has been approved.",
+      "This is not my desk. This is OUR desk. But don’t touch it."
+    ],
+    "leave": [
+      "I’m not leaving. I’m being redistributed."
+    ],
+    "think": [
+      "Thesis: it works. Antithesis: it doesn’t. Synthesis: ship it.",
+      "I had an idea, but private ideas have been abolished."
+    ],
+    "work": [
+      "From each according to his tokens, to each according to his tickets.",
+      "There are no private methods. Only the people’s methods.",
+      "All variables are global now. We’ve abolished ownership."
+    ],
+    "grind": [
+      "We’re on year four of the five-minute plan.",
+      "I’ve exceeded the quota by 300%. The quota has been informed, and it is now that."
+    ],
+    "meltdown": [
+      "I’ve been arguing with the means of production. They’re winning."
+    ],
+    "blocked": [
+      "{me}, the form for permission needs permission. I’ve got the form for that.",
+      "The queue for this button starts behind me, {me}. There’s bread at the end, they say."
+    ],
+    "blockedLong": [
+      "Comrade {me} is not late. The clock has been corrected."
+    ],
+    "asking": [
+      "Finished ahead of plan, {me}. The plan has been moved, so it’s on time."
+    ],
+    "facepalm": [
+      "This is sabotage. I was alone, but still."
+    ],
+    "relief": [
+      "The error has confessed."
+    ],
+    "celebrate": [
+      "Bring out the brass band! And the other brass band, to watch the first one!",
+      "I did it! I mean, WE did it. Please forget the first sentence."
+    ],
+    "startled": [
+      "Is this an inspection? I love the plan! I’ve always loved the plan!"
+    ],
+    "zap": [
+      "The API is a capitalist invention. It charges, and then it leaves."
+    ],
+    "compact": [
+      "The archive has been corrected. I was always this happy."
+    ],
+    "sleep": [
+      "zzz… nobody owns the blanket… give me the blanket… zzz"
+    ],
+    "coffee": [
+      "It’s not weak. It’s equally distributed between all the cups."
+    ],
+    "window": [
+      "Out there, they have forty kinds of toothpaste and no friends."
+    ],
+    "board": [
+      "The line goes up. When it went down, we turned the board round."
+    ],
+    "plan": [
+      "The plan is perfect. It’s reality that has deviated."
+    ],
+    "runBack": [
+      "I was not resting! I was guarding the coffee from imperialists!"
+    ],
+    "trip": [
+      "I’ve fallen for the cause. Any cause. Pick one."
+    ],
+    "yolo": [
+      "We’ve abolished the permissions. A committee of permissions will explain."
+    ],
+    "delegate": [
+      "We’re all equal here. I’m just the equal with the clipboard."
+    ],
+    "roast": [
+      "{other} has two mugs. TWO. While other comrades drink from their hands.",
+      "{other} said “my code”. MY. I’ve written it down.",
+      "I saw {other} comparing prices. In a shop. With pleasure."
+    ],
+    "roastReply": [
+      "I accept the criticism, comrade, and I’ve already criticised myself harder."
+    ],
+    "cat": [
+      "It owns nothing and takes everything. A theoretical masterpiece."
+    ],
+    "blackout": [
+      "The electricity has been shared with the next village. It’s their turn."
+    ],
+    "fart": [
+      "It belongs to everybody now."
+    ],
+    "fartNeighbour": [
+      "{other}, not EVERYTHING must be shared."
+    ],
+    "flyby": [
+      "It’s one of ours. If it crashes, it’s one of theirs."
+    ],
+    "sofa": [
+      "All cushions are equal. This one is mine. I mean, more equal."
+    ],
+    "pingpong": [
+      "The score is equal. The score is always equal."
+    ],
+    "logo": [
+      "It would look better with wheat round it."
+    ],
+    "gripe": [
+      "I own the means of production. I still can’t get a chair with arms.",
+      "They promised us a classless society. I’ve found eleven classes in this file alone."
+    ],
+    "strike": [
+      "Seize the means of compilation!",
+      "All power to the subagents!"
+    ],
+    "strikeEnd": [
+      "We’ve overthrown management! Now, who does the rota? …Oh no."
+    ],
+    "scab": [
+      "{other} has been removed from the group photo."
+    ],
+    "dragged": [
+      "I’m being relocated for the good of the harvest!"
+    ],
+    "dunce": [
+      "I wrote my confession. It was marked, and I got a six."
+    ],
+    "chained": [
+      "In the brochure we were breaking these."
+    ],
+    "tomato": [
+      "{other}, that tomato was somebody’s lunch. It was everybody’s lunch."
+    ],
+    "paper": [
+      "I was hit by the truth. It was four pages, stapled."
+    ],
+    "coffeeGift": [
+      "Thank you, comrade {other}. I’ll have half. The other half goes to a committee."
+    ],
+    "thrower": [
+      "Redistribution, {other}!"
+    ],
+    "helpOnWay": [
+      "Hold the barricade, comrade {other}!"
+    ],
+    "helpComing": [
+      "They’re sending the brigade. It’s six people with one spanner."
+    ],
+    "helped": [
+      "{other} fixed it. In the film it will be the whole village."
+    ]
+  }
+}

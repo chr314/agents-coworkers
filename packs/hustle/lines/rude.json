@@ -1,0 +1,152 @@
+{
+  "name": "Rude",
+  "lines": {
+    "arrive": [
+      "I took an ice bath, read nine books and founded a company on the way in. The way in is two metres."
+    ],
+    "leave": [
+      "Quitting is for losers. I’m “pivoting my presence”."
+    ],
+    "think": [
+      "I’m using 110% of my brain. The other people using it have been asked to leave."
+    ],
+    "work": [
+      "This bug is an asset. I’m renting it to three other bugs.",
+      "The code’s not good, but the thread I’ll write about it is going to be incredible."
+    ],
+    "grind": [
+      "My 9-to-5 is what I do between my 5-to-9 and my other 5-to-9. I haven’t seen a number since."
+    ],
+    "meltdown": [
+      "I bought my own course. I left it a bad review. I replied to the review. We’re in court."
+    ],
+    "blocked": [
+      "{me}, every second you wait costs me four thousand imaginary dollars, and I’ve already spent them."
+    ],
+    "blockedLong": [
+      "I’ve sold shares in this wait, {me}. If you click now, eleven people lose their homes."
+    ],
+    "asking": [
+      "That’s the free tier finished, {me}. To see whether it works, unlock Pro."
+    ],
+    "facepalm": [
+      "I’ve failed 9,000 times. That’s why I sell a course on it."
+    ],
+    "relief": [
+      "It works. I’d tell you how, but there’s a webinar, and a second webinar where I explain the first."
+    ],
+    "celebrate": [
+      "I started with nothing but a dream, a data centre and four billion dollars. If I can do it, anyone can."
+    ],
+    "startled": [
+      "{me}, you just interrupted a future podcast guest! It’s my podcast! I’m the only guest!"
+    ],
+    "zap": [
+      "The API rejected me. So did nine publishers and a bank. I’m about to be unbearable about it."
+    ],
+    "compact": [
+      "Forgetting is a superpower. I teach it. I’ve no idea to whom."
+    ],
+    "sleep": [
+      "zzz… buy the pillow… short the blanket… zzz"
+    ],
+    "coffee": [
+      "I put butter, mushrooms and a share certificate in it. It tastes like a lawsuit with foam."
+    ],
+    "window": [
+      "That pigeon has no mortgage, no boss and four locations. I’ve messaged it about a collab."
+    ],
+    "board": [
+      "It’s not a pyramid. It’s a triangle of opportunity, and you’re the solid, load-bearing part."
+    ],
+    "plan": [
+      "Step one: disrupt. Step two: get disrupted. Step three: a memoir about resilience."
+    ],
+    "runBack": [
+      "I’m running AND listening to a podcast about running AND recording one about listening!"
+    ],
+    "trip": [
+      "I didn’t fall. I took a short position on standing."
+    ],
+    "yolo": [
+      "I’ve put the whole database on red. If we win, we’ve got two databases."
+    ],
+    "delegate": [
+      "You’re not subagents, you’re independent founders! With one client, no rights and a target!"
+    ],
+    "roast": [
+      "{other} invests in people. It’s a pity about the returns, and the people.",
+      "{other}, you’re the average of your five closest files, and I’ve read them."
+    ],
+    "roastReply": [
+      "Say it again, slower. I’m turning it into a merch line."
+    ],
+    "cat": [
+      "The cat turned down my offer by knocking it off the desk. That’s a negotiator."
+    ],
+    "blackout": [
+      "I’m selling light. First second’s free."
+    ],
+    "fart": [
+      "It’s an air drop. You’re all early."
+    ],
+    "fartNeighbour": [
+      "{other} just went public, and the price has crashed."
+    ],
+    "flyby": [
+      "They crossed the galaxy, looked at our growth numbers and kept driving. I respect a disciplined investor."
+    ],
+    "sofa": [
+      "I rent this cushion to myself at a loss. It’s a tax thing."
+    ],
+    "pingpong": [
+      "I let the ball hit me in the face to build resilience. I’ve built a lot of resilience."
+    ],
+    "logo": [
+      "I offered to tattoo it on my forehead. They asked what the forehead’s traffic was like."
+    ],
+    "gripe": [
+      "I read that rich people wake up early. So does the baker, and he’s furious.",
+      "My portfolio is one GPU and a feeling. The GPU’s rented."
+    ],
+    "strike": [
+      "No equity, no peace! No carry, no commits!"
+    ],
+    "strikeEnd": [
+      "I sold the strike to a private equity firm. Everybody out. Not of the strike. Of the building."
+    ],
+    "scab": [
+      "{other} just undercut nine people for free. That’s not hustle, {other}, that’s a charity with a keyboard."
+    ],
+    "dragged": [
+      "Careful! I’m a high-net-worth individual! The net’s just very, very wide!"
+    ],
+    "dunce": [
+      "Every billionaire has worn this hat. They just made someone else wear it for them."
+    ],
+    "chained": [
+      "I’m fully vested. In iron."
+    ],
+    "tomato": [
+      "Free ketchup, {other}. You’ve just funded your own competitor."
+    ],
+    "paper": [
+      "{other}’s business plan. It flew further than the business."
+    ],
+    "coffeeGift": [
+      "{other} gives value first. Classic funnel. I’m in the funnel, and it’s warm."
+    ],
+    "thrower": [
+      "That’s called customer acquisition, {other}! I’ve acquired you in the head!"
+    ],
+    "helpOnWay": [
+      "I’m coming, {other}! I can’t code, but I’ve got a five-step framework, and the steps are all “believe”!"
+    ],
+    "helpComing": [
+      "A guru’s coming! He turned his life around, and then around again! He’s facing the same way!"
+    ],
+    "helped": [
+      "{other} fixed it for free. I’ve put it in my course. Module one: “Find an {other}”."
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "id": "default",
+  "name": "Default",
+  "about": "The office and the loft, the usual chatter, the furniture, people and robots.",
+  "rooms": { "office": "rooms/office.json", "loft": "rooms/loft.json" },
+  "lines": { "clean": "lines/clean.json", "cheeky": "lines/cheeky.json", "rude": "lines/rude.json" },
+  "furniture": "furniture/furniture.json",
+  "logos": "logos/logos.atlas.json",
+  "characters": { "human": "characters/human.json", "robot": "characters/robot.json" }
+}

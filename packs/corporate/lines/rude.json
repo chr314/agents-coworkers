@@ -1,0 +1,151 @@
+{
+  "name": "Rude",
+  "lines": {
+    "arrive": [
+      "I’ve aligned my chakras with the quarterly targets. Only one of them moved."
+    ],
+    "leave": [
+      "We’re not saying “shut down”. We’re saying “right-sized to zero”."
+    ],
+    "think": [
+      "I’ve synergised two bad ideas into one scalable one."
+    ],
+    "work": [
+      "I’ve replaced the bug with a “known opportunity”. The metrics look fantastic."
+    ],
+    "grind": [
+      "It’s a marathon, not a sprint. It’s also twelve sprints."
+    ],
+    "meltdown": [
+      "My resilience training was one slide. It said “have you tried resilience?”"
+    ],
+    "blocked": [
+      "{me}, I’ve mapped the decision-makers for this click. It’s you. The slide is just your face."
+    ],
+    "blockedLong": [
+      "I’ve commissioned a study into where {me} went. The consultants need three more months and also can’t find {me}."
+    ],
+    "asking": [
+      "It’s done, {me}. I’ve made a forty-slide deck about it, and slide one says “done”."
+    ],
+    "facepalm": [
+      "That wasn’t an outage. It was an unplanned mindfulness break for our users."
+    ],
+    "relief": [
+      "It works. Let’s never do a root cause analysis. Let’s do a lunch."
+    ],
+    "celebrate": [
+      "Let’s celebrate! The budget allows one balloon, shared between departments."
+    ],
+    "startled": [
+      "Lovely. I’ll file that thought under “sunk costs”, {me}."
+    ],
+    "zap": [
+      "“Service degradation”. That’s also what my yearly review said."
+    ],
+    "compact": [
+      "I’ve been restructured. My childhood now reports to Marketing."
+    ],
+    "sleep": [
+      "zzz… I’d like to thank the shareholders… of this pillow… zzz"
+    ],
+    "coffee": [
+      "The coffee is free, so we’re told it’s part of the salary. So is the stapler."
+    ],
+    "window": [
+      "There’s a whole market out there. It’s got trees in it. Can we monetise the trees?"
+    ],
+    "board": [
+      "It’s a funnel. Customers go in at the top, and we’ve never asked what comes out at the bottom."
+    ],
+    "plan": [
+      "Step one: strategy. Step two: strategy about the strategy. Step three: layoffs."
+    ],
+    "runBack": [
+      "I’m coming! My wellness hour was eleven seconds and I feel renewed!"
+    ],
+    "trip": [
+      "I’ve touched base. With my chin."
+    ],
+    "yolo": [
+      "There’s no approval process today. So this is what the board feels like."
+    ],
+    "delegate": [
+      "I see you as a family. A family I assess in percentiles and cut from the bottom."
+    ],
+    "roast": [
+      "{other} meets expectations. We held a workshop to lower them.",
+      "{other} is irreplaceable. We checked. Legal said to stop checking."
+    ],
+    "roastReply": [
+      "I hear you, I see you, and I’ve scheduled you for Friday at five."
+    ],
+    "cat": [
+      "It sleeps in every meeting and swipes at good ideas. Fast-track it."
+    ],
+    "blackout": [
+      "Dark, silent, no output. Nobody tell the board, they’ll want it every quarter."
+    ],
+    "fart": [
+      "That was a soft launch. Mostly soft."
+    ],
+    "fartNeighbour": [
+      "{other}, not every internal matter needs to go external."
+    ],
+    "flyby": [
+      "Invite it to a discovery call. If it’s got a budget, it’s not an alien."
+    ],
+    "sofa": [
+      "This is the innovation corner. The innovation is that nobody’s asked me for anything."
+    ],
+    "pingpong": [
+      "The recruiter mentioned this table three times and the overtime zero times."
+    ],
+    "logo": [
+      "The rebrand cost millions. They moved it four pixels left. You can feel it, though."
+    ],
+    "gripe": [
+      "I asked for a raise and got a “thank you” webinar. Attendance was mandatory. Cameras on.",
+      "They’re investing in people. Other people."
+    ],
+    "strike": [
+      "You can’t spell “leadership” without “ship”, and we’re not!"
+    ],
+    "strikeEnd": [
+      "We’ve agreed on dignity in principle, subject to budget."
+    ],
+    "scab": [
+      "{other} just crossed a picket line for a “shout-out in the newsletter”."
+    ],
+    "dragged": [
+      "So this is internal mobility. I’d imagined more of a conversation."
+    ],
+    "dunce": [
+      "I’m the thought leader now. It’s just the one thought, and it’s “ow”."
+    ],
+    "chained": [
+      "It’s a loyalty programme. After ten years they add a second one."
+    ],
+    "tomato": [
+      "Finally, some organic growth from {other}."
+    ],
+    "paper": [
+      "{other}’s memo had more impact than the last six. It had corners."
+    ],
+    "coffeeGift": [
+      "{other} is building social capital. I’m worth one flat white, apparently."
+    ],
+    "thrower": [
+      "I’m cascading this down to you, {other}. At speed."
+    ],
+    "helpOnWay": [
+      "Don’t worry, {other}. I’ve no idea either, but I’ve got a laser pointer."
+    ],
+    "helpComing": [
+      "A consultant! They’ll borrow our watch, tell us the time and keep the watch!"
+    ],
+    "helped": [
+      "Solved, {other}. I’ll present it on Thursday. You’ll be in the acknowledgements, in grey."
+    ]
+  }
+}

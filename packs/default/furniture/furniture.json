@@ -1,0 +1,550 @@
+{
+  "atlas": "furniture.atlas.json",
+  "kinds": {
+    "door": {
+      "layer": "wall",
+      "size": {
+        "w": 28,
+        "h": 43
+      },
+      "art": [
+        {
+          "f": "door-1",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "f": "door-2",
+          "x": -2,
+          "y": {"floor":0}
+        }
+      ],
+      "spots": [
+        {
+          "role": "door",
+          "x": 14,
+          "y": 4,
+          "from": "floor"
+        }
+      ]
+    },
+    "window": {
+      "layer": "wall",
+      "size": {
+        "w": 80,
+        "h": 34
+      },
+      "resizable": {
+        "w": {
+          "min": 4,
+          "max": 960
+        },
+        "h": {
+          "min": 4,
+          "max": 540
+        }
+      },
+      "art": [
+        {
+          "f": "window-1",
+          "x": -2,
+          "y": -2,
+          "w": [4,1],
+          "h": [4,1]
+        },
+        {
+          "f": "window-2",
+          "x": -3,
+          "y": [2,1],
+          "w": [6,1],
+          "h": 2
+        }
+      ],
+      "spots": [
+        {
+          "role": "window",
+          "x": 20,
+          "y": 6,
+          "from": "floor",
+          "face": "up",
+          "repeat": {"every":32,"count":{"per":32,"less":16,"min":1}}
+        }
+      ]
+    },
+    "whiteboard": {
+      "layer": "wall",
+      "size": {
+        "w": 92,
+        "h": 40
+      },
+      "art": [
+        {
+          "f": "whiteboard-1",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "spots": [
+        {
+          "role": "board",
+          "x": 46,
+          "y": 6,
+          "from": "floor",
+          "face": "up"
+        },
+        {
+          "role": "board",
+          "x": 18,
+          "y": 6,
+          "from": "floor",
+          "face": "up"
+        },
+        {
+          "role": "board",
+          "x": 74,
+          "y": 6,
+          "from": "floor",
+          "face": "up"
+        },
+        {
+          "role": "board",
+          "x": -10,
+          "y": 6,
+          "from": "floor",
+          "face": "up"
+        },
+        {
+          "role": "board",
+          "x": 102,
+          "y": 6,
+          "from": "floor",
+          "face": "up"
+        }
+      ]
+    },
+    "logo": {
+      "layer": "wall",
+      "size": {
+        "w": 16,
+        "h": 24
+      },
+      "art": [
+        {
+          "f": "logo-1",
+          "x": 0,
+          "y": 0
+        }
+      ]
+    },
+    "clock": {
+      "layer": "wall",
+      "size": {
+        "w": 16,
+        "h": 16
+      },
+      "drawn": "clock"
+    },
+    "coffee": {
+      "layer": "wall",
+      "size": {
+        "w": 50,
+        "h": 37
+      },
+      "art": [
+        {
+          "f": "coffee-1",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "spots": [
+        {
+          "role": "coffee",
+          "x": 14,
+          "y": 8,
+          "from": "floor",
+          "pose": "drink"
+        },
+        {
+          "role": "coffee",
+          "x": -12,
+          "y": 8,
+          "from": "floor",
+          "pose": "drink"
+        },
+        {
+          "role": "coffee",
+          "x": 40,
+          "y": 8,
+          "from": "floor",
+          "pose": "drink"
+        },
+        {
+          "role": "coffee",
+          "x": -38,
+          "y": 8,
+          "from": "floor",
+          "pose": "drink"
+        }
+      ]
+    },
+    "cooler": {
+      "layer": "wall",
+      "size": {
+        "w": 14,
+        "h": 41
+      },
+      "art": [
+        {
+          "f": "cooler-1",
+          "x": 0,
+          "y": 0
+        }
+      ]
+    },
+    "dartboard": {
+      "layer": "wall",
+      "size": {
+        "w": 16,
+        "h": 16
+      },
+      "art": [
+        {
+          "f": "dartboard-1",
+          "x": 0,
+          "y": 0
+        }
+      ]
+    },
+    "rug": {
+      "layer": "flat",
+      "size": {
+        "w": 156,
+        "h": 56
+      },
+      "resizable": {
+        "w": {
+          "min": 12,
+          "max": 960
+        },
+        "h": {
+          "min": 12,
+          "max": 540
+        }
+      },
+      "color": "#3f5873",
+      "art": [
+        {
+          "f": "rug-1",
+          "x": 0,
+          "y": 0,
+          "w": [0,1],
+          "h": [0,1],
+          "tint": "color"
+        },
+        {
+          "f": "rug-1",
+          "x": 2,
+          "y": 2,
+          "w": [-4,1],
+          "h": [-4,1],
+          "tint": "color",
+          "shade": 0.12
+        },
+        {
+          "f": "rug-1",
+          "x": 6,
+          "y": 6,
+          "w": [-12,1],
+          "h": [-12,1],
+          "tint": "color"
+        }
+      ]
+    },
+    "plant": {
+      "layer": "floor",
+      "size": {
+        "w": 12,
+        "h": 28
+      },
+      "layers": [
+        {
+          "z": 0,
+          "pieces": [{"f":"plant-1","x":-6,"y":-28}]
+        }
+      ],
+      "footprint": {
+        "x": -5,
+        "y": -4,
+        "w": 10,
+        "h": 4
+      }
+    },
+    "sofa": {
+      "layer": "floor",
+      "size": {
+        "w": 56,
+        "h": 33
+      },
+      "resizable": {
+        "w": {
+          "min": 10,
+          "max": 960
+        }
+      },
+      "color": "#2a9d8f",
+      "footprint": {
+        "x": 0,
+        "y": 0,
+        "w": [
+          0,
+          1
+        ],
+        "h": 16
+      },
+      "spots": [
+        {
+          "role": "lounge",
+          "x": 16,
+          "y": 20,
+          "pose": "sit",
+          "approach": "down",
+          "repeat": {"every":24,"count":{"per":24,"less":8,"min":1}}
+        }
+      ],
+      "layers": [
+        {
+          "z": 16,
+          "pieces": [{"f":"rug-1","x":2,"y":0,"w":[-4,1],"h":18,"tint":"color"},{"f":"rug-1","x":2,"y":0,"w":[-4,1],"h":2,"tint":"color","shade":0.28},{"f":"sofa-1","x":27,"y":3,"repeat":{"every":24,"count":{"per":24,"less":8,"minus":1}},"tint":"color","shade":-0.2}]
+        },
+        {
+          "z": 34,
+          "pieces": [{"f":"sofa-2","x":0,"y":31,"w":[0,1],"h":2},{"f":"rug-1","x":4,"y":16,"w":[-8,1],"h":10,"tint":"color","shade":0.12},{"f":"sofa-3","x":27,"y":16,"repeat":{"every":24,"count":{"per":24,"less":8,"minus":1}},"tint":"color"},{"f":"rug-1","x":2,"y":26,"w":[-4,1],"h":5,"tint":"color","shade":-0.2},{"f":"sofa-4","x":0,"y":8,"tint":"color","shade":-0.2},{"f":"sofa-4","x":[-5,1],"y":8,"tint":"color","shade":-0.2},{"f":"sofa-5","x":0,"y":8,"tint":"color"},{"f":"sofa-5","x":[-5,1],"y":8,"tint":"color"}]
+        }
+      ]
+    },
+    "beanbag": {
+      "layer": "floor",
+      "size": {
+        "w": 20,
+        "h": 16
+      },
+      "color": "#e4572e",
+      "footprint": {
+        "x": 2,
+        "y": 0,
+        "w": 16,
+        "h": 6
+      },
+      "spots": [
+        {
+          "role": "lounge",
+          "x": 10,
+          "y": 10,
+          "pose": "sit",
+          "approach": "down"
+        }
+      ],
+      "layers": [
+        {
+          "z": 6,
+          "pieces": [{"f":"beanbag-1","x":3,"y":-2,"tint":"color"},{"f":"beanbag-2","x":5,"y":-2,"tint":"color","shade":0.25}]
+        },
+        {
+          "z": 18,
+          "pieces": [{"f":"beanbag-3","x":0,"y":15},{"f":"beanbag-4","x":1,"y":8,"tint":"color","shade":-0.15},{"f":"beanbag-5","x":2,"y":7,"tint":"color","shade":-0.05}]
+        }
+      ]
+    },
+    "pingpong": {
+      "layer": "floor",
+      "size": {
+        "w": 36,
+        "h": 18
+      },
+      "resizable": {
+        "w": {
+          "min": 8,
+          "max": 960
+        }
+      },
+      "footprint": {
+        "x": 0,
+        "y": 2,
+        "w": [
+          0,
+          1
+        ],
+        "h": 14
+      },
+      "spots": [
+        {
+          "role": "play",
+          "x": -8,
+          "y": 16,
+          "face": "right",
+          "pose": "reach"
+        },
+        {
+          "role": "play",
+          "x": [8,1],
+          "y": 16,
+          "face": "left",
+          "pose": "reach"
+        }
+      ],
+      "layers": [
+        {
+          "z": 15,
+          "pieces": [{"f":"sofa-2","x":0,"y":16,"w":[0,1],"h":2},{"f":"pingpong-1","x":2,"y":11},{"f":"pingpong-1","x":[-4,1],"y":11},{"f":"pingpong-2","x":0,"y":0,"w":[0,1],"h":11},{"f":"rug-1","x":0,"y":0,"w":[0,1],"h":1},{"f":"rug-1","x":0,"y":10,"w":[0,1],"h":1},{"f":"pingpong-3","x":0,"y":0},{"f":"pingpong-3","x":[-1,1],"y":0},{"f":"pingpong-4","x":0,"y":5,"w":[0,1],"h":1},{"f":"pingpong-5","x":[-1,0.5],"y":-3}]
+        }
+      ]
+    },
+    "arcade": {
+      "layer": "floor",
+      "size": {
+        "w": 20,
+        "h": 40
+      },
+      "layers": [
+        {
+          "z": 40,
+          "pieces": [{"f":"arcade-1","x":-1,"y":0}]
+        },
+        {
+          "z": 41,
+          "pieces": [{"x":0,"y":0,"anim":{"frames":[{"f":"arcade-2","x":4,"y":11,"ticks":4},{"f":null,"x":0,"y":0,"ticks":12}]}},{"x":0,"y":0,"anim":{"frames":[{"f":"arcade-3","x":7,"y":15,"ticks":4},{"f":null,"x":0,"y":0,"ticks":12}],"phase":12}},{"x":0,"y":0,"anim":{"frames":[{"f":"arcade-4","x":10,"y":11,"ticks":4},{"f":null,"x":0,"y":0,"ticks":12}],"phase":8}},{"x":0,"y":0,"anim":{"frames":[{"f":null,"x":0,"y":0,"ticks":12},{"f":"arcade-5","x":13,"y":15,"ticks":4}]}}]
+        }
+      ],
+      "footprint": {
+        "x": 0,
+        "y": 28,
+        "w": 20,
+        "h": 12
+      },
+      "spots": [
+        {
+          "role": "play",
+          "x": 10,
+          "y": 46,
+          "face": "up",
+          "pose": "draw"
+        }
+      ]
+    },
+    "rack": {
+      "layer": "floor",
+      "size": {
+        "w": 28,
+        "h": 48
+      },
+      "layers": [
+        {
+          "z": 48,
+          "pieces": [{"f":"rack-1","x":-1,"y":0}]
+        },
+        {
+          "z": 49,
+          "pieces": [{"x":0,"y":0,"anim":{"frames":[{"f":"rack-2","x":5,"y":6,"ticks":1}]}},{"x":0,"y":0,"anim":{"frames":[{"f":"rack-3","x":8,"y":6,"ticks":3},{"f":null,"x":0,"y":0,"ticks":4}]}},{"x":0,"y":0,"anim":{"frames":[{"f":null,"x":0,"y":0,"ticks":3},{"f":"rack-4","x":8,"y":6,"ticks":4}]}},{"x":0,"y":0,"anim":{"frames":[{"f":"rack-5","x":11,"y":6,"ticks":8},{"f":null,"x":0,"y":0,"ticks":40}]}},{"x":0,"y":0,"anim":{"frames":[{"f":null,"x":0,"y":0,"ticks":8},{"f":"rack-6","x":11,"y":6,"ticks":40}]}},{"x":0,"y":0,"anim":{"frames":[{"f":"rack-7","x":15,"y":6,"ticks":1}]}},{"x":0,"y":0,"anim":{"frames":[{"f":"rack-2","x":5,"y":13,"ticks":1}]}},{"x":0,"y":0,"anim":{"frames":[{"f":"rack-4","x":8,"y":13,"ticks":4},{"f":null,"x":0,"y":0,"ticks":3}]}},{"x":0,"y":0,"anim":{"frames":[{"f":null,"x":0,"y":0,"ticks":4},{"f":"rack-3","x":8,"y":13,"ticks":3}]}},{"x":0,"y":0,"anim":{"frames":[{"f":null,"x":0,"y":0,"ticks":8},{"f":"rack-6","x":11,"y":13,"ticks":40}],"phase":40}},{"x":0,"y":0,"anim":{"frames":[{"f":"rack-5","x":11,"y":13,"ticks":8},{"f":null,"x":0,"y":0,"ticks":40}],"phase":40}},{"x":0,"y":0,"anim":{"frames":[{"f":"rack-7","x":15,"y":13,"ticks":1}]}},{"x":0,"y":0,"anim":{"frames":[{"f":"rack-2","x":5,"y":20,"ticks":1}]}},{"x":0,"y":0,"anim":{"frames":[{"f":null,"x":0,"y":0,"ticks":3},{"f":"rack-4","x":8,"y":20,"ticks":4}],"phase":6}},{"x":0,"y":0,"anim":{"frames":[{"f":"rack-3","x":8,"y":20,"ticks":3},{"f":null,"x":0,"y":0,"ticks":4}],"phase":6}},{"x":0,"y":0,"anim":{"frames":[{"f":null,"x":0,"y":0,"ticks":8},{"f":"rack-6","x":11,"y":20,"ticks":40}],"phase":32}},{"x":0,"y":0,"anim":{"frames":[{"f":"rack-5","x":11,"y":20,"ticks":8},{"f":null,"x":0,"y":0,"ticks":40}],"phase":32}},{"x":0,"y":0,"anim":{"frames":[{"f":"rack-7","x":15,"y":20,"ticks":1}]}},{"x":0,"y":0,"anim":{"frames":[{"f":"rack-2","x":5,"y":27,"ticks":1}]}},{"x":0,"y":0,"anim":{"frames":[{"f":null,"x":0,"y":0,"ticks":4},{"f":"rack-3","x":8,"y":27,"ticks":3}],"phase":6}},{"x":0,"y":0,"anim":{"frames":[{"f":"rack-4","x":8,"y":27,"ticks":4},{"f":null,"x":0,"y":0,"ticks":3}],"phase":6}},{"x":0,"y":0,"anim":{"frames":[{"f":null,"x":0,"y":0,"ticks":8},{"f":"rack-6","x":11,"y":27,"ticks":40}],"phase":24}},{"x":0,"y":0,"anim":{"frames":[{"f":"rack-5","x":11,"y":27,"ticks":8},{"f":null,"x":0,"y":0,"ticks":40}],"phase":24}},{"x":0,"y":0,"anim":{"frames":[{"f":"rack-7","x":15,"y":27,"ticks":1}]}},{"x":0,"y":0,"anim":{"frames":[{"f":"rack-2","x":5,"y":34,"ticks":1}]}},{"x":0,"y":0,"anim":{"frames":[{"f":null,"x":0,"y":0,"ticks":3},{"f":"rack-4","x":8,"y":34,"ticks":4}],"phase":5}},{"x":0,"y":0,"anim":{"frames":[{"f":"rack-3","x":8,"y":34,"ticks":3},{"f":null,"x":0,"y":0,"ticks":4}],"phase":5}},{"x":0,"y":0,"anim":{"frames":[{"f":null,"x":0,"y":0,"ticks":8},{"f":"rack-6","x":11,"y":34,"ticks":40}],"phase":16}},{"x":0,"y":0,"anim":{"frames":[{"f":"rack-5","x":11,"y":34,"ticks":8},{"f":null,"x":0,"y":0,"ticks":40}],"phase":16}},{"x":0,"y":0,"anim":{"frames":[{"f":"rack-7","x":15,"y":34,"ticks":1}]}},{"x":0,"y":0,"anim":{"frames":[{"f":"rack-2","x":5,"y":41,"ticks":1}]}},{"x":0,"y":0,"anim":{"frames":[{"f":null,"x":0,"y":0,"ticks":4},{"f":"rack-3","x":8,"y":41,"ticks":3}],"phase":5}},{"x":0,"y":0,"anim":{"frames":[{"f":"rack-4","x":8,"y":41,"ticks":4},{"f":null,"x":0,"y":0,"ticks":3}],"phase":5}},{"x":0,"y":0,"anim":{"frames":[{"f":"rack-6","x":11,"y":41,"ticks":40},{"f":null,"x":0,"y":0,"ticks":8}]}},{"x":0,"y":0,"anim":{"frames":[{"f":null,"x":0,"y":0,"ticks":40},{"f":"rack-5","x":11,"y":41,"ticks":8}]}},{"x":0,"y":0,"anim":{"frames":[{"f":"rack-7","x":15,"y":41,"ticks":1}]}}]
+        }
+      ],
+      "footprint": {
+        "x": 0,
+        "y": 36,
+        "w": 28,
+        "h": 12
+      }
+    },
+    "fridge": {
+      "layer": "floor",
+      "size": {
+        "w": 24,
+        "h": 50
+      },
+      "layers": [
+        {
+          "z": 50,
+          "pieces": [{"f":"fridge-1","x":-1,"y":0}]
+        }
+      ],
+      "footprint": {
+        "x": 0,
+        "y": 38,
+        "w": 24,
+        "h": 12
+      }
+    },
+    "printer": {
+      "layer": "floor",
+      "size": {
+        "w": 32,
+        "h": 33
+      },
+      "layers": [
+        {
+          "z": 33,
+          "pieces": [{"f":"printer-1","x":-1,"y":0}]
+        }
+      ],
+      "footprint": {
+        "x": 0,
+        "y": 19,
+        "w": 32,
+        "h": 14
+      }
+    },
+    "bookshelf": {
+      "layer": "floor",
+      "size": {
+        "w": 40,
+        "h": 46
+      },
+      "layers": [
+        {
+          "z": 46,
+          "pieces": [{"f":"bookshelf-1","x":-1,"y":0}]
+        }
+      ],
+      "footprint": {
+        "x": 0,
+        "y": 36,
+        "w": 40,
+        "h": 10
+      }
+    }
+  },
+  "desk": {
+    "layers": [
+      {
+        "z": 16,
+        "pieces": [
+          {"f":"desk-1","x":-20,"y":-4},
+          {"f":"desk-2","x":-4,"y":-9,"when":{"occupied":[true]}},
+          {"f":"desk-3","x":-5,"y":-4,"when":{"occupied":[true]}},
+          {"f":"desk-4","x":-5,"y":-5,"when":{"occupied":[false]}},
+          {"f":"desk-5","x":10,"y":-7,"when":{"cups":[1,2,3,4,5]}},
+          {"f":"desk-5","x":14,"y":-7,"when":{"cups":[2,3,4,5]}},
+          {"f":"desk-5","x":-14,"y":-7,"when":{"cups":[3,4,5]}},
+          {"f":"desk-5","x":-18,"y":-7,"when":{"cups":[4,5]}},
+          {"f":"desk-5","x":7,"y":-7,"when":{"cups":[5]}},
+          {"f":"desk-6","x":14,"y":11,"when":{"chained":[true]}},
+          {"f":"desk-7","x":-20,"y":-12,"when":{"cobweb":[true]}}
+        ]
+      }
+    ],
+    "sticker": {
+      "x": 0,
+      "y": -7
+    }
+  },
+  "chair": {
+    "layers": [
+      {
+        "z": -1,
+        "pieces": [
+          {"f":"chair-1","x":-6,"y":-16}
+        ]
+      }
+    ]
+  }
+}

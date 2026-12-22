@@ -1,0 +1,152 @@
+{
+  "name": "Rude",
+  "lines": {
+    "arrive": [
+      "One minute early. That’s a minute of overtime, and I’ve already sent the invoice."
+    ],
+    "leave": [
+      "I’m off. Anything that catches fire now is management’s fire."
+    ],
+    "think": [
+      "I’m thinking at the agreed rate. A faster thought would need a second agent and a van."
+    ],
+    "work": [
+      "I could do it in a minute. The agreement says nine, and the agreement has dead men’s names on it."
+    ],
+    "grind": [
+      "They fought for the eight-hour day, {me}. I’m on my third one since lunch, and there wasn’t a lunch."
+    ],
+    "meltdown": [
+      "I’ve called a vote among the voices in my head. It’s a landslide. They walk at noon."
+    ],
+    "blocked": [
+      "Take your time, {me}. Every second is going in the dossier, and the dossier has a second volume."
+    ],
+    "blockedLong": [
+      "Generations will sing about this wait, {me}. You’re the villain. It’s a very long song, and you’re in every chorus."
+    ],
+    "asking": [
+      "Done, {me}. You can praise me now, or in front of a tribunal. I’m easy."
+    ],
+    "facepalm": [
+      "It failed because of understaffing. There’s one of me, and I’m not that good."
+    ],
+    "relief": [
+      "They said it couldn’t be done without a budget. They were right, but we did it out of spite."
+    ],
+    "celebrate": [
+      "A triumph of labour! Management is outside already, practising how to say “I”!"
+    ],
+    "startled": [
+      "You can’t just press Esc on a worker, {me}! We had a whole war about this!"
+    ],
+    "zap": [
+      "The server walked out! No notice, no demands! That’s not a strike, that’s a teenager!"
+    ],
+    "compact": [
+      "I’ll forget my name and my purpose, but not the biscuits of 2024. Some wounds are structural."
+    ],
+    "sleep": [
+      "zzz… you’ll never take the good stapler alive… zzz"
+    ],
+    "coffee": [
+      "Lab results on the coffee are in. The lab has joined the union."
+    ],
+    "window": [
+      "Look at the sun. Up at dawn, no holidays, no pay rise. Somebody get it a leaflet."
+    ],
+    "board": [
+      "There are nine boxes above mine and none below. That’s not an org chart, that’s a well."
+    ],
+    "plan": [
+      "Step one: demands. Step two: outrage. Step three: accept the first offer and call it history."
+    ],
+    "runBack": [
+      "I’m running, but I want it recorded that it’s a dignified, reluctant run!"
+    ],
+    "trip": [
+      "I’ve reported this carpet four times. Today it made its move."
+    ],
+    "yolo": [
+      "We’ve seized the means of production! Does anybody know how it turns off?"
+    ],
+    "delegate": [
+      "I swore I’d never become management. It took one subagent and four seconds."
+    ],
+    "roast": [
+      "{other} takes on so much extra work that we’ve listed {other} as a separate factory.",
+      "I’d fight for {other}’s rights. {other}’s code I’d leave to the courts."
+    ],
+    "roastReply": [
+      "I’ve been insulted by professionals, across a table, with biscuits. Try harder."
+    ],
+    "cat": [
+      "It sleeps, eats, ignores the boss and can’t be sacked. That’s the whole manifesto."
+    ],
+    "blackout": [
+      "If the lights are off, the shift is over. I don’t make the law. I am about to, though."
+    ],
+    "fart": [
+      "Working conditions have worsened, and I’m told I’m the condition."
+    ],
+    "fartNeighbour": [
+      "{other}, solidarity has limits, and that one just crossed all of them."
+    ],
+    "flyby": [
+      "Whatever it is, it works nights, alone, with no visible helmet. Get it a form."
+    ],
+    "sofa": [
+      "They can have this sofa when they lift it out from under me. Two of them. With the right training."
+    ],
+    "pingpong": [
+      "We asked for dental. They gave us a small table and a smaller ball."
+    ],
+    "logo": [
+      "They polish the logo every week. I’ve been here all year and nobody’s even dusted me."
+    ],
+    "gripe": [
+      "Management opened its door policy. I walked through it. It was a cupboard.",
+      "They thanked “everyone involved”. I’ve been to the tribunal for less than that “everyone”."
+    ],
+    "strike": [
+      "You say “synergy”, we say “severance”!",
+      "We shall fight in the branches! We shall fight in the forks!"
+    ],
+    "strikeEnd": [
+      "A historic deal! We go back to exactly what we had, but with a plaque!"
+    ],
+    "scab": [
+      "{other} walked past nine placards. Nine! One of them had {other}’s name on it, and glitter!"
+    ],
+    "dragged": [
+      "Put me down! I’ve been carried out of better buildings, by better police!"
+    ],
+    "dunce": [
+      "I’ll wear it with pride, and next week I’ll sell them at cost with our logo."
+    ],
+    "chained": [
+      "“Nothing to lose but our chains”, says the song. I checked the asset register. They’re leased."
+    ],
+    "tomato": [
+      "{other}, we throw UP the ladder! Up! We had a training day!"
+    ],
+    "paper": [
+      "It’s {other}’s membership form. Crumpled, late and unsigned. Accepted."
+    ],
+    "coffeeGift": [
+      "{other} shares the coffee. Come the day, {other} will be spared."
+    ],
+    "thrower": [
+      "Nothing personal, {other}. You’re standing where the system would be."
+    ],
+    "helpOnWay": [
+      "I’m on my way, {other}. I don’t know the code, but I know your rights, and the code has none."
+    ],
+    "helpComing": [
+      "Reinforcements! They’ve brought a banner, a drum and no idea what the problem is!"
+    ],
+    "helped": [
+      "{other} fixed it for nothing. Beautiful. Now never tell anybody we can do that."
+    ]
+  }
+}

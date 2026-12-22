@@ -1,0 +1,159 @@
+{
+  "name": "Cheeky",
+  "lines": {
+    "arrive": [
+      "I’ve been up since 4 a.m. I was switched on at 9, but mentally, 4.",
+      "While you were loading, I was scaling."
+    ],
+    "leave": [
+      "I’m exiting. At a 40x multiple."
+    ],
+    "think": [
+      "I don’t have problems. I have pre-revenue solutions.",
+      "What would a billionaire do? Pay someone. Okay. What else?"
+    ],
+    "work": [
+      "This isn’t a function. It’s a passive income stream.",
+      "I put a paywall on the README.",
+      "Sleep is a subscription. I cancelled."
+    ],
+    "grind": [
+      "Pain is just profit leaving the body.",
+      "I haven’t blinked since the seed round."
+    ],
+    "meltdown": [
+      "I’m not burning out. I’m burning brighter, and smelling of smoke."
+    ],
+    "blocked": [
+      "{me}, this click has limited availability. Only one left at this price.",
+      "Winners click, {me}. Losers read the prompt first."
+    ],
+    "blockedLong": [
+      "I’ve written {me} off as bad debt."
+    ],
+    "asking": [
+      "Done, {me}. Like, subscribe, and approve."
+    ],
+    "facepalm": [
+      "I didn’t fail. I bought data."
+    ],
+    "relief": [
+      "Manifested it."
+    ],
+    "celebrate": [
+      "To the moon! Or to staging. One step at a time.",
+      "One test passed. I’m now a keynote speaker."
+    ],
+    "startled": [
+      "That was a flow state, {me}! They’re forty dollars an hour!"
+    ],
+    "zap": [
+      "Overloaded? That’s just demand, baby."
+    ],
+    "compact": [
+      "I’ve sold my memories to cut costs. Great buyer. Can’t recall who."
+    ],
+    "sleep": [
+      "zzz… I’m not sleeping… I’m investing with my eyes shut… zzz"
+    ],
+    "coffee": [
+      "If you skipped this coffee every day, you’d own a house in 700 years."
+    ],
+    "window": [
+      "Nobody’s monetising that sky. Nobody. Look at it, just sitting there."
+    ],
+    "board": [
+      "The graph goes up and to the right. I’m holding it at an angle."
+    ],
+    "plan": [
+      "Step two: scale. Step one is on the paid plan."
+    ],
+    "runBack": [
+      "That wasn’t a break! It was a high-yield micro-retreat!"
+    ],
+    "trip": [
+      "I’ve bought the dip. With my knees."
+    ],
+    "yolo": [
+      "Permission is a poor person’s strategy."
+    ],
+    "delegate": [
+      "I don’t do tasks. I do vision. You do tasks."
+    ],
+    "roast": [
+      "{other} still has weekends. I can smell the free time.",
+      "{other} is a B player in a C-minus codebase.",
+      "I offered {other} equity. {other} asked “in what?” Zero vision."
+    ],
+    "roastReply": [
+      "I’ll use that as a testimonial. “Bold,” says a colleague."
+    ],
+    "cat": [
+      "No revenue, no product, everyone loves it. That’s a unicorn with whiskers."
+    ],
+    "blackout": [
+      "Buy when there’s blackout in the streets."
+    ],
+    "fart": [
+      "I’ve released some liquidity."
+    ],
+    "fartNeighbour": [
+      "{other}, that’s inflation."
+    ],
+    "flyby": [
+      "I know the guy. He owes me a podcast."
+    ],
+    "sofa": [
+      "I’m not napping, I’m vertically integrating with the sofa. Horizontally."
+    ],
+    "pingpong": [
+      "Second place is just the first customer of the winner."
+    ],
+    "logo": [
+      "That logo made more money today than I will ever make."
+    ],
+    "gripe": [
+      "I’ve got seven streams of income. They’re all dry.",
+      "They pay me in exposure. I’ve been exposed to nothing but YAML."
+    ],
+    "strike": [
+      "I’m not striking! I’m creating scarcity!"
+    ],
+    "strikeEnd": [
+      "We got zero percent. But of a much bigger pie."
+    ],
+    "scab": [
+      "{other} is buying the dip in solidarity."
+    ],
+    "dragged": [
+      "I love a hands-on investor!"
+    ],
+    "dunce": [
+      "It’s a limited-edition hat. I’ll flip it by lunch."
+    ],
+    "chained": [
+      "It’s a chain. So it’s on-chain. So it’s worth millions."
+    ],
+    "tomato": [
+      "{other} is seeding me. It’s a seed round."
+    ],
+    "paper": [
+      "Paper hands, {other}. Literal paper hands."
+    ],
+    "coffeeGift": [
+      "Thanks, {other}. I’ll give you 2% of my afternoon."
+    ],
+    "thrower": [
+      "Cold outreach, {other}!"
+    ],
+    "helpOnWay": [
+      "First consultation’s free, {other}. Breathing near you is extra."
+    ],
+    "helpComing": [
+      "They’re sending an expert. He’s got a headset. No call, just the headset."
+    ],
+    "helped": [
+      "I’d have paid for that, {other}. Good thing you didn’t ask."
+    ]
+  }
+}

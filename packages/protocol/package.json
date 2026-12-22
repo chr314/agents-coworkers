@@ -1,0 +1,16 @@
+{
+  "name": "@agents-coworkers/protocol",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc -p ."
+  },
+  "dependencies": {
+    "typebox": "1.4.10"
+  }
+}

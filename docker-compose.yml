@@ -1,0 +1,29 @@
+# Builds the server from this repository, for working on it. To only run one, use the published image:
+# npx agents-coworkers init, or see docs/running.md.
+#
+#   cp .env.example .env     # optional: PUBLIC_URL, OFFICES, ...
+#   docker compose up -d --build
+#   docker compose logs office          # a one-time link: open it to become the admin
+#
+# Offices, invites, screens and rooms are then managed in the browser. See docs/configuration.md.
+services:
+  office:
+    build: .
+    restart: unless-stopped
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      # Inside the container the port and the data folder are fixed; map them below.
+      PORT: 3000
+      DATA_DIR: /data
+      # So that the links in the log name the port below.
+      PUBLISHED_PORT: "${OFFICE_PORT:-3000}"
+    ports:
+      # This computer only, unless OFFICE_BIND says otherwise: the port speaks plain http.
+      - "${OFFICE_BIND:-127.0.0.1}:${OFFICE_PORT:-3000}:3000"
+    volumes:
+      - office-data:/data
+
+volumes:
+  office-data:

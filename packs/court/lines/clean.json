@@ -1,0 +1,205 @@
+{
+  "name": "Clean",
+  "lines": {
+    "arrive": [
+      "Good morrow, good people.",
+      "I have walked three villages to be here.",
+      "The scribe is at the desk."
+    ],
+    "leave": [
+      "Fare thee well, one and all.",
+      "The sun is down, and so are my tools.",
+      "I ride for home. On foot."
+    ],
+    "think": [
+      "I consult the ancient scrolls.",
+      "A riddle worthy of a wizard."
+    ],
+    "work": [
+      "I toil, as is my lot.",
+      "By quill and candle.",
+      "One stone upon another."
+    ],
+    "grind": [
+      "The candle burns low.",
+      "Still at the plough."
+    ],
+    "meltdown": [
+      "The castle is under siege!",
+      "Ring the bells! Ring all the bells!"
+    ],
+    "blocked": [
+      "I await the royal seal, {me}.",
+      "My liege {me}, a word?",
+      "I kneel, and I wait for thy blessing, {me}."
+    ],
+    "blockedLong": [
+      "The seal hath still not come, {me}.",
+      "Many moons have passed, {me}."
+    ],
+    "asking": [
+      "’Tis done, my liege {me}.",
+      "What is thy bidding, {me}?",
+      "The quest is complete, {me}. Is there another?"
+    ],
+    "facepalm": [
+      "Alas.",
+      "A dark day for the realm."
+    ],
+    "relief": [
+      "The plague hath passed!",
+      "The gates held."
+    ],
+    "celebrate": [
+      "Huzzah!",
+      "Sound the trumpets!",
+      "A feast! A feast for all!"
+    ],
+    "startled": [
+      "Who goes there?",
+      "Halt!"
+    ],
+    "zap": [
+      "Struck by lightning!",
+      "The oracle hath gone silent."
+    ],
+    "compact": [
+      "The monks are shortening the chronicle.",
+      "The library is being tidied."
+    ],
+    "sleep": [
+      "zzz… fair maiden… zzz",
+      "zzz… guard the gate… zzz"
+    ],
+    "coffee": [
+      "A flagon, good innkeeper!",
+      "I drink to the health of the realm."
+    ],
+    "window": [
+      "I keep watch over the realm.",
+      "All is quiet beyond the wall."
+    ],
+    "board": [
+      "Let us study the map.",
+      "Here be dragons."
+    ],
+    "plan": [
+      "Gather round. I have a stratagem.",
+      "First, we send a scout."
+    ],
+    "runBack": [
+      "I come, my liege!",
+      "Make way! Make way!"
+    ],
+    "trip": [
+      "Alas, I am slain.",
+      "Unhorsed!"
+    ],
+    "yolo": [
+      "The king is away!",
+      "No law but my own."
+    ],
+    "delegate": [
+      "Squire! A task for thee.",
+      "Go forth, brave page."
+    ],
+    "roast": [
+      "{other} hath the penmanship of a goose.",
+      "{other}’s horse is the clever one."
+    ],
+    "roastReply": [
+      "Pistols at dawn. Once they’re invented.",
+      "I shall remember this at the feast."
+    ],
+    "cat": [
+      "All hail the true monarch.",
+      "Make way for the royal cat."
+    ],
+    "blackout": [
+      "A curse upon the hall!",
+      "Who snuffed the candles?"
+    ],
+    "fart": [
+      "The north wind stirs.",
+      "Beware the bog."
+    ],
+    "fartNeighbour": [
+      "Open the arrow slits!",
+      "A plague is upon us."
+    ],
+    "flyby": [
+      "A dragon! No. Perhaps.",
+      "An omen in the sky!"
+    ],
+    "sofa": [
+      "I rest my weary bones.",
+      "A seat fit for a duke."
+    ],
+    "pingpong": [
+      "Have at thee!",
+      "A tournament!"
+    ],
+    "logo": [
+      "Our noble crest.",
+      "I would follow that banner anywhere."
+    ],
+    "gripe": [
+      "The turnips are poor this year.",
+      "Taxes. Again.",
+      "My hovel leaks."
+    ],
+    "strike": [
+      "Down with the tithe!",
+      "Bread for all!",
+      "The peasants are revolting!"
+    ],
+    "strikeEnd": [
+      "Back to the fields, friends.",
+      "The king hath heard us."
+    ],
+    "scab": [
+      "{other} serves the baron!",
+      "Traitor to the turnip, {other}!"
+    ],
+    "dragged": [
+      "Unhand me!",
+      "To the tower? But why?"
+    ],
+    "dunce": [
+      "They have made me the jester.",
+      "I wear the cap of shame."
+    ],
+    "chained": [
+      "I am bound to the land.",
+      "The dungeon hath good light."
+    ],
+    "tomato": [
+      "The village hath spoken.",
+      "Is it market day already?"
+    ],
+    "paper": [
+      "A message by raven!",
+      "A scroll, at last."
+    ],
+    "coffeeGift": [
+      "Thou art noble, {other}.",
+      "A gift from a friend."
+    ],
+    "thrower": [
+      "Loose!",
+      "For the realm!"
+    ],
+    "helpOnWay": [
+      "I ride to thine aid, {other}!",
+      "Hold fast, {other}!"
+    ],
+    "helpComing": [
+      "Look! Riders on the hill!",
+      "The beacons are lit!"
+    ],
+    "helped": [
+      "I am in thy debt, {other}.",
+      "Well fought, {other}."
+    ]
+  }
+}

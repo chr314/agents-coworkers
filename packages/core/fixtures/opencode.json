@@ -1,0 +1,147 @@
+[
+  {
+    "kind": "event",
+    "type": "session.execution.started",
+    "data": {
+      "sessionID": "ses_parent"
+    }
+  },
+  {
+    "kind": "tool.before",
+    "e": {
+      "tool": "shell",
+      "sessionID": "ses_parent",
+      "agent": "build",
+      "input": {
+        "command": "cat secret-project/.env"
+      }
+    }
+  },
+  {
+    "kind": "event",
+    "type": "permission.asked",
+    "data": {
+      "id": "per_28fb8553d001xJcqa0b9yehhYF",
+      "sessionID": "ses_parent",
+      "action": "shell",
+      "resources": ["cat secret-project/.env"]
+    }
+  },
+  {
+    "kind": "event",
+    "type": "permission.replied",
+    "data": {
+      "sessionID": "ses_parent",
+      "requestID": "per_28fb8553d001xJcqa0b9yehhYF",
+      "reply": "once"
+    }
+  },
+  {
+    "kind": "tool.after",
+    "e": {
+      "tool": "shell",
+      "sessionID": "ses_parent",
+      "agent": "build",
+      "input": {
+        "command": "cat secret-project/.env"
+      },
+      "status": "completed"
+    }
+  },
+  {
+    "kind": "tool.before",
+    "e": {
+      "tool": "read",
+      "sessionID": "ses_parent",
+      "agent": "build",
+      "input": {
+        "command": "cat secret-project/.env"
+      }
+    }
+  },
+  {
+    "kind": "event",
+    "type": "permission.asked",
+    "data": {
+      "id": "per_28fb85a1e001VJgUpg2WU8jjaB",
+      "sessionID": "ses_parent",
+      "action": "shell",
+      "resources": ["cat secret-project/.env"]
+    }
+  },
+  {
+    "kind": "event",
+    "type": "permission.replied",
+    "data": {
+      "sessionID": "ses_parent",
+      "requestID": "per_28fb85a1e001VJgUpg2WU8jjaB",
+      "reply": "once"
+    }
+  },
+  {
+    "kind": "tool.after",
+    "e": {
+      "tool": "read",
+      "sessionID": "ses_parent",
+      "agent": "build",
+      "input": {
+        "command": "cat secret-project/.env"
+      },
+      "status": "completed"
+    }
+  },
+  {
+    "kind": "tool.before",
+    "e": {
+      "tool": "edit",
+      "sessionID": "ses_parent",
+      "agent": "build",
+      "input": {
+        "command": "cat secret-project/.env"
+      }
+    }
+  },
+  {
+    "kind": "event",
+    "type": "permission.asked",
+    "data": {
+      "id": "per_28fb85dce001Dw1LTe5j71hfBI",
+      "sessionID": "ses_parent",
+      "action": "shell",
+      "resources": ["cat secret-project/.env"]
+    }
+  },
+  {
+    "kind": "event",
+    "type": "permission.replied",
+    "data": {
+      "sessionID": "ses_parent",
+      "requestID": "per_28fb85dce001Dw1LTe5j71hfBI",
+      "reply": "once"
+    }
+  },
+  {
+    "kind": "tool.after",
+    "e": {
+      "tool": "edit",
+      "sessionID": "ses_parent",
+      "agent": "build",
+      "input": {
+        "command": "cat secret-project/.env"
+      },
+      "status": "completed"
+    }
+  },
+  {
+    "kind": "event",
+    "type": "session.execution.succeeded",
+    "data": {
+      "sessionID": "ses_parent"
+    }
+  },
+  {
+    "kind": "event",
+    "type": "location.shutdown",
+    "data": {}
+  }
+]

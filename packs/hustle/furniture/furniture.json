@@ -1,0 +1,210 @@
+{
+  "atlas": "furniture.atlas.json",
+  "kinds": {
+    "neon": {
+      "name": "Neon sign",
+      "layer": "wall",
+      "size": {
+        "w": 96,
+        "h": 28
+      },
+      "art": [
+        {
+          "f": "neon",
+          "x": 0,
+          "y": 0
+        }
+      ]
+    },
+    "moon": {
+      "name": "Growth chart",
+      "layer": "wall",
+      "size": {
+        "w": 92,
+        "h": 40
+      },
+      "art": [
+        {
+          "f": "moon",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "spots": [
+        {
+          "role": "board",
+          "x": 46,
+          "y": 6,
+          "from": "floor",
+          "face": "up"
+        },
+        {
+          "role": "board",
+          "x": 18,
+          "y": 6,
+          "from": "floor",
+          "face": "up"
+        },
+        {
+          "role": "board",
+          "x": 74,
+          "y": 6,
+          "from": "floor",
+          "face": "up"
+        },
+        {
+          "role": "board",
+          "x": -10,
+          "y": 6,
+          "from": "floor",
+          "face": "up"
+        },
+        {
+          "role": "board",
+          "x": 102,
+          "y": 6,
+          "from": "floor",
+          "face": "up"
+        }
+      ]
+    },
+    "bull": {
+      "name": "Golden bull",
+      "layer": "floor",
+      "size": {
+        "w": 46,
+        "h": 40
+      },
+      "footprint": {
+        "x": 3,
+        "y": 32,
+        "w": 40,
+        "h": 8
+      },
+      "layers": [
+        {
+          "z": 40,
+          "pieces": [
+            {
+              "f": "bull",
+              "x": 0,
+              "y": 0
+            }
+          ]
+        }
+      ]
+    },
+    "rig": {
+      "name": "Mining rig",
+      "layer": "floor",
+      "size": {
+        "w": 34,
+        "h": 50
+      },
+      "footprint": {
+        "x": 0,
+        "y": 40,
+        "w": 34,
+        "h": 10
+      },
+      "layers": [
+        {
+          "z": 50,
+          "pieces": [
+            {
+              "f": "rig",
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        {
+          "z": 51,
+          "pieces": [
+            {
+              "x": 0,
+              "y": 0,
+              "anim": {
+                "frames": [
+                  {
+                    "f": "led-a",
+                    "x": 3,
+                    "y": 4,
+                    "ticks": 3
+                  },
+                  {
+                    "f": "led-b",
+                    "x": 3,
+                    "y": 4,
+                    "ticks": 3
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "icebath": {
+      "name": "Ice bath",
+      "layer": "floor",
+      "size": {
+        "w": 52,
+        "h": 28
+      },
+      "footprint": {
+        "x": 0,
+        "y": 12,
+        "w": 52,
+        "h": 16
+      },
+      "layers": [
+        {
+          "z": 28,
+          "pieces": [
+            {
+              "f": "icebath",
+              "x": 0,
+              "y": 0
+            }
+          ]
+        }
+      ]
+    },
+    "ringlight": {
+      "name": "Ring light",
+      "layer": "floor",
+      "size": {
+        "w": 24,
+        "h": 54
+      },
+      "footprint": {
+        "x": 3,
+        "y": 46,
+        "w": 19,
+        "h": 8
+      },
+      "layers": [
+        {
+          "z": 54,
+          "pieces": [
+            {
+              "f": "ringlight",
+              "x": 0,
+              "y": 0
+            }
+          ]
+        }
+      ],
+      "spots": [
+        {
+          "role": "play",
+          "x": 12,
+          "y": 62,
+          "face": "up",
+          "pose": "wave"
+        }
+      ]
+    }
+  }
+}

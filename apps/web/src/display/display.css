@@ -1,0 +1,360 @@
+/* Everything here is scoped to the office page's frame: the app's other pages share the document. */
+.display {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  cursor: none;
+}
+
+.display.active,
+.display.stopped {
+  cursor: default;
+}
+
+.display .stage {
+  position: absolute;
+  inset: 0;
+}
+
+.display canvas {
+  display: block;
+  image-rendering: pixelated;
+}
+
+.display canvas.over {
+  cursor: pointer;
+}
+
+.display .stopped-note {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  margin: 0;
+  padding: 24px;
+  text-align: center;
+  color: var(--muted);
+}
+
+.display .bar,
+.display .moments,
+.display .requests,
+.display .waiting,
+.display .save,
+.display .viewing,
+.display .chat,
+.display .who {
+  position: fixed;
+  z-index: 2;
+}
+
+.display .bar {
+  right: 12px;
+  bottom: 12px;
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s;
+}
+
+.display .bar a {
+  font-weight: 600;
+  padding: 6px 10px;
+  background: var(--panel);
+  border: 2px solid var(--line);
+  border-radius: 4px;
+  color: var(--text);
+  text-decoration: none;
+}
+
+/* While a saved moment is up, the way back is always visible. */
+.display.active .bar,
+.display.replay .bar {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.display .bar .live {
+  border-color: var(--accent);
+}
+
+.display .viewing {
+  left: 12px;
+  top: 12px;
+  max-width: 70vw;
+  padding: 6px 10px;
+  font-weight: 600;
+  background: var(--panel);
+  border: 2px solid var(--accent);
+  border-radius: 4px;
+}
+
+.display .save {
+  right: 12px;
+  bottom: 58px;
+  display: flex;
+  gap: 6px;
+}
+
+.display .save input {
+  width: 260px;
+}
+
+.display .moments,
+.display .requests {
+  right: 12px;
+  top: 12px;
+  bottom: 58px;
+  width: 340px;
+  max-width: calc(100vw - 24px);
+  display: flex;
+  flex-direction: column;
+  background: var(--panel);
+  border: 2px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.display .moments header,
+.display .requests header {
+  padding: 6px 6px 6px 12px;
+  border-bottom: 2px solid var(--line);
+}
+
+.display .moments .rows,
+.display .requests .rows {
+  overflow-y: auto;
+  padding: 6px;
+}
+
+.display .moments p {
+  margin: 10px 8px;
+}
+
+.display .moment {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 4px;
+}
+
+.display .moment .title {
+  flex: 1;
+  min-width: 0;
+  text-align: left;
+}
+
+.display .moment .title span {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.display .moment .title small {
+  font-weight: 400;
+  color: var(--muted);
+}
+
+.display .moment.current .title {
+  border-color: var(--accent);
+}
+
+/* Up even while the controls are hidden: somebody is waiting for this person. */
+.display .waiting {
+  right: 12px;
+  top: 12px;
+  max-width: 50vw;
+  border-color: var(--accent);
+}
+
+.display .requests {
+  width: 380px;
+}
+
+.display .requests .rows {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 12px;
+}
+
+.display .requests h3 {
+  margin: 0 0 6px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.display .requests p {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.display .request,
+.display .ask {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px;
+  background: var(--raised);
+  border: 2px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.display .request + .request {
+  margin-top: 6px;
+}
+
+.display .request.current {
+  border-color: var(--accent);
+}
+
+.display .request .row:empty {
+  display: none;
+}
+
+.display .request select {
+  max-width: 160px;
+  font-weight: 600;
+}
+
+.display .request .thread {
+  max-height: 160px;
+  overflow-y: auto;
+  padding-left: 8px;
+  border-left: 2px solid var(--line);
+}
+
+.display .request .reply {
+  display: flex;
+  gap: 6px;
+}
+
+.display .request .reply input {
+  flex: 1;
+  min-width: 0;
+}
+
+.display .request .choices {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.display .request .choices button {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  text-align: left;
+}
+
+.display .requests button[aria-pressed="true"] {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #1b1014;
+}
+
+.display .ask textarea {
+  resize: vertical;
+}
+
+.display .ask .wrong {
+  color: var(--danger);
+}
+
+.display .chat {
+  left: 12px;
+  bottom: 12px;
+  width: 320px;
+  max-width: calc(100vw - 24px);
+  display: flex;
+  flex-direction: column;
+  background: var(--panel);
+  border: 2px solid var(--line);
+  border-radius: var(--radius);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s;
+}
+
+.display.active .chat,
+.display .chat.peek,
+.display .chat.typing {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.display .chat .log {
+  max-height: 220px;
+  overflow-y: auto;
+  padding: 8px 10px 4px;
+}
+
+.display .chat .log p {
+  margin: 0 0 4px;
+  overflow-wrap: anywhere;
+}
+
+.display .chat .log p.did {
+  font-style: italic;
+  color: var(--muted);
+}
+
+.display .chat .show {
+  padding: 0 4px;
+  color: var(--accent);
+}
+
+.display .chat time {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.display .chat form {
+  padding: 6px;
+  border-top: 2px solid var(--line);
+}
+
+.display .chat input {
+  width: 100%;
+}
+
+.display .who {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 8px;
+  min-width: 170px;
+  background: var(--panel);
+  border: 2px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.display .who button {
+  text-align: left;
+}
+
+/* The menu wraps into two rows rather than run under the chat, and what sits above it makes room. */
+@media (max-width: 1040px) {
+  .display .bar {
+    max-width: calc(100vw - 356px);
+    flex-wrap: wrap;
+    justify-content: flex-end;
+  }
+
+  .display .save,
+  .display .moments,
+  .display .requests {
+    bottom: 98px;
+  }
+}
+
+@media (max-width: 700px) {
+  .display .bar {
+    max-width: calc(100vw - 24px);
+  }
+
+  .display .chat {
+    bottom: 98px;
+  }
+}

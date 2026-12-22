@@ -1,0 +1,14 @@
+{
+  "id": "comrade",
+  "name": "The People’s Office",
+  "about": "Five-minute plans, glorious builds and coffee shared equally: the office after the revolution, very much not in earnest.",
+  "rooms": {
+    "hall": "rooms/hall.json"
+  },
+  "lines": {
+    "clean": "lines/clean.json",
+    "cheeky": "lines/cheeky.json",
+    "rude": "lines/rude.json"
+  },
+  "furniture": "furniture/furniture.json"
+}

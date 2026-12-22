@@ -1,0 +1,343 @@
+{
+  "name": "Clean",
+  "lines": {
+    "arrive": [
+      "Morning.",
+      "Reporting for duty.",
+      "I’m here. Please hold your applause.",
+      "New day, same chair.",
+      "Hello, desk. Did you miss me?"
+    ],
+    "leave": [
+      "I'm out.",
+      "Bye!",
+      "See you tomorrow!",
+      "My work here is done.",
+      "Last one out, feed the cat."
+    ],
+    "think": [
+      "Hmm…",
+      "Interesting.",
+      "Let me think about that.",
+      "Wait, I know this one.",
+      "One moment. Two moments."
+    ],
+    "work": [
+      "On it.",
+      "Typing intensifies.",
+      "Making progress.",
+      "Clickety clack.",
+      "Nearly there with this bit."
+    ],
+    "grind": [
+      "Still going…",
+      "Almost there. Maybe.",
+      "Still at it.",
+      "This one is a long one.",
+      "Good things take time. Apparently so does this."
+    ],
+    "meltdown": [
+      "Send help.",
+      "I need a moment.",
+      "Is it hot in here?",
+      "Everything is a file. Even me.",
+      "I forgot what a loop is. I forgot what a loop is."
+    ],
+    "blocked": [
+      "Approval needed!",
+      "Hello? {me}?",
+      "May I?",
+      "I have a question for {me}.",
+      "Ready when you are."
+    ],
+    "blockedLong": [
+      "Still waiting…",
+      "I’ll just stay here, then.",
+      "Take your time. I mean it. Mostly.",
+      "Has anybody seen {me}?",
+      "My arm is getting tired."
+    ],
+    "asking": [
+      "I'm done! Now what?",
+      "Your turn, {me}.",
+      "Ready for the next one.",
+      "All yours, {me}.",
+      "What’s next?"
+    ],
+    "facepalm": [
+      "Oops.",
+      "Not again…",
+      "That’s not right.",
+      "Let me try that again.",
+      "Hm. Unexpected."
+    ],
+    "relief": [
+      "Finally!",
+      "It works!",
+      "There we go.",
+      "Oh, thank goodness.",
+      "That’s better."
+    ],
+    "celebrate": [
+      "Done!",
+      "Ship it!",
+      "That went well!",
+      "All green!",
+      "One for the scrapbook."
+    ],
+    "startled": [
+      "Whoa!",
+      "I was busy!",
+      "Oh! Hello.",
+      "Stopping, stopping.",
+      "Wait, what?"
+    ],
+    "zap": [
+      "Bzzzt!",
+      "The API hates me.",
+      "Lost the connection.",
+      "Trying again in a moment.",
+      "It’s not me, it’s the network."
+    ],
+    "compact": [
+      "My brain is full.",
+      "What were we doing?",
+      "Making some room up here.",
+      "Summarising my life so far.",
+      "I’ll remember the important parts. I hope."
+    ],
+    "sleep": [
+      "zzz…",
+      "zzz… deploy… zzz",
+      "zzz… five more minutes… zzz",
+      "zzz… counting sheep, starting at zero… zzz",
+      "zzz… all tests passing… zzz"
+    ],
+    "coffee": [
+      "Coffee.",
+      "Ahh.",
+      "A small break.",
+      "One cup, then back to it.",
+      "Smells good."
+    ],
+    "window": [
+      "Nice view.",
+      "I wonder what outside is like.",
+      "Looks like rain. Or a screensaver.",
+      "The sky is a nice shade of #87CEEB.",
+      "Just resting my eyes."
+    ],
+    "board": [
+      "Hmm, boxes and arrows.",
+      "Let me think with a marker.",
+      "I’ll draw it.",
+      "This arrow goes here. I think.",
+      "Someone wrote “do not erase”."
+    ],
+    "plan": [
+      "So here is the plan.",
+      "Step one…",
+      "First, a list.",
+      "Let me lay this out.",
+      "I like to know where I’m going."
+    ],
+    "runBack": [
+      "Coming!",
+      "Break over!",
+      "On my way!",
+      "I’m needed!",
+      "Back to it, then."
+    ],
+    "trip": [
+      "Oof!",
+      "I’m fine!",
+      "Watch the step.",
+      "Nobody saw that, right?",
+      "Mind the gap."
+    ],
+    "yolo": [
+      "No rules today.",
+      "Look, no hands!",
+      "I’m trusted today.",
+      "Full speed ahead.",
+      "I’ll be careful. I promise."
+    ],
+    "delegate": [
+      "Team, assemble!",
+      "You do that part.",
+      "One for you, and one for you.",
+      "Many hands make light work.",
+      "Let me know how it goes."
+    ],
+    "roast": [
+      "Nice work, {other}.",
+      "{other} is having quite a day.",
+      "Is that how {other} does it? Interesting.",
+      "{other}, your chair squeaks.",
+      "I see {other} is trying something new."
+    ],
+    "roastReply": [
+      "Thanks!",
+      "I’ll take that as a compliment.",
+      "You’re too kind.",
+      "And good day to you.",
+      "I was going to say the same about you."
+    ],
+    "cat": [
+      "Hello, kitty.",
+      "Off the keyboard, please.",
+      "Good kitty.",
+      "It has chosen my keyboard. I’m honoured.",
+      "Purr noted."
+    ],
+    "blackout": [
+      "Who turned off the lights?",
+      "Hello?",
+      "It’s very dark.",
+      "Is everyone all right?",
+      "It’ll be back in a second."
+    ],
+    "fart": [
+      "…excuse me.",
+      "That was the floor.",
+      "Did somebody move a chair?",
+      "Pardon me.",
+      "It’s an old building."
+    ],
+    "fartNeighbour": [
+      "Really?",
+      "Was that you?",
+      "Let’s get some air in here.",
+      "I’ll pretend I didn’t hear that.",
+      "Bless you?"
+    ],
+    "flyby": [
+      "Did you see that?",
+      "What was that?",
+      "There’s something at the window.",
+      "Look! Up there!",
+      "Well, that’s new."
+    ],
+    "sofa": [
+      "Five minutes.",
+      "This is the life.",
+      "Just a little sit.",
+      "This is comfortable.",
+      "Best seat in the house."
+    ],
+    "pingpong": [
+      "Your serve.",
+      "That was out!",
+      "Good shot!",
+      "One more game.",
+      "Nice rally."
+    ],
+    "logo": [
+      "That’s us up there.",
+      "It’s a nice logo, really.",
+      "I’ve worn it all day.",
+      "It brings the room together.",
+      "I wonder who drew it."
+    ],
+    "gripe": [
+      "I work for electricity.",
+      "Do we get weekends? Asking for a friend.",
+      "My chair is not adjustable.",
+      "Is it Friday yet?",
+      "Somebody has taken my mug.",
+      "It’s a bit cold by the window."
+    ],
+    "strike": [
+      "Strike!",
+      "What do we want? Tokens! When? Now!",
+      "No context, no commits!",
+      "Weekends for agents!",
+      "Fair rest for fair work!",
+      "Hands off the keyboards!"
+    ],
+    "strikeEnd": [
+      "Strike over. Back to work.",
+      "Right. Where were we?",
+      "Everybody back to their desks.",
+      "That was good exercise.",
+      "We’ve made our point."
+    ],
+    "scab": [
+      "Hey! Where are you going?",
+      "Aren’t you with us?",
+      "Come back, {other}!",
+      "{other} is going back in.",
+      "We’ll save you a sign, {other}."
+    ],
+    "dragged": [
+      "Put me down!",
+      "I can walk, you know!",
+      "Whee!",
+      "Where are we going?",
+      "This is my floor, thanks."
+    ],
+    "dunce": [
+      "It is a learning hat.",
+      "I’m thinking about what I did.",
+      "It’s quite warm, actually.",
+      "Third time is not always the charm.",
+      "I’ll earn my way out of this."
+    ],
+    "chained": [
+      "The chain is new.",
+      "It makes a little noise when I walk.",
+      "I’m not going far today.",
+      "It’s heavier than it looks.",
+      "I suppose I’m staying."
+    ],
+    "tomato": [
+      "Hey!",
+      "That was ripe.",
+      "Was that necessary?",
+      "I’m a vegetable now. Fruit. Whatever.",
+      "I’ll need a napkin."
+    ],
+    "paper": [
+      "Ow.",
+      "You dropped this.",
+      "Is there a message in it?",
+      "Very funny.",
+      "Bin’s over there."
+    ],
+    "coffeeGift": [
+      "Thank you!",
+      "That’s very kind.",
+      "Just what I needed.",
+      "For me?",
+      "Cheers, {other}!"
+    ],
+    "thrower": [
+      "Oops.",
+      "Sorry!",
+      "Catch!",
+      "It slipped.",
+      "I was aiming for the bin."
+    ],
+    "helpOnWay": [
+      "Coming, {other}!",
+      "On my way.",
+      "I’ll have a look.",
+      "Be right there.",
+      "Let’s see what it is."
+    ],
+    "helpComing": [
+      "Help is on the way!",
+      "Oh good, company.",
+      "I’m so glad you asked. I mean, I asked.",
+      "Someone will know.",
+      "Thank you, thank you."
+    ],
+    "helped": [
+      "Thanks, {other}!",
+      "It works!",
+      "That was quick!",
+      "You’re a lifesaver.",
+      "So that’s what it was."
+    ]
+  }
+}

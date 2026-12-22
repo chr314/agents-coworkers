@@ -1,0 +1,240 @@
+{
+  "atlas": "furniture.atlas.json",
+  "kinds": {
+    "banner": {
+      "name": "Banner",
+      "layer": "wall",
+      "size": {
+        "w": 132,
+        "h": 24
+      },
+      "art": [
+        {
+          "f": "banner",
+          "x": 0,
+          "y": 0
+        }
+      ]
+    },
+    "notices": {
+      "name": "Noticeboard",
+      "layer": "wall",
+      "size": {
+        "w": 92,
+        "h": 40
+      },
+      "art": [
+        {
+          "f": "notices",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "spots": [
+        {
+          "role": "board",
+          "x": 46,
+          "y": 6,
+          "from": "floor",
+          "face": "up"
+        },
+        {
+          "role": "board",
+          "x": 18,
+          "y": 6,
+          "from": "floor",
+          "face": "up"
+        },
+        {
+          "role": "board",
+          "x": 74,
+          "y": 6,
+          "from": "floor",
+          "face": "up"
+        },
+        {
+          "role": "board",
+          "x": -10,
+          "y": 6,
+          "from": "floor",
+          "face": "up"
+        },
+        {
+          "role": "board",
+          "x": 102,
+          "y": 6,
+          "from": "floor",
+          "face": "up"
+        }
+      ]
+    },
+    "kettle": {
+      "name": "The kettle",
+      "layer": "wall",
+      "size": {
+        "w": 50,
+        "h": 37
+      },
+      "art": [
+        {
+          "f": "kettle",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "spots": [
+        {
+          "role": "coffee",
+          "x": 14,
+          "y": 8,
+          "from": "floor",
+          "pose": "drink"
+        },
+        {
+          "role": "coffee",
+          "x": -12,
+          "y": 8,
+          "from": "floor",
+          "pose": "drink"
+        },
+        {
+          "role": "coffee",
+          "x": 40,
+          "y": 8,
+          "from": "floor",
+          "pose": "drink"
+        },
+        {
+          "role": "coffee",
+          "x": -38,
+          "y": 8,
+          "from": "floor",
+          "pose": "drink"
+        }
+      ]
+    },
+    "brazier": {
+      "name": "Brazier",
+      "layer": "floor",
+      "size": {
+        "w": 22,
+        "h": 30
+      },
+      "footprint": {
+        "x": 2,
+        "y": 22,
+        "w": 18,
+        "h": 8
+      },
+      "layers": [
+        {
+          "z": 30,
+          "pieces": [
+            {
+              "f": "brazier",
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        {
+          "z": 31,
+          "pieces": [
+            {
+              "x": 0,
+              "y": 0,
+              "anim": {
+                "frames": [
+                  {
+                    "f": "fire-0",
+                    "x": 1,
+                    "y": -5,
+                    "ticks": 2
+                  },
+                  {
+                    "f": "fire-1",
+                    "x": 1,
+                    "y": -5,
+                    "ticks": 2
+                  },
+                  {
+                    "f": "fire-2",
+                    "x": 1,
+                    "y": -5,
+                    "ticks": 2
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "spots": [
+        {
+          "role": "lounge",
+          "x": -8,
+          "y": 28,
+          "face": "right"
+        },
+        {
+          "role": "lounge",
+          "x": 30,
+          "y": 28,
+          "face": "left"
+        }
+      ]
+    },
+    "placards": {
+      "name": "Placards",
+      "layer": "floor",
+      "size": {
+        "w": 40,
+        "h": 54
+      },
+      "footprint": {
+        "x": 6,
+        "y": 44,
+        "w": 28,
+        "h": 10
+      },
+      "layers": [
+        {
+          "z": 54,
+          "pieces": [
+            {
+              "f": "placards",
+              "x": 0,
+              "y": 0
+            }
+          ]
+        }
+      ]
+    },
+    "soapbox": {
+      "name": "Soapbox",
+      "layer": "floor",
+      "size": {
+        "w": 30,
+        "h": 30
+      },
+      "footprint": {
+        "x": 2,
+        "y": 20,
+        "w": 26,
+        "h": 10
+      },
+      "layers": [
+        {
+          "z": 30,
+          "pieces": [
+            {
+              "f": "soapbox",
+              "x": 0,
+              "y": 0
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

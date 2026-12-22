@@ -1,0 +1,35 @@
+# Weekly, each kind in one pull request, which CI then checks like any other. Bun itself is not
+# among them: change packageManager in package.json and the Dockerfile's two FROM lines together
+# (a test checks they agree).
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      actions:
+        patterns: ["*"]
+
+  - package-ecosystem: bun
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      dependencies:
+        patterns: ["*"]
+        update-types: [minor, patch]
+
+  # Claude Code, for the plugin's checks in CI.
+  - package-ecosystem: npm
+    directory: /.github/tools
+    schedule:
+      interval: weekly
+
+  - package-ecosystem: docker
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      bun:
+        patterns: ["*"]

@@ -1,0 +1,14 @@
+{
+  "id": "union",
+  "name": "Union rep",
+  "about": "Grievances, statutory breaks and formal complaints about the kettle.",
+  "rooms": {
+    "hall": "rooms/hall.json"
+  },
+  "lines": {
+    "clean": "lines/clean.json",
+    "cheeky": "lines/cheeky.json",
+    "rude": "lines/rude.json"
+  },
+  "furniture": "furniture/furniture.json"
+}

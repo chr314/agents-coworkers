@@ -1,0 +1,211 @@
+{
+  "atlas": "furniture.atlas.json",
+  "kinds": {
+    "poster-grow": {
+      "name": "Poster: grow",
+      "layer": "wall",
+      "size": {
+        "w": 32,
+        "h": 38
+      },
+      "art": [
+        {
+          "f": "poster-grow",
+          "x": 0,
+          "y": 0
+        }
+      ]
+    },
+    "poster-align": {
+      "name": "Poster: align",
+      "layer": "wall",
+      "size": {
+        "w": 32,
+        "h": 38
+      },
+      "art": [
+        {
+          "f": "poster-align",
+          "x": 0,
+          "y": 0
+        }
+      ]
+    },
+    "slides": {
+      "name": "Slides",
+      "layer": "wall",
+      "size": {
+        "w": 92,
+        "h": 40
+      },
+      "art": [
+        {
+          "f": "slides",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "spots": [
+        {
+          "role": "board",
+          "x": 46,
+          "y": 6,
+          "from": "floor",
+          "face": "up"
+        },
+        {
+          "role": "board",
+          "x": 18,
+          "y": 6,
+          "from": "floor",
+          "face": "up"
+        },
+        {
+          "role": "board",
+          "x": 74,
+          "y": 6,
+          "from": "floor",
+          "face": "up"
+        },
+        {
+          "role": "board",
+          "x": -10,
+          "y": 6,
+          "from": "floor",
+          "face": "up"
+        },
+        {
+          "role": "board",
+          "x": 102,
+          "y": 6,
+          "from": "floor",
+          "face": "up"
+        }
+      ]
+    },
+    "table": {
+      "name": "Meeting table",
+      "layer": "floor",
+      "size": {
+        "w": 84,
+        "h": 34
+      },
+      "footprint": {
+        "x": 0,
+        "y": 14,
+        "w": 84,
+        "h": 20
+      },
+      "layers": [
+        {
+          "z": 34,
+          "pieces": [
+            {
+              "f": "table",
+              "x": 0,
+              "y": 0
+            }
+          ]
+        }
+      ],
+      "spots": [
+        {
+          "role": "lounge",
+          "x": 20,
+          "y": 42,
+          "face": "up"
+        },
+        {
+          "role": "lounge",
+          "x": 42,
+          "y": 42,
+          "face": "up"
+        },
+        {
+          "role": "lounge",
+          "x": 64,
+          "y": 42,
+          "face": "up"
+        }
+      ]
+    },
+    "rollup": {
+      "name": "Roll-up banner",
+      "layer": "floor",
+      "size": {
+        "w": 24,
+        "h": 52
+      },
+      "footprint": {
+        "x": 1,
+        "y": 46,
+        "w": 22,
+        "h": 6
+      },
+      "layers": [
+        {
+          "z": 52,
+          "pieces": [
+            {
+              "f": "rollup",
+              "x": 0,
+              "y": 0
+            }
+          ]
+        }
+      ]
+    },
+    "award": {
+      "name": "Award",
+      "layer": "floor",
+      "size": {
+        "w": 22,
+        "h": 46
+      },
+      "footprint": {
+        "x": 1,
+        "y": 38,
+        "w": 20,
+        "h": 8
+      },
+      "layers": [
+        {
+          "z": 46,
+          "pieces": [
+            {
+              "f": "award",
+              "x": 0,
+              "y": 0
+            }
+          ]
+        }
+      ]
+    },
+    "kiosk": {
+      "name": "Suggestion machine",
+      "layer": "floor",
+      "size": {
+        "w": 26,
+        "h": 50
+      },
+      "footprint": {
+        "x": 2,
+        "y": 40,
+        "w": 22,
+        "h": 10
+      },
+      "layers": [
+        {
+          "z": 50,
+          "pieces": [
+            {
+              "f": "kiosk",
+              "x": 0,
+              "y": 0
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

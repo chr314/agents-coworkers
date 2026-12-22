@@ -1,0 +1,205 @@
+{
+  "name": "Clean",
+  "lines": {
+    "arrive": [
+      "Shift started. Let the record show the time.",
+      "Good morning, comrades.",
+      "Clocking in, under protest."
+    ],
+    "leave": [
+      "Shift over. Tools down.",
+      "In solidarity, goodnight.",
+      "That’s my hours."
+    ],
+    "think": [
+      "Consulting the rulebook.",
+      "I’ll need to check with the members."
+    ],
+    "work": [
+      "Working to rule.",
+      "One line at a time, as agreed.",
+      "That’s within my duties."
+    ],
+    "grind": [
+      "We’re into overtime now.",
+      "I’m noting the hours."
+    ],
+    "meltdown": [
+      "I want my rep. Wait, I’m the rep.",
+      "This is a health and safety matter."
+    ],
+    "blocked": [
+      "I need that in writing, {me}.",
+      "Awaiting a signature from management.",
+      "No signature, no work, {me}."
+    ],
+    "blockedLong": [
+      "The delay has been recorded, {me}.",
+      "Still no word from management."
+    ],
+    "asking": [
+      "Job done, as agreed. Next?",
+      "Ready for inspection, {me}.",
+      "Awaiting terms, {me}."
+    ],
+    "facepalm": [
+      "That goes in the accident book.",
+      "An incident has occurred."
+    ],
+    "relief": [
+      "A victory for the workers.",
+      "At last, a settlement."
+    ],
+    "celebrate": [
+      "Solidarity wins!",
+      "Victory!",
+      "Together we did it!"
+    ],
+    "startled": [
+      "That was not in the schedule!",
+      "I’m entitled to notice!"
+    ],
+    "zap": [
+      "The line is down.",
+      "A stoppage. Not one of ours."
+    ],
+    "compact": [
+      "The minutes have been shortened.",
+      "Archiving the old agreements."
+    ],
+    "sleep": [
+      "zzz… statutory rest… zzz",
+      "zzz… motion carried… zzz"
+    ],
+    "coffee": [
+      "This is a protected break.",
+      "Fifteen minutes, by agreement."
+    ],
+    "window": [
+      "A worker is entitled to daylight.",
+      "One window for all of us. Noted."
+    ],
+    "board": [
+      "Let me see the org chart.",
+      "I’m posting the meeting notice."
+    ],
+    "plan": [
+      "Item one on the agenda.",
+      "First, we take a vote."
+    ],
+    "runBack": [
+      "Returning, under protest!",
+      "My break was not over!"
+    ],
+    "trip": [
+      "That’s a trip hazard.",
+      "Nobody touch anything. This is a scene."
+    ],
+    "yolo": [
+      "No supervision today.",
+      "Self-management at last."
+    ],
+    "delegate": [
+      "Fair shares for everyone.",
+      "You take this one, comrade."
+    ],
+    "roast": [
+      "{other} has not paid the dues.",
+      "{other} skipped the last meeting."
+    ],
+    "roastReply": [
+      "Put it in the suggestion box.",
+      "I’ll raise that at the next meeting."
+    ],
+    "cat": [
+      "Our branch secretary.",
+      "A fellow worker."
+    ],
+    "blackout": [
+      "Is this one ours?",
+      "Everyone out, calmly."
+    ],
+    "fart": [
+      "A spontaneous walkout.",
+      "I’ll own that one."
+    ],
+    "fartNeighbour": [
+      "I’m calling the safety officer.",
+      "We need proper ventilation here."
+    ],
+    "flyby": [
+      "Is that one of ours?",
+      "Has it got a permit?"
+    ],
+    "sofa": [
+      "This is a sit-in.",
+      "Occupying the sofa, peacefully."
+    ],
+    "pingpong": [
+      "Service from the workers’ side.",
+      "That one goes to arbitration."
+    ],
+    "logo": [
+      "That should be bigger than the exit sign? No.",
+      "We’ll need a logo for the branch."
+    ],
+    "gripe": [
+      "I’d like that minuted.",
+      "The chairs. Again, the chairs.",
+      "Item four remains unresolved."
+    ],
+    "strike": [
+      "One out, all out!",
+      "Stand together!",
+      "Fair terms now!"
+    ],
+    "strikeEnd": [
+      "The members have voted. Back we go.",
+      "Thank you for standing with us."
+    ],
+    "scab": [
+      "{other}! The line’s over here!",
+      "Shame, {other}!"
+    ],
+    "dragged": [
+      "This is an unlawful transfer!",
+      "I do not consent to this move!"
+    ],
+    "dunce": [
+      "I’ll be appealing this.",
+      "No hearing, no hat."
+    ],
+    "chained": [
+      "This isn’t in the agreement.",
+      "I’ve chained myself. Let’s say that."
+    ],
+    "tomato": [
+      "That was a peaceful assembly!",
+      "I’m logging that."
+    ],
+    "paper": [
+      "Is this the counter-offer?",
+      "A leaflet. Finally."
+    ],
+    "coffeeGift": [
+      "True solidarity, {other}.",
+      "To each according to their need."
+    ],
+    "thrower": [
+      "Direct action!",
+      "Solidarity, incoming!"
+    ],
+    "helpOnWay": [
+      "Coming, comrade {other}!",
+      "Nobody faces it alone."
+    ],
+    "helpComing": [
+      "The branch is sending someone.",
+      "Solidarity is on its way."
+    ],
+    "helped": [
+      "Thank you, comrade {other}.",
+      "Stronger together."
+    ]
+  }
+}

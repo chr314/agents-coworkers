@@ -1,0 +1,254 @@
+{
+  "id": "headquarters",
+  "version": 1,
+  "name": "Headquarters",
+  "size": {
+    "w": 480,
+    "h": 270
+  },
+  "wallH": 64,
+  "surfaces": {
+    "wall": {
+      "style": "plain",
+      "color": "#eef1f5",
+      "trim": "#2d6cdf",
+      "skirting": "#7d8797"
+    },
+    "floor": {
+      "style": "tiles",
+      "color": "#59606d",
+      "alt": "#535a67"
+    }
+  },
+  "props": [
+    {
+      "kind": "door",
+      "x": 18,
+      "y": 16
+    },
+    {
+      "kind": "clock",
+      "x": 62,
+      "y": 28
+    },
+    {
+      "kind": "corporate/poster-grow",
+      "x": 82,
+      "y": 12
+    },
+    {
+      "kind": "window",
+      "x": 128,
+      "y": 12,
+      "w": 88
+    },
+    {
+      "kind": "corporate/slides",
+      "x": 230,
+      "y": 12
+    },
+    {
+      "kind": "corporate/poster-align",
+      "x": 344,
+      "y": 12
+    },
+    {
+      "kind": "coffee",
+      "x": 396,
+      "y": 22
+    },
+    {
+      "kind": "cooler",
+      "x": 452,
+      "y": 18
+    },
+    {
+      "kind": "rug",
+      "x": 176,
+      "y": 186,
+      "w": 128,
+      "h": 60,
+      "color": "#3b4a63"
+    },
+    {
+      "kind": "corporate/table",
+      "x": 198,
+      "y": 188
+    },
+    {
+      "kind": "corporate/rollup",
+      "x": 20,
+      "y": 192
+    },
+    {
+      "kind": "corporate/award",
+      "x": 74,
+      "y": 198
+    },
+    {
+      "kind": "plant",
+      "x": 118,
+      "y": 244
+    },
+    {
+      "kind": "sofa",
+      "x": 330,
+      "y": 204,
+      "w": 56,
+      "color": "#2d6cdf"
+    },
+    {
+      "kind": "corporate/kiosk",
+      "x": 400,
+      "y": 194
+    },
+    {
+      "kind": "plant",
+      "x": 444,
+      "y": 244
+    },
+    {
+      "kind": "plant",
+      "x": 470,
+      "y": 76
+    },
+    {
+      "kind": "plant",
+      "x": 470,
+      "y": 266
+    },
+    {
+      "kind": "plant",
+      "x": 10,
+      "y": 266
+    }
+  ],
+  "desks": [
+    {
+      "x": 52,
+      "y": 108
+    },
+    {
+      "x": 52,
+      "y": 160,
+      "spare": true
+    },
+    {
+      "x": 112,
+      "y": 108
+    },
+    {
+      "x": 112,
+      "y": 160,
+      "spare": true
+    },
+    {
+      "x": 172,
+      "y": 108
+    },
+    {
+      "x": 172,
+      "y": 160,
+      "spare": true
+    },
+    {
+      "x": 308,
+      "y": 108
+    },
+    {
+      "x": 308,
+      "y": 160,
+      "spare": true
+    },
+    {
+      "x": 368,
+      "y": 108
+    },
+    {
+      "x": 368,
+      "y": 160,
+      "spare": true
+    },
+    {
+      "x": 428,
+      "y": 108
+    },
+    {
+      "x": 428,
+      "y": 160,
+      "spare": true
+    }
+  ],
+  "spots": [
+    {
+      "role": "overflow",
+      "x": 76,
+      "y": 262
+    },
+    {
+      "role": "overflow",
+      "x": 122,
+      "y": 262
+    },
+    {
+      "role": "overflow",
+      "x": 168,
+      "y": 262
+    },
+    {
+      "role": "overflow",
+      "x": 214,
+      "y": 262
+    },
+    {
+      "role": "overflow",
+      "x": 260,
+      "y": 262
+    },
+    {
+      "role": "overflow",
+      "x": 306,
+      "y": 262
+    },
+    {
+      "role": "overflow",
+      "x": 352,
+      "y": 262
+    },
+    {
+      "role": "overflow",
+      "x": 398,
+      "y": 262
+    },
+    {
+      "role": "overflow",
+      "x": 444,
+      "y": 262
+    },
+    {
+      "role": "picket",
+      "x": 240,
+      "y": 84
+    },
+    {
+      "role": "picket",
+      "x": 184,
+      "y": 84
+    },
+    {
+      "role": "picket",
+      "x": 296,
+      "y": 84
+    },
+    {
+      "role": "picket",
+      "x": 128,
+      "y": 84
+    },
+    {
+      "role": "picket",
+      "x": 352,
+      "y": 84
+    }
+  ]
+}

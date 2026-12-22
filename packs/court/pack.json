@@ -1,0 +1,14 @@
+{
+  "id": "court",
+  "name": "Medieval court",
+  "about": "Peasants, scribes and a liege who rules by prompt: feudal work, honest mud and a dragon in the dependencies.",
+  "rooms": {
+    "hall": "rooms/hall.json"
+  },
+  "lines": {
+    "clean": "lines/clean.json",
+    "cheeky": "lines/cheeky.json",
+    "rude": "lines/rude.json"
+  },
+  "furniture": "furniture/furniture.json"
+}

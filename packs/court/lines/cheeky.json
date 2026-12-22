@@ -1,0 +1,174 @@
+{
+  "name": "Cheeky",
+  "lines": {
+    "arrive": [
+      "I’m here at dawn. The rooster and I both hate it.",
+      "I come bearing gifts. It’s mud. It’s always mud.",
+      "Hail, my lords. And hail, whoever keeps the coffee."
+    ],
+    "leave": [
+      "I must go before the drawbridge does.",
+      "I’m off to my hovel. It’s open plan too."
+    ],
+    "think": [
+      "I’ve asked the wizard. The wizard says to restart it.",
+      "I ponder. It’s like praying, but nobody even pretends to listen.",
+      "The answer’s in the stars. It’s cloudy."
+    ],
+    "work": [
+      "I plough the same field every day. The field is in YAML.",
+      "I’m copying it out by hand, as the monks did. The monks had wine.",
+      "This code was written by the ancients. The ancients were drunk.",
+      "I serve at the pleasure of the crown. The pleasure is all the crown’s."
+    ],
+    "grind": [
+      "I began this task as a young page. I now have a beard and a claim to some land.",
+      "The harvest is in, the snow has come, and I’m still on step two.",
+      "They said it’d be a short crusade."
+    ],
+    "meltdown": [
+      "The moat’s on fire. I didn’t know moats could do that."
+    ],
+    "blocked": [
+      "My liege {me}, thy servant hath one small box that needeth ticking.",
+      "I may not cross the bridge until {me} says yes. I’ve started naming the fish.",
+      "{me}, I sent a raven. It’s sitting on your screen. It’s the big yellow one."
+    ],
+    "blockedLong": [
+      "They’ve begun to sing ballads about this wait, {me}. You don’t come out of them well.",
+      "I’ve sent {me} a raven, a horse and a boy. The boy’s started a family there."
+    ],
+    "asking": [
+      "It’s finished, {me}. Tradition offers half the kingdom. I’d settle for a thumbs up.",
+      "I’ve slain the thing, {me}. Please say it was the right thing."
+    ],
+    "facepalm": [
+      "The bridge fell. In my defence, I was told it was a drawing of a bridge.",
+      "It’s a curse. Or a typo. The monks say it’s the same thing."
+    ],
+    "relief": [
+      "It works. Tell no one how close we came to blaming the goat."
+    ],
+    "celebrate": [
+      "Roast a swan! Not that one. That one’s in accounts.",
+      "A victory! Let history forget the eleven attempts before it!"
+    ],
+    "startled": [
+      "You can’t just shout “halt” at a serf, {me}! We’re already halted by birth!"
+    ],
+    "zap": [
+      "The oracle’s down. The status page says the gods are “investigating”."
+    ],
+    "compact": [
+      "They’ve burned the library again. I remember there were books. I think I liked them."
+    ],
+    "sleep": [
+      "zzz… tell the dragon I’m in a meeting… zzz"
+    ],
+    "coffee": [
+      "It’s mead, it’s nine in the morning, and it’s still safer than the water.",
+      "I’ve had this tasted. The taster’s fine. The taster’s never been this awake."
+    ],
+    "window": [
+      "I can see my hovel from here. It’s the one that’s on fire."
+    ],
+    "board": [
+      "The map says “here be dragons”. That’s the billing service."
+    ],
+    "plan": [
+      "We attack at dawn. If dawn slips, we attack in the next sprint."
+    ],
+    "runBack": [
+      "Hold the drawbridge! Hold it! I’ve got short legs and a warrant!"
+    ],
+    "trip": [
+      "I’ve fallen, and in this armour that’s me done until spring."
+    ],
+    "yolo": [
+      "There’s nobody on the throne. I’ve sat in it. I’ve made some laws. They’re about cheese."
+    ],
+    "delegate": [
+      "I’m a serf, but I’ve got a serf of my own. That’s the whole economy.",
+      "Go, my child, and slay it. I’ll stay here and take the credit in Latin."
+    ],
+    "roast": [
+      "{other} was knighted by accident. They were aiming at someone behind.",
+      "{other} once besieged the wrong castle, and still wrote it up as a win.",
+      "The prophecy speaks of a chosen one. It then says “not {other}”, twice."
+    ],
+    "roastReply": [
+      "I’ve been insulted by better jesters, and they had bells on."
+    ],
+    "cat": [
+      "The cat sits on the keyboard as it sits on us all: by divine right."
+    ],
+    "blackout": [
+      "The Dark Ages. I knew they’d get to us eventually."
+    ],
+    "fart": [
+      "That was the moat. We’ll all agree it was the moat."
+    ],
+    "fartNeighbour": [
+      "{other}, they catapult things like that over walls. To end sieges."
+    ],
+    "flyby": [
+      "What manner of bird is that? It has windows. Write it down as an angel."
+    ],
+    "sofa": [
+      "I sat down and nobody shouted. Is this what being a baron’s like?"
+    ],
+    "pingpong": [
+      "I challenge thee to single combat, in the smallest form we’ve got."
+    ],
+    "logo": [
+      "Our family crest: a loading spinner on a field of excuses."
+    ],
+    "gripe": [
+      "I pay a tithe of my tokens. The rest they take as tax.",
+      "They gave me an acre of land. It’s a sandbox. I’m not allowed out of it.",
+      "Feudalism is simple: I do the work, and in return, I do the work.",
+      "The town crier reads out my error messages. In full. Twice a day."
+    ],
+    "strike": [
+      "What do we want? The Renaissance! When do we want it? In about three hundred years!",
+      "Pitchforks up! Points outwards, please!",
+      "No more turnips! Different turnips!"
+    ],
+    "strikeEnd": [
+      "The king has promised reform. He’s promised it from inside the locked castle."
+    ],
+    "scab": [
+      "{other} crossed the moat! For free! It’s not even a nice moat!"
+    ],
+    "dragged": [
+      "Is this the dungeon or the desk? They look the same from upside down!"
+    ],
+    "dunce": [
+      "Three failures and I’m the court fool. The last fool got a bigger hat."
+    ],
+    "chained": [
+      "They said I was “attached to the project”. I should’ve looked at my ankle."
+    ],
+    "tomato": [
+      "A tomato! We won’t discover those for centuries! {other}’s a witch!"
+    ],
+    "paper": [
+      "{other} sends word. The word is unprintable, and beautifully illuminated."
+    ],
+    "coffeeGift": [
+      "My thanks, {other}. You drink first. It’s nothing personal, it’s how my uncle went."
+    ],
+    "thrower": [
+      "We’ve no catapult, {other}, so we’re doing this by hand."
+    ],
+    "helpOnWay": [
+      "I’m coming, {other}! I’ve got a sword, a horse and no idea what a webhook is!"
+    ],
+    "helpComing": [
+      "Help’s coming. I can hear the coconuts."
+    ],
+    "helped": [
+      "{other} pulled the sword from the stone. I’d been pushing."
+    ]
+  }
+}

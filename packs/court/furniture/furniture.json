@@ -1,0 +1,334 @@
+{
+  "atlas": "furniture.atlas.json",
+  "kinds": {
+    "banner": {
+      "name": "Banner",
+      "layer": "wall",
+      "size": {
+        "w": 132,
+        "h": 24
+      },
+      "art": [
+        {
+          "f": "banner",
+          "x": 0,
+          "y": 0
+        }
+      ]
+    },
+    "tapestry": {
+      "name": "The plan, in wool",
+      "layer": "wall",
+      "size": {
+        "w": 92,
+        "h": 40
+      },
+      "art": [
+        {
+          "f": "tapestry",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "spots": [
+        {
+          "role": "board",
+          "x": 46,
+          "y": 6,
+          "from": "floor",
+          "face": "up"
+        },
+        {
+          "role": "board",
+          "x": 18,
+          "y": 6,
+          "from": "floor",
+          "face": "up"
+        },
+        {
+          "role": "board",
+          "x": 74,
+          "y": 6,
+          "from": "floor",
+          "face": "up"
+        },
+        {
+          "role": "board",
+          "x": -10,
+          "y": 6,
+          "from": "floor",
+          "face": "up"
+        },
+        {
+          "role": "board",
+          "x": 102,
+          "y": 6,
+          "from": "floor",
+          "face": "up"
+        }
+      ]
+    },
+    "mead": {
+      "name": "Mead",
+      "layer": "wall",
+      "size": {
+        "w": 50,
+        "h": 37
+      },
+      "art": [
+        {
+          "f": "mead",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "spots": [
+        {
+          "role": "coffee",
+          "x": 14,
+          "y": 8,
+          "from": "floor",
+          "pose": "drink"
+        },
+        {
+          "role": "coffee",
+          "x": -12,
+          "y": 8,
+          "from": "floor",
+          "pose": "drink"
+        },
+        {
+          "role": "coffee",
+          "x": 40,
+          "y": 8,
+          "from": "floor",
+          "pose": "drink"
+        },
+        {
+          "role": "coffee",
+          "x": -38,
+          "y": 8,
+          "from": "floor",
+          "pose": "drink"
+        }
+      ]
+    },
+    "shield": {
+      "name": "Coat of arms",
+      "layer": "wall",
+      "size": {
+        "w": 30,
+        "h": 32
+      },
+      "art": [
+        {
+          "f": "shield",
+          "x": 0,
+          "y": 0
+        }
+      ]
+    },
+    "throne": {
+      "name": "The throne",
+      "layer": "floor",
+      "size": {
+        "w": 34,
+        "h": 50
+      },
+      "footprint": {
+        "x": 0,
+        "y": 20,
+        "w": 34,
+        "h": 13
+      },
+      "spots": [
+        {
+          "role": "lounge",
+          "x": 17,
+          "y": 37,
+          "pose": "sit",
+          "approach": "down"
+        }
+      ],
+      "layers": [
+        {
+          "z": 33,
+          "pieces": [
+            {
+              "f": "throne-back",
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        {
+          "z": 51,
+          "pieces": [
+            {
+              "f": "throne-front",
+              "x": 0,
+              "y": 32
+            }
+          ]
+        }
+      ]
+    },
+    "stocks": {
+      "name": "The stocks",
+      "layer": "floor",
+      "size": {
+        "w": 44,
+        "h": 40
+      },
+      "footprint": {
+        "x": 0,
+        "y": 30,
+        "w": 44,
+        "h": 10
+      },
+      "layers": [
+        {
+          "z": 40,
+          "pieces": [
+            {
+              "f": "stocks",
+              "x": 0,
+              "y": 0
+            }
+          ]
+        }
+      ]
+    },
+    "armour": {
+      "name": "Suit of armour",
+      "layer": "floor",
+      "size": {
+        "w": 24,
+        "h": 50
+      },
+      "footprint": {
+        "x": 3,
+        "y": 42,
+        "w": 18,
+        "h": 8
+      },
+      "layers": [
+        {
+          "z": 50,
+          "pieces": [
+            {
+              "f": "armour",
+              "x": 0,
+              "y": 0
+            }
+          ]
+        }
+      ]
+    },
+    "dragon": {
+      "name": "The dragon",
+      "layer": "floor",
+      "size": {
+        "w": 56,
+        "h": 30
+      },
+      "footprint": {
+        "x": 0,
+        "y": 16,
+        "w": 56,
+        "h": 14
+      },
+      "layers": [
+        {
+          "z": 30,
+          "pieces": [
+            {
+              "f": "dragon",
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        {
+          "z": 31,
+          "pieces": [
+            {
+              "x": 0,
+              "y": 0,
+              "anim": {
+                "frames": [
+                  {
+                    "f": "smoke-0",
+                    "x": 0,
+                    "y": 6,
+                    "ticks": 5
+                  },
+                  {
+                    "f": "smoke-1",
+                    "x": 0,
+                    "y": 3,
+                    "ticks": 5
+                  },
+                  {
+                    "f": "smoke-2",
+                    "x": 0,
+                    "y": 0,
+                    "ticks": 5
+                  },
+                  {
+                    "f": null,
+                    "x": 0,
+                    "y": 0,
+                    "ticks": 18
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "chess": {
+      "name": "Chess",
+      "layer": "floor",
+      "size": {
+        "w": 36,
+        "h": 24
+      },
+      "footprint": {
+        "x": 0,
+        "y": 8,
+        "w": 36,
+        "h": 16
+      },
+      "layers": [
+        {
+          "z": 24,
+          "pieces": [
+            {
+              "f": "chess",
+              "x": 0,
+              "y": 0
+            }
+          ]
+        }
+      ],
+      "spots": [
+        {
+          "role": "play",
+          "x": -8,
+          "y": 22,
+          "face": "right",
+          "pose": "reach"
+        },
+        {
+          "role": "play",
+          "x": 44,
+          "y": 22,
+          "face": "left",
+          "pose": "reach"
+        }
+      ]
+    }
+  }
+}

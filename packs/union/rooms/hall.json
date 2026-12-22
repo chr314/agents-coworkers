@@ -1,0 +1,241 @@
+{
+  "id": "hall",
+  "version": 1,
+  "name": "The union hall",
+  "size": {
+    "w": 480,
+    "h": 260
+  },
+  "wallH": 64,
+  "surfaces": {
+    "wall": {
+      "style": "brick",
+      "color": "#8d5a48",
+      "alt": "#74473a",
+      "trim": "#2f6f4f",
+      "skirting": "#3d2f26"
+    },
+    "floor": {
+      "style": "planks",
+      "color": "#a98660",
+      "alt": "#977551"
+    }
+  },
+  "props": [
+    {
+      "kind": "union/kettle",
+      "x": 18,
+      "y": 27
+    },
+    {
+      "kind": "union/notices",
+      "x": 86,
+      "y": 14
+    },
+    {
+      "kind": "union/banner",
+      "x": 192,
+      "y": 9
+    },
+    {
+      "kind": "window",
+      "x": 338,
+      "y": 12,
+      "w": 64
+    },
+    {
+      "kind": "clock",
+      "x": 418,
+      "y": 28
+    },
+    {
+      "kind": "door",
+      "x": 438,
+      "y": 16
+    },
+    {
+      "kind": "union/placards",
+      "x": 24,
+      "y": 190
+    },
+    {
+      "kind": "union/brazier",
+      "x": 118,
+      "y": 204
+    },
+    {
+      "kind": "rug",
+      "x": 196,
+      "y": 190,
+      "w": 120,
+      "h": 50,
+      "color": "#2f6f4f"
+    },
+    {
+      "kind": "beanbag",
+      "x": 212,
+      "y": 200,
+      "color": "#6b4327"
+    },
+    {
+      "kind": "beanbag",
+      "x": 246,
+      "y": 200,
+      "color": "#6b4327"
+    },
+    {
+      "kind": "beanbag",
+      "x": 280,
+      "y": 200,
+      "color": "#6b4327"
+    },
+    {
+      "kind": "union/soapbox",
+      "x": 344,
+      "y": 204
+    },
+    {
+      "kind": "bookshelf",
+      "x": 408,
+      "y": 188
+    },
+    {
+      "kind": "plant",
+      "x": 470,
+      "y": 252
+    }
+  ],
+  "desks": [
+    {
+      "x": 60,
+      "y": 106
+    },
+    {
+      "x": 60,
+      "y": 156,
+      "spare": true
+    },
+    {
+      "x": 132,
+      "y": 106
+    },
+    {
+      "x": 132,
+      "y": 156,
+      "spare": true
+    },
+    {
+      "x": 204,
+      "y": 106
+    },
+    {
+      "x": 204,
+      "y": 156,
+      "spare": true
+    },
+    {
+      "x": 276,
+      "y": 106
+    },
+    {
+      "x": 276,
+      "y": 156,
+      "spare": true
+    },
+    {
+      "x": 348,
+      "y": 106
+    },
+    {
+      "x": 348,
+      "y": 156,
+      "spare": true
+    },
+    {
+      "x": 420,
+      "y": 106
+    },
+    {
+      "x": 420,
+      "y": 156,
+      "spare": true
+    }
+  ],
+  "spots": [
+    {
+      "role": "overflow",
+      "x": 76,
+      "y": 252
+    },
+    {
+      "role": "overflow",
+      "x": 122,
+      "y": 252
+    },
+    {
+      "role": "overflow",
+      "x": 168,
+      "y": 252
+    },
+    {
+      "role": "overflow",
+      "x": 214,
+      "y": 252
+    },
+    {
+      "role": "overflow",
+      "x": 260,
+      "y": 252
+    },
+    {
+      "role": "overflow",
+      "x": 306,
+      "y": 252
+    },
+    {
+      "role": "overflow",
+      "x": 352,
+      "y": 252
+    },
+    {
+      "role": "overflow",
+      "x": 398,
+      "y": 252
+    },
+    {
+      "role": "overflow",
+      "x": 444,
+      "y": 252
+    },
+    {
+      "role": "picket",
+      "x": 240,
+      "y": 82
+    },
+    {
+      "role": "picket",
+      "x": 184,
+      "y": 82
+    },
+    {
+      "role": "picket",
+      "x": 296,
+      "y": 82
+    },
+    {
+      "role": "picket",
+      "x": 128,
+      "y": 82
+    },
+    {
+      "role": "picket",
+      "x": 352,
+      "y": 82
+    },
+    {
+      "role": "picket",
+      "x": 156,
+      "y": 82
+    }
+  ]
+}

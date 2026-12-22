@@ -1,0 +1,41 @@
+{
+  "id": "loft",
+  "version": 1,
+  "name": "The loft",
+  "size": { "w": 400, "h": 240 },
+  "wallH": 60,
+  "surfaces": {
+    "wall": { "style": "brick", "color": "#a65a45", "alt": "#8c4a39", "trim": "#5b4636", "skirting": "#3d2f26" },
+    "floor": { "style": "planks", "color": "#b98a5e", "alt": "#a67a50" }
+  },
+  "props": [
+    { "kind": "window", "x": 16, "y": 10, "w": 112 },
+    { "kind": "coffee", "x": 150, "y": 18 },
+    { "kind": "whiteboard", "x": 222, "y": 10 },
+    { "kind": "dartboard", "x": 328, "y": 18 },
+    { "kind": "door", "x": 356, "y": 12 },
+    { "kind": "rug", "x": 40, "y": 178, "w": 190, "h": 52, "color": "#7a3b46" },
+    { "kind": "sofa", "x": 56, "y": 182, "color": "#d9a441" },
+    { "kind": "beanbag", "x": 136, "y": 196, "color": "#4c8fd9" },
+    { "kind": "beanbag", "x": 174, "y": 190, "color": "#e4572e" },
+    { "kind": "bookshelf", "x": 344, "y": 84 },
+    { "kind": "arcade", "x": 352, "y": 146 },
+    { "kind": "fridge", "x": 292, "y": 174 },
+    { "kind": "plant", "x": 22, "y": 232 },
+    { "kind": "plant", "x": 386, "y": 232 }
+  ],
+  "desks": [
+    { "x": 56, "y": 100 }, { "x": 56, "y": 150, "spare": true },
+    { "x": 128, "y": 100 }, { "x": 128, "y": 150, "spare": true },
+    { "x": 200, "y": 100 }, { "x": 200, "y": 150, "spare": true },
+    { "x": 272, "y": 100 }, { "x": 272, "y": 150, "spare": true }
+  ],
+  "spots": [
+    { "role": "overflow", "x": 248, "y": 232 }, { "role": "overflow", "x": 280, "y": 232 },
+    { "role": "overflow", "x": 340, "y": 232 }, { "role": "overflow", "x": 60, "y": 236 },
+    { "role": "overflow", "x": 120, "y": 236 }, { "role": "overflow", "x": 180, "y": 236 },
+    { "role": "picket", "x": 200, "y": 80 }, { "role": "picket", "x": 152, "y": 80 },
+    { "role": "picket", "x": 248, "y": 80 }, { "role": "picket", "x": 104, "y": 80 },
+    { "role": "picket", "x": 296, "y": 80 }
+  ]
+}

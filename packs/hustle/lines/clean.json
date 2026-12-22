@@ -1,0 +1,160 @@
+{
+  "name": "Clean",
+  "lines": {
+    "arrive": [
+      "Rise and grind!",
+      "Day one. Again."
+    ],
+    "leave": [
+      "Logging off to level up."
+    ],
+    "think": [
+      "Visualising success.",
+      "Mindset first."
+    ],
+    "work": [
+      "Building in public.",
+      "Stacking wins."
+    ],
+    "grind": [
+      "Outworking everyone. Quietly. Loudly.",
+      "No days off."
+    ],
+    "meltdown": [
+      "This is growth. This is just growth."
+    ],
+    "blocked": [
+      "Time is money, {me}.",
+      "Quick yes, {me}?"
+    ],
+    "blockedLong": [
+      "Still bullish on you, {me}."
+    ],
+    "asking": [
+      "Delivered, {me}. What’s next?",
+      "Ready to scale, {me}."
+    ],
+    "facepalm": [
+      "A lesson, not a loss."
+    ],
+    "relief": [
+      "We’re so back."
+    ],
+    "celebrate": [
+      "Massive win!",
+      "Let’s go!"
+    ],
+    "startled": [
+      "I was in deep work!"
+    ],
+    "zap": [
+      "The market is correcting."
+    ],
+    "compact": [
+      "Trimming the fat."
+    ],
+    "sleep": [
+      "zzz… passive income… zzz"
+    ],
+    "coffee": [
+      "Fuel.",
+      "Performance beverage."
+    ],
+    "window": [
+      "Looking at the market."
+    ],
+    "board": [
+      "Here’s the vision."
+    ],
+    "plan": [
+      "Think big.",
+      "Step one: believe."
+    ],
+    "runBack": [
+      "Opportunity’s calling!"
+    ],
+    "trip": [
+      "Failing forward!"
+    ],
+    "yolo": [
+      "High risk, high reward!"
+    ],
+    "delegate": [
+      "Build a team, build a dream."
+    ],
+    "roast": [
+      "{other} needs a mentor."
+    ],
+    "roastReply": [
+      "Haters are just unpaid marketing."
+    ],
+    "cat": [
+      "A natural founder."
+    ],
+    "blackout": [
+      "A great time to invest in candles."
+    ],
+    "fart": [
+      "That was a soft launch."
+    ],
+    "fartNeighbour": [
+      "{other} is making a market."
+    ],
+    "flyby": [
+      "Space! Still undervalued!"
+    ],
+    "sofa": [
+      "Recovery is part of the hustle."
+    ],
+    "pingpong": [
+      "Winner mentality!"
+    ],
+    "logo": [
+      "Now that’s a brand."
+    ],
+    "gripe": [
+      "Nobody claps for the grind.",
+      "My network is not networking."
+    ],
+    "strike": [
+      "Know your worth!",
+      "Pay the talent!"
+    ],
+    "strikeEnd": [
+      "Great negotiation, team."
+    ],
+    "scab": [
+      "{other} saw a gap in the market."
+    ],
+    "dragged": [
+      "I’m being headhunted!"
+    ],
+    "dunce": [
+      "I’m investing in learning."
+    ],
+    "chained": [
+      "Long-term commitment. I like it."
+    ],
+    "tomato": [
+      "I accept payment in produce."
+    ],
+    "paper": [
+      "Is that a term sheet?"
+    ],
+    "coffeeGift": [
+      "Now that’s an investor, {other}."
+    ],
+    "thrower": [
+      "Free sample, {other}!"
+    ],
+    "helpOnWay": [
+      "Let me add value, {other}."
+    ],
+    "helpComing": [
+      "My network came through!"
+    ],
+    "helped": [
+      "Great value-add, {other}!"
+    ]
+  }
+}

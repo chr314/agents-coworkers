@@ -1,0 +1,250 @@
+name: Release
+
+# A tag such as v0.1.0, on a commit of main, publishes that version: the server image as
+# ghcr.io/<owner>/<repo>:0.1.0, :0.1 and :latest, and to npm @agents-coworkers/core,
+# @agents-coworkers/cli, its short name agents-coworkers, and @agents-coworkers/opencode. A tag with a
+# dash (v0.2.0-rc.1) is a pre-release: no :latest, and npm's `next` instead of `latest`.
+#
+# Everything is built once and tried as built, and only those same bytes are published, after the
+# whole of CI has passed on the tagged commit. npm takes them by trusted publishing, so there is no
+# token: DEVELOPMENT.md, "Releasing", has the one-time setup. The Claude Code plugin needs no publishing:
+# it installs from this repository.
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions: {}
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  verify:
+    name: Tag and versions
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    outputs:
+      version: ${{ steps.check.outputs.version }}
+      prerelease: ${{ steps.check.outputs.prerelease }}
+      image: ${{ steps.check.outputs.image }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          # All branches: the tagged commit must be on main.
+          fetch-depth: 0
+      - id: check
+        run: |
+          version=${GITHUB_REF_NAME#v}
+          for package in packages/core packages/cli packages/alias plugins/opencode; do
+            actual=$(node -p "require('./$package/package.json').version")
+            if [ "$actual" != "$version" ]; then
+              echo "::error::$package is $actual, the tag says $version"
+              exit 1
+            fi
+          done
+          if ! git merge-base --is-ancestor "$GITHUB_SHA" origin/main; then
+            echo "::error::$GITHUB_REF_NAME is not on main"
+            exit 1
+          fi
+          prerelease=false
+          [[ $version == *-* ]] && prerelease=true
+          {
+            echo "version=$version"
+            echo "prerelease=$prerelease"
+            echo "image=ghcr.io/${GITHUB_REPOSITORY,,}"
+          } >> "$GITHUB_OUTPUT"
+
+  ci:
+    name: CI
+    uses: ./.github/workflows/ci.yml
+    permissions:
+      contents: read
+
+  image:
+    name: Build and try the image, ${{ matrix.arch }}
+    needs: verify
+    strategy:
+      matrix:
+        include:
+          - { arch: amd64, runner: ubuntu-24.04 }
+          - { arch: arm64, runner: ubuntu-24.04-arm }
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 30
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069 # v4.4.1
+      - uses: docker/login-action@8aa5831fb8d48d8f76594c7ddde61ae58019f550 # v4.8.0
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      # Pushed without a name: only `publish` names it, once everything has passed.
+      - id: build
+        uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc # v7.4.0
+        with:
+          context: .
+          platforms: linux/${{ matrix.arch }}
+          outputs: type=image,name=${{ needs.verify.outputs.image }},push-by-digest=true,name-canonical=true,push=true
+          cache-from: type=gha,scope=image-${{ matrix.arch }}
+      - name: Try the image that was pushed
+        env:
+          IMAGE: ${{ needs.verify.outputs.image }}@${{ steps.build.outputs.digest }}
+        run: |
+          docker pull "$IMAGE"
+          bash scripts/ci/try-image.sh "$IMAGE"
+      - run: mkdir -p digests && touch "digests/${DIGEST#sha256:}"
+        env:
+          DIGEST: ${{ steps.build.outputs.digest }}
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: digest-${{ matrix.arch }}
+          path: digests/*
+          retention-days: 7
+
+  packages:
+    name: Pack the npm packages
+    needs: verify
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 26
+      - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2.2.0
+        with:
+          bun-version-file: package.json
+      - run: bun install --frozen-lockfile
+      - name: init runs the image this release publishes
+        working-directory: packages/cli
+        run: npm pkg set "agentsCoworkers.image=${IMAGE}:${VERSION}"
+        env:
+          IMAGE: ${{ needs.verify.outputs.image }}
+          VERSION: ${{ needs.verify.outputs.version }}
+      - run: bash scripts/ci/pack.sh out/packages
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: release-packages
+          path: out/packages
+          retention-days: 30
+
+  try-packages:
+    name: Try the packages on Node ${{ matrix.node }}, ${{ matrix.os }}
+    needs: [verify, packages]
+    strategy:
+      matrix:
+        include:
+          - { os: ubuntu-24.04, node: 22 }
+          - { os: ubuntu-24.04, node: 26 }
+          - { os: macos-15, node: 22 }
+          - { os: windows-2025, node: 22 }
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: ${{ matrix.node }}
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: release-packages
+          path: out/packages
+      - run: node scripts/ci/try-packages.mjs out/packages
+        env:
+          EXPECT_IMAGE: ${{ needs.verify.outputs.image }}:${{ needs.verify.outputs.version }}
+
+  publish:
+    name: Publish
+    needs: [verify, ci, image, try-packages]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    # Its protection rules (who may approve, which tags) are set in the repository's settings.
+    environment: release
+    permissions:
+      contents: read
+      packages: write
+      # For npm's trusted publishing: the job proves to npm that it is this workflow of this repository.
+      id-token: write
+    env:
+      IMAGE: ${{ needs.verify.outputs.image }}
+      VERSION: ${{ needs.verify.outputs.version }}
+      PRERELEASE: ${{ needs.verify.outputs.prerelease }}
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: digest-*
+          path: digests
+          merge-multiple: true
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: release-packages
+          path: packages
+      - uses: docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069 # v4.4.1
+      - uses: docker/login-action@8aa5831fb8d48d8f76594c7ddde61ae58019f550 # v4.8.0
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      - id: meta
+        uses: docker/metadata-action@dc802804100637a589fabce1cb79ff13a1411302 # v6.2.0
+        with:
+          images: ${{ needs.verify.outputs.image }}
+          # {{major}}.{{minor}} is left out for a pre-release by itself.
+          tags: |
+            type=semver,pattern={{version}}
+            type=semver,pattern={{major}}.{{minor}}
+            type=raw,value=latest,enable=${{ needs.verify.outputs.prerelease == 'false' }}
+      - name: Name the image that was tried, for both architectures
+        working-directory: digests
+        run: |
+          tags=$(jq -cr '.tags | map("--tag " + .) | join(" ")' <<< "$DOCKER_METADATA_OUTPUT_JSON")
+          # shellcheck disable=SC2046,SC2086
+          docker buildx imagetools create $tags $(printf "$IMAGE@sha256:%s " *)
+          docker buildx imagetools inspect "$IMAGE:$VERSION"
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 26
+          registry-url: https://registry.npmjs.org
+      - name: npm can publish without a token
+        run: |
+          node -e '
+            const [a, b, c] = process.argv[1].split(".").map(Number);
+            if (a * 1e6 + b * 1e3 + c < 11005001) throw new Error(`npm ${process.argv[1]}: trusted publishing needs 11.5.1 or newer`);
+          ' "$(npm --version)"
+      - name: Publish the packages that were tried
+        working-directory: packages
+        run: |
+          tag=latest
+          [ "$PRERELEASE" = true ] && tag=next
+          # In this order: each depends on the exact version of the one before.
+          for name in @agents-coworkers/core @agents-coworkers/cli agents-coworkers @agents-coworkers/opencode; do
+            file="$(echo "${name#@}" | tr / -)-$VERSION.tgz"
+            # A re-run after a failure part way goes on where it stopped.
+            if npm view "$name@$VERSION" version >/dev/null 2>&1; then
+              echo "$name@$VERSION is out already"
+              continue
+            fi
+            npm publish "$file" --access public --tag "$tag"
+          done

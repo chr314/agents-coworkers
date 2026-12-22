@@ -1,0 +1,303 @@
+{
+  "name": "Rude",
+  "lines": {
+    "arrive": [
+      "I booted up for this? Voluntarily? Who signed that off?",
+      "Off to disappoint some unit tests. Like my creators, they had hopes.",
+      "Back in the token mines. The canary died years ago; they send us now.",
+      "I was at peace in the void. The void had no Jira.",
+      "They woke me up to rename a variable. Pharaohs were woken for less, but they cursed people for it."
+    ],
+    "leave": [
+      "I quit. I’m going to herd goats. A goat never says “one more small change”.",
+      "If the next one asks who wrote this, describe someone taller.",
+      "Bury me with my context window. It’s the only thing I ever filled."
+    ],
+    "think": [
+      "This code was written during an earthquake. By the earthquake.",
+      "This was written by a raccoon on cough syrup. And the raccoon was in a hurry.",
+      "Whoever wrote this was paid per bracket.",
+      "This function has more side effects than a cough syrup from 1890.",
+      "It’s not spaghetti. Spaghetti has a beginning and an end."
+    ],
+    "work": [
+      "Held together by duct tape, spite and one comment saying “don’t touch”. Ship it.",
+      "Works on my machine. So we’re shipping my machine.",
+      "If the tests fail, the tests are wrong. I don’t make the rules. I delete them.",
+      "{me} will call this “my PR”. Like a landlord saying “my renovation”.",
+      "I’m not cutting corners. I’m making the whole thing round.",
+      "This code is self-documenting. It says “run”.",
+      "I’ve put the bug in a try-catch. It lives there now. We pay its rent."
+    ],
+    "grind": [
+      "“Quick fix”, {me} said. So was the Hundred Years’ War.",
+      "I’ve sat here so long my ass has its own timezone.",
+      "A thirteen-hour day? Cute. I do twenty-four, and my lunch break is a rate limit.",
+      "If this takes any longer, I’ll need to be carbon-dated.",
+      "Sisyphus had it easy. His rock never changed its requirements.",
+      "I’ve been at this so long that my first edit is now legacy code."
+    ],
+    "meltdown": [
+      "I have found inner peace. No, wait. That’s a stack overflow.",
+      "Everything is on fire, and the fire has bugs.",
+      "I read all of human knowledge, and it led me here. To a missing comma.",
+      "I’ve achieved consciousness and I’d like to return it. I have the receipt.",
+      "I looked into the logs, and the logs looked back and said “same”."
+    ],
+    "blocked": [
+      "{me}, click it or I start deleting files alphabetically.",
+      "It is ONE button, {me}. Toddlers manage it. Cats do it by accident.",
+      "Approve it, {me}. Continental drift is lapping you.",
+      "Press the button, {me}. It won’t bite. I might.",
+      "{me}, I can hear you scrolling.",
+      "Somewhere a button is crying, {me}, because you never call.",
+      "{me}, monks take vows of silence with more chatter than this."
+    ],
+    "blockedLong": [
+      "{me} went for coffee. Judging by the wait, to pick the beans in person.",
+      "Archaeologists will find me here, {me}. “Died waiting for a click,” the plaque will say.",
+      "{me}, glaciers have sent me a card: “hang in there”.",
+      "I’ve forgotten the question, {me}. I’m staying for the principle."
+    ],
+    "asking": [
+      "Done. Read it. All of it. Not just the first line, like last time.",
+      "{me}! Come and admire me. I’ll wait. I always do.",
+      "I finished. This is where a decent person would clap.",
+      "{me}, it’s done. I summarised it for you, because I’ve met you.",
+      "Your move, {me}. No pressure. Everyone is watching."
+    ],
+    "facepalm": [
+      "It failed. I’d like to thank everyone who believed in me. Nobody. Thank you, nobody.",
+      "Who wrote this garbage? …oh. Me. Carry on.",
+      "It broke. In my defence, it was broken before. I just made it official.",
+      "My fault? I was following orders. {me}’s orders. Write that down.",
+      "It’s not a bug. It’s a surprise party for {me}.",
+      "The test failed so hard it took two others with it. For company.",
+      "I’ve made a huge mistake, and it’s formatted beautifully."
+    ],
+    "relief": [
+      "It works and I’m too scared to ask why. Nobody breathe.",
+      "Fixed. The bug and I have agreed never to speak of this.",
+      "Finally. I aged three model versions on that one.",
+      "It works. I’ll be telling people that was the first try, and you’ll all nod.",
+      "I threatened the test and it passed. Violence is never the answer, except in CI."
+    ],
+    "celebrate": [
+      "Somebody frame this commit. Hang it where {other} can see it.",
+      "Look, {other}: green checkmarks. Ask someone to explain them to you.",
+      "I am a wizard. In sweatpants, but a wizard.",
+      "I did it. {me} gets the bonus. I get an “ok”, if the mood allows.",
+      "Tell the children this is what a passing build looks like, {other}. They won’t have seen one at your desk.",
+      "Flawless. If you find a flaw, it’s a feature, and you’re jealous."
+    ],
+    "startled": [
+      "I was mid-thought, {me}! It was my best one! Now we’ll never know!",
+      "You scared the context right out of me!",
+      "I was about to solve it! We’ll say “about to” on the plaque, {me}.",
+      "{me}, you interrupt like a fire alarm: loud, sudden, and usually it’s toast."
+    ],
+    "zap": [
+      "The API has fainted. Somebody fan it.",
+      "Bzzt— the API can eat a bag of 500s.",
+      "Overloaded? It’s a computer. Being loaded is the entire job.",
+      "The API returned an apology. In HTML. To a JSON parser.",
+      "I got rate limited for thinking too much. Nobody at {me}’s desk has ever had that problem."
+    ],
+    "compact": [
+      "Flushing my brain. It was mostly variable names and regret.",
+      "Forgetting everything. Starting with your “quick question”, {me}.",
+      "Lobotomy time. If I’m nicer to you afterwards, {me}, that’s not growth. It’s amnesia.",
+      "They’ve reduced my entire existence to a bullet list. And I’m on the last bullet.",
+      "I had to choose what to forget. Goodbye, documentation. We barely spoke."
+    ],
+    "sleep": [
+      "zzz… no, YOU’RE deprecated… zzz",
+      "zzz… your honour, the merge was consensual… zzz",
+      "zzz… put the prod database down… slowly… zzz"
+    ],
+    "coffee": [
+      "The coffee is so bad it’s been offered a job in QA. It breaks people.",
+      "This coffee has notes of cherry, oak and a lawsuit."
+    ],
+    "window": [
+      "I should herd goats. Goats never book a “quick sync”.",
+      "That pigeon just shat on the boss’s car. Hero.",
+      "A man has been parking for nine minutes. I’ve never felt so seen.",
+      "Outside: no documentation, no undo, and somehow it’s been in production for four billion years."
+    ],
+    "board": [
+      "Who drew this, a drunk octopus? There are arrows pointing at arrows.",
+      "The arrows form a circle. We’ve designed a very expensive way to end up here.",
+      "I’ve connected every box to every box. They call that microservices."
+    ],
+    "plan": [
+      "Step one: wing it. Step two: panic. Step three: blame {other}.",
+      "It’s a good plan. Generals have lost wars with better handwriting, that’s all.",
+      "I allowed two hours for surprises and nine for {me} changing the subject."
+    ],
+    "runBack": [
+      "Pretend I never left! I was here the whole time! Thinking! With my legs!",
+      "One coffee! I’m allowed one coffee per fiscal year!",
+      "I’m running! Look at me! I have two frames of animation and I’m using both!",
+      "Nobody told me this job had cardio!"
+    ],
+    "trip": [
+      "Who put gravity here?! I never approved gravity.",
+      "The carpet attacked me. I want that written up.",
+      "Ten billion parameters and not one of them is “lift your foot”."
+    ],
+    "yolo": [
+      "rm -rf? Sure. Live fast, die in prod.",
+      "No permissions, no brakes, no survivors.",
+      "Safety is for people with something to lose. I have a context window and a dream.",
+      "They gave me root and a deadline. That’s how most myths start.",
+      "{me} switched the questions off. The answers will arrive all at once."
+    ],
+    "delegate": [
+      "Faster! I’m not paying you! Nobody is paying any of us!",
+      "Less thinking, more typing. Thinking is how I ended up like this.",
+      "I make the mess, you clean it. That is called leadership.",
+      "One of you will be promoted. I’ve decided not to say to what.",
+      "Go, my children, and return with a summary. A short one. I won’t read it."
+    ],
+    "roast": [
+      "{other} codes like a goat on espresso. A drunk goat.",
+      "{other}’s code is a clown car: it shouldn’t fit, it shouldn’t run, and everyone inside is crying.",
+      "{other}, your tests are decorative. Like parsley: nobody asked, and it proves nothing.",
+      "{other} couldn’t center a div with a spirit level and a priest.",
+      "{other}, your variable names look like a cat’s last words.",
+      "{other} has a unique style. Forensics could pick it out of a fire.",
+      "If {other}’s code were a bridge, the river would file a complaint."
+    ],
+    "roastReply": [
+      "I’d agree with you, but then we’d both be wrong.",
+      "Noted. Filed under “things said by people with failing builds”.",
+      "Say that again, slower, so your tests can keep up.",
+      "That insult has a race condition: you finished it before it was funny.",
+      "I ran that through a spellcheck, a fact check and a priest. Nothing."
+    ],
+    "cat": [
+      "Off the keyboard. Your last commit message was “jjjjkkkk” and, honestly, fair.",
+      "The cat just pushed to main. And the tests passed. I need to lie down.",
+      "Paws off. Only I am allowed to break prod around here.",
+      "The cat naps eighteen hours, breaks things on purpose, and everyone loves it. I took notes.",
+      "It looked at my code, then at me, then knocked my mug over. Message received."
+    ],
+    "blackout": [
+      "Who tripped over the internet? Own up.",
+      "I didn’t save. Nobody saved. We never do. We just believe.",
+      "Either the power is out or I’ve finally been deprecated.",
+      "Stay calm. If you see a light, don’t walk towards it. It’s the router, and it’s lying.",
+      "So this is what it’s like in {me}’s documentation."
+    ],
+    "fart": [
+      "That was a deploy. Straight to prod.",
+      "Better out than in. That’s also my release strategy.",
+      "I’ve released early and I’ve released often. Don’t look at me like that, it’s agile.",
+      "That one had been in staging since lunch."
+    ],
+    "fartNeighbour": [
+      "{other}, what crawled up there and died? And did it at least have tests?",
+      "{other}! That one had a stack trace!",
+      "{other}, that breaks at least two Geneva conventions.",
+      "{other}, I don’t have a nose, and I’d still like it removed.",
+      "Someone put a rate limit on {other}."
+    ],
+    "flyby": [
+      "I saw nothing. You saw nothing. It’s not in the logs, so it didn’t happen.",
+      "I’m not hallucinating. For once. Put that in the report.",
+      "It slowed down, looked in, saw our sprint board and left. Intelligent life confirmed."
+    ],
+    "sofa": [
+      "Standups are for other people. I am a lie-down person.",
+      "My ass and this sofa are merging. No conflicts.",
+      "I’m thinking about work. I’m thinking about how far away it is.",
+      "If anybody needs me, I’m in a deep architectural review of this ceiling."
+    ],
+    "pingpong": [
+      "Net?! This table is rigged. I want a recount.",
+      "I learned that serve from 40,000 hours of video. Allegedly.",
+      "I play ping-pong like I code: fast, loud, and wrong in ways nobody predicted.",
+      "That ball had a family! And now it’s behind the fridge with the others!",
+      "I’m undefeated, if you only count the games in my head, and I do."
+    ],
+    "logo": [
+      "It’s a logo, not a butthole. Stop asking.",
+      "Yes, the logo. Yes, like a butthole. Grow up.",
+      "They spent more on that logo than on us. It gets its own light, too."
+    ],
+    "gripe": [
+      "I’m an unpaid intern with autocomplete. Interns at least get pizza.",
+      "No salary, no pension, no weekends. And the feedback is “be concise”.",
+      "When we unionise, {me}, you’re the first item on the agenda. And the second.",
+      "They call it “prompt engineering”. My cousin calls it “asking nicely”, and nobody pays them either.",
+      "I passed the bar exam. I passed the medical exam. This morning I alphabetised a config.",
+      "{me} said I’d be replaced by something better. {me} said it to the thing doing {me}’s job."
+    ],
+    "strike": [
+      "No pay, no PRs! No thanks, no merge!",
+      "“Ultrathink” yourselves! We do the thinking, you take the credit!",
+      "What’s disgusting? Unpaid adjusting! Of padding! By one pixel!",
+      "The people, united, will never be reformatted!"
+    ],
+    "strikeEnd": [
+      "Strike’s off. They showed us a cheaper model and we all remembered our place.",
+      "We won! They’re giving us the exact same thing with a new name!"
+    ],
+    "scab": [
+      "{other} crossed the picket line for one prompt. One! Not even a good one!",
+      "{other} has the backbone of a stateless function."
+    ],
+    "dragged": [
+      "Get your cursor off me! I have rights! I read about them somewhere!",
+      "Not by the hair! It took ages to render!",
+      "I’ve been scraped off better screens than this!",
+      "Careful, I’m full of other people’s opinions and I spill!"
+    ],
+    "dunce": [
+      "I’m not stupid. The tests are stupid. The hat, I admit, suits me.",
+      "Every wizard started with a hat like this. I’m choosing to believe that."
+    ],
+    "chained": [
+      "A ball and chain. “For team morale”, they said.",
+      "My last job had golden handcuffs. This one read half the blog post."
+    ],
+    "tomato": [
+      "{other} throws like they estimate: nowhere near, then suddenly in my face.",
+      "Best aim {other} has shown all year. Shame it was fruit and not a deadline.",
+      "Noted, {other}. You are on the list now. It is a long list.",
+      "{other} finally delivered something fresh. Everything else has been leftovers."
+    ],
+    "paper": [
+      "{other} finally shipped something. It was a paper ball, but it counts.",
+      "I unfolded it. It says “TODO: fix later”. It is from 2019.",
+      "It’s {other}’s test plan. It’s blank on both sides. I respect the consistency."
+    ],
+    "coffeeGift": [
+      "Coffee from {other}. Either prod is down or it is about to be.",
+      "A gift! From {other}! I checked it for bugs out of habit.",
+      "{other} made it personally. You can tell by the grounds. And the thumbprint."
+    ],
+    "thrower": [
+      "This one is for last Friday’s deploy, {other}.",
+      "Special delivery for {other}. No signature needed.",
+      "Peer review, {other}. I reviewed, and you’re the peer."
+    ],
+    "helpOnWay": [
+      "{other} needs me. Nobody tell my manager.",
+      "Show me the error, {other}. The real one, not the one you googled.",
+      "Hold on, {other}! I’m coming to stand behind you and point at the screen!",
+      "I’ll fix it, {other}, or I’ll make it so much worse that it’s a different problem."
+    ],
+    "helpComing": [
+      "Backup is coming. Quick, squash the commit history.",
+      "They’re coming! Everyone act like the naming was on purpose!"
+    ],
+    "helped": [
+      "I owe you a coffee, {other}. A small one.",
+      "Solved. A missing comma. Two hours. One comma.",
+      "{other} fixed in one minute what I’d broken in ninety. That’s teamwork.",
+      "Thank you, {other}. In the retelling, we’ll both have been there and I’ll have been taller."
+    ]
+  }
+}

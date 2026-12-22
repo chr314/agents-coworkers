@@ -1,0 +1,49 @@
+{
+  "id": "office",
+  "version": 1,
+  "name": "The office",
+  "size": { "w": 480, "h": 270 },
+  "wallH": 64,
+  "surfaces": {
+    "wall": { "style": "plain", "color": "#e9e1cf", "trim": "#d8cfba", "skirting": "#8b6f4e" },
+    "floor": { "style": "tiles", "color": "#6f7f95", "alt": "#69788e" }
+  },
+  "props": [
+    { "kind": "door", "x": 18, "y": 16 },
+    { "kind": "clock", "x": 58, "y": 28 },
+    { "kind": "window", "x": 72, "y": 12 },
+    { "kind": "whiteboard", "x": 178, "y": 12 },
+    { "kind": "logo", "x": 277, "y": 14 },
+    { "kind": "window", "x": 300, "y": 12 },
+    { "kind": "coffee", "x": 390, "y": 22 },
+    { "kind": "cooler", "x": 445, "y": 18 },
+    { "kind": "rug", "x": 162, "y": 192, "w": 156, "h": 56 },
+    { "kind": "plant", "x": 470, "y": 76 },
+    { "kind": "plant", "x": 10, "y": 266 },
+    { "kind": "plant", "x": 470, "y": 266 },
+    { "kind": "plant", "x": 132, "y": 242 },
+    { "kind": "sofa", "x": 178, "y": 198 },
+    { "kind": "pingpong", "x": 264, "y": 210 },
+    { "kind": "rack", "x": 46, "y": 196 },
+    { "kind": "fridge", "x": 336, "y": 194 },
+    { "kind": "printer", "x": 404, "y": 211 }
+  ],
+  "desks": [
+    { "x": 60, "y": 108 }, { "x": 60, "y": 160, "spare": true },
+    { "x": 132, "y": 108 }, { "x": 132, "y": 160, "spare": true },
+    { "x": 204, "y": 108 }, { "x": 204, "y": 160, "spare": true },
+    { "x": 276, "y": 108 }, { "x": 276, "y": 160, "spare": true },
+    { "x": 348, "y": 108 }, { "x": 348, "y": 160, "spare": true },
+    { "x": 420, "y": 108 }, { "x": 420, "y": 160, "spare": true }
+  ],
+  "spots": [
+    { "role": "overflow", "x": 140, "y": 262 }, { "role": "overflow", "x": 108, "y": 262 },
+    { "role": "overflow", "x": 330, "y": 262 }, { "role": "overflow", "x": 372, "y": 262 },
+    { "role": "overflow", "x": 250, "y": 262 }, { "role": "overflow", "x": 76, "y": 262 },
+    { "role": "overflow", "x": 404, "y": 262 }, { "role": "overflow", "x": 290, "y": 262 },
+    { "role": "overflow", "x": 180, "y": 262 }, { "role": "overflow", "x": 440, "y": 262 },
+    { "role": "picket", "x": 240, "y": 84 }, { "role": "picket", "x": 184, "y": 84 },
+    { "role": "picket", "x": 296, "y": 84 }, { "role": "picket", "x": 128, "y": 84 },
+    { "role": "picket", "x": 352, "y": 84 }, { "role": "picket", "x": 408, "y": 84 }
+  ]
+}

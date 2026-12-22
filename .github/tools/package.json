@@ -1,0 +1,7 @@
+{
+  "private": true,
+  "description": "Programs CI uses that are not part of the project: Claude Code, for the plugin's checks. Dependabot keeps them current.",
+  "devDependencies": {
+    "@anthropic-ai/claude-code": "2.1.354"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "name": "@agents-coworkers/cli",
+  "version": "0.1.0",
+  "description": "Puts your Claude Code, Codex and OpenCode sessions on your team's pixel-art office screen, with the team chat in each of them. Sends only coarse status, never project names, prompts, commands or files.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chr314/agents-coworkers.git",
+    "directory": "packages/cli"
+  },
+  "homepage": "https://github.com/chr314/agents-coworkers#readme",
+  "bin": {
+    "agents-coworkers": "dist/bin.js"
+  },
+  "files": [
+    "dist/",
+    "assets/",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@agents-coworkers/core": "0.1.0"
+  },
+  "keywords": [
+    "claude-code",
+    "codex",
+    "opencode",
+    "office",
+    "status",
+    "display",
+    "chat"
+  ],
+  "agentsCoworkers": {
+    "image": ""
+  },
+  "scripts": {
+    "build": "rm -rf dist && tsc -p tsconfig.build.json",
+    "assets": "node scripts/assets.ts",
+    "prepack": "node ../../scripts/compile.ts && node scripts/assets.ts",
+    "typecheck": "tsc -p ."
+  }
+}

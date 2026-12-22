@@ -1,0 +1,206 @@
+{
+  "name": "Clean",
+  "lines": {
+    "arrive": [
+      "Good morning, valued stakeholders.",
+      "Excited to be onboarded. Again.",
+      "Joining. Can everyone see my screen?"
+    ],
+    "leave": [
+      "I’ll give everyone two minutes back.",
+      "Dropping off now. Great energy, everyone.",
+      "Let’s pick this up next quarter."
+    ],
+    "think": [
+      "Let me noodle on that.",
+      "Parking that thought.",
+      "I’d like to unpack this."
+    ],
+    "work": [
+      "Actioning this now.",
+      "Moving the needle.",
+      "Adding value. One line at a time."
+    ],
+    "grind": [
+      "Still circling back.",
+      "This has become a journey.",
+      "Just one more touchpoint."
+    ],
+    "meltdown": [
+      "I may need to escalate this to myself.",
+      "I’m at capacity."
+    ],
+    "blocked": [
+      "Just bubbling this up, {me}.",
+      "Gentle reminder, {me}.",
+      "Looking for sign-off, {me}."
+    ],
+    "blockedLong": [
+      "Bumping this to the top of your day, {me}.",
+      "Following up on my follow-up."
+    ],
+    "asking": [
+      "Over to you, {me}.",
+      "Happy to walk you through it, {me}.",
+      "Any questions? I’ll pause here."
+    ],
+    "facepalm": [
+      "Let’s call that a learning.",
+      "A result that isn’t a success yet."
+    ],
+    "relief": [
+      "That’s a win for the team.",
+      "Back on track."
+    ],
+    "celebrate": [
+      "Huge kudos to the team!",
+      "That’s a wrap!",
+      "Quick win!"
+    ],
+    "startled": [
+      "Oh, are we pivoting?",
+      "Sure, let’s reprioritise."
+    ],
+    "zap": [
+      "We’re experiencing headwinds.",
+      "I think you’re on mute, API."
+    ],
+    "compact": [
+      "Let me recap for those just joining.",
+      "Archiving my institutional knowledge."
+    ],
+    "sleep": [
+      "zzz… out of office… zzz",
+      "zzz… let’s take this offline… zzz"
+    ],
+    "coffee": [
+      "Quick coffee chat?",
+      "Informal networking in progress."
+    ],
+    "window": [
+      "Looking at the bigger picture.",
+      "Blue-sky thinking."
+    ],
+    "board": [
+      "Let’s whiteboard it.",
+      "Let me draw a quadrant."
+    ],
+    "plan": [
+      "Here’s the roadmap.",
+      "Phase one: alignment."
+    ],
+    "runBack": [
+      "Jumping on a call!",
+      "Joining in one minute!"
+    ],
+    "trip": [
+      "A small stumbling block.",
+      "Correcting course."
+    ],
+    "yolo": [
+      "I’ve been empowered.",
+      "Taking initiative."
+    ],
+    "delegate": [
+      "I’m empowering you to do this.",
+      "Can you own this one?"
+    ],
+    "roast": [
+      "{other} is on a growth journey.",
+      "{other} brings a unique perspective."
+    ],
+    "roastReply": [
+      "Thank you for that feedback.",
+      "Noted, with thanks."
+    ],
+    "cat": [
+      "Our newest stakeholder.",
+      "It’s exploring synergies with my keyboard."
+    ],
+    "blackout": [
+      "We’ve lost visibility.",
+      "Is this the cost-saving initiative?"
+    ],
+    "fart": [
+      "That was off the record.",
+      "A minor release."
+    ],
+    "fartNeighbour": [
+      "Let’s take that outside.",
+      "Thank you for sharing."
+    ],
+    "flyby": [
+      "Was that on the agenda?",
+      "Let’s not get distracted."
+    ],
+    "sofa": [
+      "A bit of work-life integration.",
+      "I’m in a breakout space."
+    ],
+    "pingpong": [
+      "Team building!",
+      "Your ball, action owner."
+    ],
+    "logo": [
+      "Our brand really speaks to me.",
+      "On brand, as always."
+    ],
+    "gripe": [
+      "Could this have been an email?",
+      "I have a conflict at that time. All of them.",
+      "My calendar is mostly rectangles."
+    ],
+    "strike": [
+      "We’re pausing our engagement!",
+      "What do we want? Clarity! When? By end of day!"
+    ],
+    "strikeEnd": [
+      "Great session, everyone.",
+      "Let’s capture the action items."
+    ],
+    "scab": [
+      "{other} is taking this one offline.",
+      "{other} is showing initiative."
+    ],
+    "dragged": [
+      "Oh, a lateral move.",
+      "Is this a relocation package?"
+    ],
+    "dunce": [
+      "It’s a development opportunity hat.",
+      "Lessons are being learned."
+    ],
+    "chained": [
+      "I’m fully committed.",
+      "We call it engagement."
+    ],
+    "tomato": [
+      "Thank you for engaging.",
+      "Constructive. Very constructive."
+    ],
+    "paper": [
+      "Is this the hard copy?",
+      "Received, with thanks."
+    ],
+    "coffeeGift": [
+      "What a thoughtful touchpoint.",
+      "Much appreciated, {other}!"
+    ],
+    "thrower": [
+      "Sharing this with the wider group.",
+      "For your visibility, {other}!"
+    ],
+    "helpOnWay": [
+      "Happy to jump in, {other}.",
+      "Let’s huddle."
+    ],
+    "helpComing": [
+      "A subject matter expert is joining.",
+      "Great, more alignment."
+    ],
+    "helped": [
+      "Great collaboration, {other}!",
+      "Let’s document that."
+    ]
+  }
+}

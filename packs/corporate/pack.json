@@ -1,0 +1,14 @@
+{
+  "id": "corporate",
+  "name": "Corporate",
+  "about": "Circling back, touching base and leveraging the keyboard: an office that talks like its slides.",
+  "rooms": {
+    "headquarters": "rooms/headquarters.json"
+  },
+  "lines": {
+    "clean": "lines/clean.json",
+    "cheeky": "lines/cheeky.json",
+    "rude": "lines/rude.json"
+  },
+  "furniture": "furniture/furniture.json"
+}

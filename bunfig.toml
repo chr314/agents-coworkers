@@ -1,0 +1,4 @@
+[test]
+# The Claude Code plugin has its own runner (bun run test:plugin): its tests import the Claude Code test kit.
+# The browser tests are Playwright's (bun run test:e2e).
+pathIgnorePatterns = ["plugins/**", "apps/web/e2e/**", "**/node_modules/**"]

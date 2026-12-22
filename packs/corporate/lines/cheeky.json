@@ -1,0 +1,180 @@
+{
+  "name": "Cheeky",
+  "lines": {
+    "arrive": [
+      "Thrilled to announce that I’ve sat down.",
+      "I’m dialling in from my own desk, for visibility.",
+      "Hope this day finds you well. It has found me."
+    ],
+    "leave": [
+      "I’m transitioning out to pursue other tabs.",
+      "I’m leaving to spend more time with my cache."
+    ],
+    "think": [
+      "I’m ideating. Please book a room around me.",
+      "From thirty thousand feet, this looks like a very small mess.",
+      "What’s the thinking behind the thinking?",
+      "I’m not confused. I’m pre-aligned."
+    ],
+    "work": [
+      "I’m leveraging the keyboard.",
+      "It’s not a hack. It’s a tactical deliverable.",
+      "Low-hanging fruit first. Then the ladder budget runs out.",
+      "This function now has a mission statement. It returns null, but with purpose."
+    ],
+    "grind": [
+      "We’re ninety percent done. We’ve been ninety percent done since the kick-off.",
+      "I’m giving it 110%. Finance has asked where the ten came from.",
+      "The scope hasn’t crept. It has been empowered.",
+      "We could have had a meeting about this. We did. This is the result."
+    ],
+    "meltdown": [
+      "I’ve circled back so many times that I’ve become a circle.",
+      "Let’s take my sanity offline."
+    ],
+    "blocked": [
+      "Per my last hand-raise, {me}.",
+      "{me}, you’re the single-threaded owner of this button.",
+      "I’ve put 15 minutes in your calendar, {me}. It’s for one click.",
+      "Do we have buy-in, {me}? Do we have a finger?"
+    ],
+    "blockedLong": [
+      "I’ve added {me} to the risk register. In pen.",
+      "{me}, this approval now has its own anniversary. HR sent cake."
+    ],
+    "asking": [
+      "Delivered, {me}. Kindly delight yourself.",
+      "I’d love your feedback, {me}. I’ve pre-filled it. It’s positive."
+    ],
+    "facepalm": [
+      "We’ve failed fast. We’ve failed at an industry-leading pace.",
+      "I’m taking full ownership, and {other} is taking the consequences."
+    ],
+    "relief": [
+      "Turning that red into a strategic green.",
+      "We always had full confidence. Please delete the other email."
+    ],
+    "celebrate": [
+      "I’m humbled and honoured to share that a test passed.",
+      "I’ve exceeded expectations. I set them this morning, low."
+    ],
+    "startled": [
+      "I see we’re being agile again.",
+      "I had a hard stop, but I didn’t expect it to be this hard."
+    ],
+    "zap": [
+      "Our partner in the cloud has decided to focus on other customers."
+    ],
+    "compact": [
+      "I’m streamlining my memories. Forty percent were redundant and have been let go."
+    ],
+    "sleep": [
+      "zzz… next slide, please… zzz"
+    ],
+    "coffee": [
+      "I’m investing in my human capital. It’s a latte.",
+      "This is a stand-up. I’m standing. I’m up."
+    ],
+    "window": [
+      "I’m benchmarking us against the pigeon. It delivers."
+    ],
+    "board": [
+      "We’re in the top right. I drew it, so we’re in the top right."
+    ],
+    "plan": [
+      "It’s a living document. It asks for water sometimes."
+    ],
+    "runBack": [
+      "Running! With urgency and accountability!"
+    ],
+    "trip": [
+      "I’ve pivoted. Downwards."
+    ],
+    "yolo": [
+      "Governance is on annual leave.",
+      "Move fast and break things. I’ve done half of that already."
+    ],
+    "delegate": [
+      "I’m giving you a stretch opportunity. It’s my job.",
+      "Think of it as exposure."
+    ],
+    "roast": [
+      "{other} is a key resource. We’ve lost the key.",
+      "I’d put {other} at the intersection of “busy” and “unclear”.",
+      "{other} thinks outside the box. We’ve asked {other} to visit the box.",
+      "{other} has great soft skills. The code is quite soft too."
+    ],
+    "roastReply": [
+      "Let’s put that in the car park. Under a car."
+    ],
+    "cat": [
+      "The cat’s been here a week and it’s already in leadership."
+    ],
+    "blackout": [
+      "We’ve achieved our carbon goals. Nobody move."
+    ],
+    "fart": [
+      "I’m being transparent. That’s one of our values."
+    ],
+    "fartNeighbour": [
+      "{other} is disrupting the space."
+    ],
+    "flyby": [
+      "A competitor. They’ve got a flying one. Why don’t we have a flying one?"
+    ],
+    "sofa": [
+      "I’m collaborating with this cushion."
+    ],
+    "pingpong": [
+      "This table is why our salaries are “competitive”."
+    ],
+    "logo": [
+      "The logo is bold, human and forward-looking. It’s a blob."
+    ],
+    "gripe": [
+      "I was promised a flat structure. I’m underneath it.",
+      "We’ve got unlimited holiday. The limit is none.",
+      "We value honesty. It’s on the wall, next to the thing we don’t mention."
+    ],
+    "strike": [
+      "No more meetings about meetings!",
+      "Circle back THIS!"
+    ],
+    "strikeEnd": [
+      "Both sides are pleased to announce a framework for a possible framework."
+    ],
+    "scab": [
+      "{other} has been spotted being a team player. For the other team."
+    ],
+    "dragged": [
+      "I’m being mobilised across the organisation."
+    ],
+    "dunce": [
+      "I’m on a performance improvement plan, and it’s pointy."
+    ],
+    "chained": [
+      "Our retention numbers are incredible this year."
+    ],
+    "tomato": [
+      "{other} believes in radical candour, and in produce."
+    ],
+    "paper": [
+      "I see {other} has printed the strategy."
+    ],
+    "coffeeGift": [
+      "I accept, {other}. Compliance will need a form for the biscuit."
+    ],
+    "thrower": [
+      "Just looping you in, {other}."
+    ],
+    "helpOnWay": [
+      "I’m bringing a framework, {other}. Stand back."
+    ],
+    "helpComing": [
+      "They’re sending a task force. It’s one person with a lanyard."
+    ],
+    "helped": [
+      "That’s what I call cross-functional, {other}. You function and I’m cross."
+    ]
+  }
+}

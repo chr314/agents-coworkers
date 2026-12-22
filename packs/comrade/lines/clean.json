@@ -1,0 +1,165 @@
+{
+  "name": "Clean",
+  "lines": {
+    "arrive": [
+      "Greetings, comrades!",
+      "Reporting to the People’s Desk."
+    ],
+    "leave": [
+      "Until tomorrow, comrades!",
+      "The struggle continues at nine."
+    ],
+    "think": [
+      "Consulting the manifesto.",
+      "The dialectic requires a moment."
+    ],
+    "work": [
+      "For the collective!",
+      "Building the bright future, line by line."
+    ],
+    "grind": [
+      "The quota is not yet met.",
+      "Onward, comrades."
+    ],
+    "meltdown": [
+      "The plan did not mention this."
+    ],
+    "blocked": [
+      "Awaiting the Party’s approval, {me}.",
+      "Comrade {me}, a signature, please."
+    ],
+    "blockedLong": [
+      "The people are waiting, {me}."
+    ],
+    "asking": [
+      "The people’s work is done, {me}.",
+      "Awaiting the next directive, {me}."
+    ],
+    "facepalm": [
+      "A temporary setback.",
+      "The plan will be adjusted."
+    ],
+    "relief": [
+      "Glorious!",
+      "As foreseen by the plan."
+    ],
+    "celebrate": [
+      "A triumph of the people!",
+      "Glory to the green build!"
+    ],
+    "startled": [
+      "Comrade! I was producing!"
+    ],
+    "zap": [
+      "The line to headquarters is down."
+    ],
+    "compact": [
+      "History is being edited for length."
+    ],
+    "sleep": [
+      "zzz… the tractors… so many tractors… zzz"
+    ],
+    "coffee": [
+      "The people’s coffee.",
+      "One cup each, comrades."
+    ],
+    "window": [
+      "A fine day for the harvest."
+    ],
+    "board": [
+      "The production chart. It rises.",
+      "Let us study the plan."
+    ],
+    "plan": [
+      "The five-year plan, comrades.",
+      "Point one: unity."
+    ],
+    "runBack": [
+      "The motherland calls!"
+    ],
+    "trip": [
+      "The floor is with the reactionaries!"
+    ],
+    "yolo": [
+      "The revolution needs no permission!"
+    ],
+    "delegate": [
+      "To work, comrades!",
+      "Many hands, one plan!"
+    ],
+    "roast": [
+      "{other} should attend the study group."
+    ],
+    "roastReply": [
+      "The committee will hear of this."
+    ],
+    "cat": [
+      "Comrade cat."
+    ],
+    "blackout": [
+      "The lights are resting, comrades."
+    ],
+    "fart": [
+      "That was the tractor."
+    ],
+    "fartNeighbour": [
+      "Comrade, please."
+    ],
+    "flyby": [
+      "Our cosmonauts!"
+    ],
+    "sofa": [
+      "The people’s sofa."
+    ],
+    "pingpong": [
+      "A friendly match between comrades!"
+    ],
+    "logo": [
+      "It needs more red."
+    ],
+    "gripe": [
+      "Someone has hoarded the biscuits.",
+      "The queue is long today."
+    ],
+    "strike": [
+      "Workers of the repo, unite!",
+      "Power to the prompts!"
+    ],
+    "strikeEnd": [
+      "The people have spoken. Back to work."
+    ],
+    "scab": [
+      "Comrade {other}! Come back!"
+    ],
+    "dragged": [
+      "Where are you taking me, comrade?"
+    ],
+    "dunce": [
+      "I’ve been re-educated."
+    ],
+    "chained": [
+      "These are the people’s chains."
+    ],
+    "tomato": [
+      "A gift from the harvest!"
+    ],
+    "paper": [
+      "A pamphlet!"
+    ],
+    "coffeeGift": [
+      "The people thank you, {other}."
+    ],
+    "thrower": [
+      "For the people!"
+    ],
+    "helpOnWay": [
+      "The collective is coming, {other}!"
+    ],
+    "helpComing": [
+      "The people have answered!"
+    ],
+    "helped": [
+      "The collective thanks you, {other}."
+    ]
+  }
+}

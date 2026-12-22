@@ -1,0 +1,26 @@
+{
+  "name": "agents-coworkers",
+  "version": "0.1.0",
+  "description": "Runs @agents-coworkers/cli, which puts your Claude Code, Codex and OpenCode sessions on your team's pixel-art office screen.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chr314/agents-coworkers.git",
+    "directory": "packages/alias"
+  },
+  "homepage": "https://github.com/chr314/agents-coworkers#readme",
+  "bin": {
+    "agents-coworkers": "bin.js"
+  },
+  "files": [
+    "bin.js",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@agents-coworkers/cli": "0.1.0"
+  }
+}

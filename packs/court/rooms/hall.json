@@ -1,0 +1,233 @@
+{
+  "id": "hall",
+  "version": 1,
+  "name": "The great hall",
+  "size": {
+    "w": 480,
+    "h": 260
+  },
+  "wallH": 64,
+  "surfaces": {
+    "wall": {
+      "style": "brick",
+      "color": "#7d8290",
+      "alt": "#666b78",
+      "trim": "#4a2a6a",
+      "skirting": "#3b3e48"
+    },
+    "floor": {
+      "style": "tiles",
+      "color": "#a39a8c",
+      "alt": "#978e80"
+    }
+  },
+  "props": [
+    {
+      "kind": "door",
+      "x": 18,
+      "y": 18
+    },
+    {
+      "kind": "court/shield",
+      "x": 56,
+      "y": 14
+    },
+    {
+      "kind": "window",
+      "x": 96,
+      "y": 12,
+      "w": 64
+    },
+    {
+      "kind": "court/banner",
+      "x": 174,
+      "y": 8
+    },
+    {
+      "kind": "court/tapestry",
+      "x": 318,
+      "y": 14
+    },
+    {
+      "kind": "court/mead",
+      "x": 420,
+      "y": 27
+    },
+    {
+      "kind": "rug",
+      "x": 170,
+      "y": 186,
+      "w": 140,
+      "h": 62,
+      "color": "#8f1f2d"
+    },
+    {
+      "kind": "court/throne",
+      "x": 223,
+      "y": 186
+    },
+    {
+      "kind": "court/armour",
+      "x": 188,
+      "y": 182
+    },
+    {
+      "kind": "court/armour",
+      "x": 268,
+      "y": 182
+    },
+    {
+      "kind": "court/stocks",
+      "x": 28,
+      "y": 198
+    },
+    {
+      "kind": "court/chess",
+      "x": 108,
+      "y": 206
+    },
+    {
+      "kind": "court/dragon",
+      "x": 330,
+      "y": 208
+    },
+    {
+      "kind": "bookshelf",
+      "x": 418,
+      "y": 192
+    }
+  ],
+  "desks": [
+    {
+      "x": 60,
+      "y": 106
+    },
+    {
+      "x": 60,
+      "y": 156,
+      "spare": true
+    },
+    {
+      "x": 132,
+      "y": 106
+    },
+    {
+      "x": 132,
+      "y": 156,
+      "spare": true
+    },
+    {
+      "x": 204,
+      "y": 106
+    },
+    {
+      "x": 204,
+      "y": 156,
+      "spare": true
+    },
+    {
+      "x": 276,
+      "y": 106
+    },
+    {
+      "x": 276,
+      "y": 156,
+      "spare": true
+    },
+    {
+      "x": 348,
+      "y": 106
+    },
+    {
+      "x": 348,
+      "y": 156,
+      "spare": true
+    },
+    {
+      "x": 420,
+      "y": 106
+    },
+    {
+      "x": 420,
+      "y": 156,
+      "spare": true
+    }
+  ],
+  "spots": [
+    {
+      "role": "overflow",
+      "x": 76,
+      "y": 252
+    },
+    {
+      "role": "overflow",
+      "x": 122,
+      "y": 252
+    },
+    {
+      "role": "overflow",
+      "x": 168,
+      "y": 252
+    },
+    {
+      "role": "overflow",
+      "x": 214,
+      "y": 252
+    },
+    {
+      "role": "overflow",
+      "x": 260,
+      "y": 252
+    },
+    {
+      "role": "overflow",
+      "x": 306,
+      "y": 252
+    },
+    {
+      "role": "overflow",
+      "x": 352,
+      "y": 252
+    },
+    {
+      "role": "overflow",
+      "x": 398,
+      "y": 252
+    },
+    {
+      "role": "overflow",
+      "x": 444,
+      "y": 252
+    },
+    {
+      "role": "picket",
+      "x": 240,
+      "y": 82
+    },
+    {
+      "role": "picket",
+      "x": 184,
+      "y": 82
+    },
+    {
+      "role": "picket",
+      "x": 296,
+      "y": 82
+    },
+    {
+      "role": "picket",
+      "x": 128,
+      "y": 82
+    },
+    {
+      "role": "picket",
+      "x": 352,
+      "y": 82
+    },
+    {
+      "role": "picket",
+      "x": 156,
+      "y": 82
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "agents-coworkers",
+  "description": "The reporter plugin for the agents-coworkers office display",
+  "owner": {
+    "name": "agents-coworkers"
+  },
+  "plugins": [
+    {
+      "name": "agents-coworkers",
+      "source": "./plugins/claude",
+      "description": "Shows your Claude Code sessions as characters on the office display, next to your team's Codex and OpenCode sessions. Sends only coarse status, never project names, prompts, commands or files.",
+      "homepage": "https://github.com/chr314/agents-coworkers"
+    },
+    {
+      "name": "agents-coworkers-mcp",
+      "source": "./plugins/claude-mcp",
+      "description": "Optional: lets Claude send a message to your team's office chat and ask colleagues for help or a review, signed as your agent. Set up with npx agents-coworkers connect --mcp.",
+      "homepage": "https://github.com/chr314/agents-coworkers"
+    }
+  ]
+}

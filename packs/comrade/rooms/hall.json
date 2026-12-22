@@ -1,0 +1,241 @@
+{
+  "id": "hall",
+  "version": 1,
+  "name": "The people’s hall",
+  "size": {
+    "w": 480,
+    "h": 270
+  },
+  "wallH": 66,
+  "surfaces": {
+    "wall": {
+      "style": "plain",
+      "color": "#cfc3a5",
+      "trim": "#8f1f1d",
+      "skirting": "#6b2a22"
+    },
+    "floor": {
+      "style": "planks",
+      "color": "#9b6b43",
+      "alt": "#875a36"
+    }
+  },
+  "props": [
+    {
+      "kind": "door",
+      "x": 18,
+      "y": 18
+    },
+    {
+      "kind": "comrade/leader",
+      "x": 58,
+      "y": 10
+    },
+    {
+      "kind": "window",
+      "x": 98,
+      "y": 12,
+      "w": 64
+    },
+    {
+      "kind": "comrade/banner",
+      "x": 171,
+      "y": 8
+    },
+    {
+      "kind": "comrade/chart",
+      "x": 306,
+      "y": 14
+    },
+    {
+      "kind": "comrade/samovar",
+      "x": 412,
+      "y": 29
+    },
+    {
+      "kind": "rug",
+      "x": 166,
+      "y": 196,
+      "w": 148,
+      "h": 48,
+      "color": "#8f1f1d"
+    },
+    {
+      "kind": "comrade/statue",
+      "x": 226,
+      "y": 180
+    },
+    {
+      "kind": "sofa",
+      "x": 174,
+      "y": 204,
+      "w": 44,
+      "color": "#a33a30"
+    },
+    {
+      "kind": "sofa",
+      "x": 262,
+      "y": 204,
+      "w": 44,
+      "color": "#a33a30"
+    },
+    {
+      "kind": "comrade/tractor",
+      "x": 40,
+      "y": 206
+    },
+    {
+      "kind": "comrade/flag",
+      "x": 128,
+      "y": 196
+    },
+    {
+      "kind": "comrade/flag",
+      "x": 340,
+      "y": 196
+    },
+    {
+      "kind": "bookshelf",
+      "x": 392,
+      "y": 196
+    },
+    {
+      "kind": "plant",
+      "x": 470,
+      "y": 266
+    },
+    {
+      "kind": "plant",
+      "x": 10,
+      "y": 266
+    }
+  ],
+  "desks": [
+    {
+      "x": 60,
+      "y": 112
+    },
+    {
+      "x": 60,
+      "y": 162,
+      "spare": true
+    },
+    {
+      "x": 132,
+      "y": 112
+    },
+    {
+      "x": 132,
+      "y": 162,
+      "spare": true
+    },
+    {
+      "x": 204,
+      "y": 112
+    },
+    {
+      "x": 204,
+      "y": 162,
+      "spare": true
+    },
+    {
+      "x": 276,
+      "y": 112
+    },
+    {
+      "x": 276,
+      "y": 162,
+      "spare": true
+    },
+    {
+      "x": 348,
+      "y": 112
+    },
+    {
+      "x": 348,
+      "y": 162,
+      "spare": true
+    },
+    {
+      "x": 420,
+      "y": 112
+    },
+    {
+      "x": 420,
+      "y": 162,
+      "spare": true
+    }
+  ],
+  "spots": [
+    {
+      "role": "overflow",
+      "x": 76,
+      "y": 262
+    },
+    {
+      "role": "overflow",
+      "x": 122,
+      "y": 262
+    },
+    {
+      "role": "overflow",
+      "x": 168,
+      "y": 262
+    },
+    {
+      "role": "overflow",
+      "x": 214,
+      "y": 262
+    },
+    {
+      "role": "overflow",
+      "x": 260,
+      "y": 262
+    },
+    {
+      "role": "overflow",
+      "x": 306,
+      "y": 262
+    },
+    {
+      "role": "overflow",
+      "x": 352,
+      "y": 262
+    },
+    {
+      "role": "overflow",
+      "x": 398,
+      "y": 262
+    },
+    {
+      "role": "overflow",
+      "x": 444,
+      "y": 262
+    },
+    {
+      "role": "picket",
+      "x": 240,
+      "y": 86
+    },
+    {
+      "role": "picket",
+      "x": 184,
+      "y": 86
+    },
+    {
+      "role": "picket",
+      "x": 296,
+      "y": 86
+    },
+    {
+      "role": "picket",
+      "x": 128,
+      "y": 86
+    },
+    {
+      "role": "picket",
+      "x": 352,
+      "y": 86
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "atlas": "furniture.atlas.json",
+  "kinds": {
+    "banner": {
+      "name": "Banner",
+      "layer": "wall",
+      "size": {
+        "w": 126,
+        "h": 24
+      },
+      "art": [
+        {
+          "f": "banner",
+          "x": 0,
+          "y": 0
+        }
+      ]
+    },
+    "leader": {
+      "name": "The Leader",
+      "layer": "wall",
+      "size": {
+        "w": 30,
+        "h": 38
+      },
+      "art": [
+        {
+          "f": "leader",
+          "x": 0,
+          "y": 0
+        }
+      ]
+    },
+    "samovar": {
+      "name": "Samovar",
+      "layer": "wall",
+      "size": {
+        "w": 50,
+        "h": 37
+      },
+      "art": [
+        {
+          "f": "samovar",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "spots": [
+        {
+          "role": "coffee",
+          "x": 14,
+          "y": 8,
+          "from": "floor",
+          "pose": "drink"
+        },
+        {
+          "role": "coffee",
+          "x": -12,
+          "y": 8,
+          "from": "floor",
+          "pose": "drink"
+        },
+        {
+          "role": "coffee",
+          "x": 40,
+          "y": 8,
+          "from": "floor",
+          "pose": "drink"
+        },
+        {
+          "role": "coffee",
+          "x": -38,
+          "y": 8,
+          "from": "floor",
+          "pose": "drink"
+        }
+      ]
+    },
+    "chart": {
+      "name": "Production chart",
+      "layer": "wall",
+      "size": {
+        "w": 92,
+        "h": 40
+      },
+      "art": [
+        {
+          "f": "chart",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "spots": [
+        {
+          "role": "board",
+          "x": 46,
+          "y": 6,
+          "from": "floor",
+          "face": "up"
+        },
+        {
+          "role": "board",
+          "x": 18,
+          "y": 6,
+          "from": "floor",
+          "face": "up"
+        },
+        {
+          "role": "board",
+          "x": 74,
+          "y": 6,
+          "from": "floor",
+          "face": "up"
+        },
+        {
+          "role": "board",
+          "x": -10,
+          "y": 6,
+          "from": "floor",
+          "face": "up"
+        },
+        {
+          "role": "board",
+          "x": 102,
+          "y": 6,
+          "from": "floor",
+          "face": "up"
+        }
+      ]
+    },
+    "statue": {
+      "name": "The One Who Waited",
+      "layer": "floor",
+      "size": {
+        "w": 28,
+        "h": 58
+      },
+      "footprint": {
+        "x": 0,
+        "y": 46,
+        "w": 28,
+        "h": 12
+      },
+      "layers": [
+        {
+          "z": 58,
+          "pieces": [
+            {
+              "f": "statue",
+              "x": 0,
+              "y": 0
+            }
+          ]
+        }
+      ]
+    },
+    "tractor": {
+      "name": "Tractor",
+      "layer": "floor",
+      "size": {
+        "w": 48,
+        "h": 34
+      },
+      "footprint": {
+        "x": 3,
+        "y": 20,
+        "w": 44,
+        "h": 14
+      },
+      "layers": [
+        {
+          "z": 34,
+          "pieces": [
+            {
+              "f": "tractor",
+              "x": 0,
+              "y": 0
+            }
+          ]
+        }
+      ]
+    },
+    "flag": {
+      "name": "Flag",
+      "layer": "floor",
+      "size": {
+        "w": 26,
+        "h": 50
+      },
+      "footprint": {
+        "x": 0,
+        "y": 45,
+        "w": 8,
+        "h": 5
+      },
+      "layers": [
+        {
+          "z": 50,
+          "pieces": [
+            {
+              "f": "flag",
+              "x": 0,
+              "y": 0
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
