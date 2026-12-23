@@ -15,7 +15,9 @@ export interface Session {
   /** Newest reporter timestamp seen; older events don't change state. */
   lastTs: number;
   lastSeen: number;
-  resume: { state: AgentState; activity: Category | null } | null;
+  /** Its turn ended and the next prompt has not come. Not set for a session that only went silent. */
+  waiting: boolean;
+  resume: { state: AgentState; activity: Category | null; waiting: boolean } | null;
 }
 
 export interface ReduceResult {
@@ -40,6 +42,7 @@ export function newSession(now: number): Session {
     subagents: 0,
     lastTs: 0,
     lastSeen: now,
+    waiting: false,
     resume: null,
   };
 }
@@ -48,6 +51,7 @@ function setState(s: Session, state: AgentState, activity: Category | null, now:
   if (s.state !== state) s.since = now;
   s.state = state;
   s.activity = activity;
+  if (state !== 'idle' && state !== 'asking') s.waiting = false;
 }
 
 function endTurn(s: Session, now: number): void {
@@ -142,28 +146,34 @@ export function reduce(s: Session, e: IngestEvent, now: number): ReduceResult {
       const long = s.turnStartedAt !== null && now - s.turnStartedAt >= BIG_TURN_MS;
       if (long || s.toolCount >= BIG_TURN_TOOLS) result.moments.push('celebrate');
       endTurn(s, now);
+      s.waiting = true;
       break;
     }
 
     case 'stop_fail':
       result.moments.push('short_circuit');
       endTurn(s, now);
+      s.waiting = true;
       break;
 
     case 'interrupt':
       result.moments.push('startled');
       endTurn(s, now);
+      s.waiting = true;
       break;
 
     case 'compact_start':
-      if (s.state !== 'compacting') s.resume = { state: s.state, activity: s.activity };
+      if (s.state !== 'compacting') s.resume = { state: s.state, activity: s.activity, waiting: s.waiting };
       setState(s, 'compacting', null, now);
       break;
 
     case 'compact_end': {
-      const back = s.resume ?? { state: 'idle' as AgentState, activity: null };
+      const back = s.resume ?? { state: 'idle' as AgentState, activity: null, waiting: false };
       s.resume = null;
-      if (s.state === 'compacting') setState(s, back.state, back.activity, now);
+      if (s.state === 'compacting') {
+        setState(s, back.state, back.activity, now);
+        s.waiting = back.waiting;
+      }
       break;
     }
   }

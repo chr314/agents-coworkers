@@ -289,6 +289,7 @@ export class Sim {
       case 'requests':
         this.requests.update(msg.requests, msg.solved);
         break;
+      case 'leaderboard':
       case 'office':
       case 'ping':
         break;

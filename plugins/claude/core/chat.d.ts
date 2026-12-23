@@ -21,6 +21,8 @@ export type ChatMessage = {
      * then reads on from the sender's name: "threw a tomato at Ada".
      */
     action?: string;
+    /** Whom it was done to. */
+    targetId?: number;
     /** A notice about a request, or a reply in its thread, from the "Office" (person 0) or a colleague. */
     request?: {
         id: number;

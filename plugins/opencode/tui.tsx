@@ -15,7 +15,7 @@ import {
   type OfficeRequest,
   timerAfter,
 } from './core/chat.js';
-import { COMMAND, clock, footer, lifetime, parseOffice, said, sentence, short, TEXT } from './core/office.js';
+import { COMMAND, clock, footer, lifetime, news, parseOffice, said, short, TEXT } from './core/office.js';
 import { requestDialogs } from './core/request-dialogs.js';
 import { openRequests, requestStatus, requestTitle } from './core/requests.js';
 import { loadSettings } from './core/settings.js';
@@ -57,8 +57,8 @@ export default {
           draft.requests = openRequests(chat.state.requests, chat.state.me);
           if (announce) draft.unread += fresh.length;
         });
-        const last = fresh[fresh.length - 1];
-        if (announce && last) context.ui.toast.show({ title: TEXT.title, message: short(sentence(last), 160) });
+        const pop = news(fresh, chat.state.me);
+        if (pop && (pop.poke || announce)) context.ui.toast.show({ title: TEXT.title, message: short(pop.text, 160) });
       },
     });
     setView((draft) => {

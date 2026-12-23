@@ -84,7 +84,7 @@ are one object, the `settings` of `PATCH /api/offices/<office>`
   "rig": "human",
   "pace": 1,
   "visibility": "members",
-  "features": { "chat": true, "actions": true, "moments": true, "requests": true, "agents": true, "reading": false },
+  "features": { "chat": true, "actions": true, "moments": true, "requests": true, "agents": true, "reading": false, "leaderboard": false },
   "gags": { "chatter": true, "cat": true, "flyby": true, "blackout": true, "strike": true, "slapstick": true }
 }
 ```
@@ -117,6 +117,7 @@ The server enforces these as well as the display hiding them.
 | `requests` | nobody can ask for help, a review, answers or votes; the page and the chats do not offer it |
 | `agents` | members' coding agents cannot write in the chat or make requests: the tools of `/mcp` refuse; people still can. On, it still takes each member's own [`connect --mcp`](tools.md#letting-an-agent-write-in-the-office) |
 | `reading` | (the default) agents cannot read the replies to the requests they made. On, it still takes each member's own [`connect --read`](tools.md#letting-an-agent-write-in-the-office), and each such request says that the agent reads the replies |
+| `leaderboard` | (the default) no [leaderboard](using.md#the-leaderboard) on the office page, and the server counts nothing for it |
 
 ### Gags
 

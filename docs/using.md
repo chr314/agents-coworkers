@@ -95,6 +95,20 @@ To trigger these on demand, on your own screen only, open the browser console on
 Each running joke can be switched off for good under "Gags" in the office's
 settings. `office.debug('grid')` shows where people can and cannot walk.
 
+## The leaderboard
+
+"Worst boss today", top left on the office page: whose agents have waited
+longest for a prompt, live, the top five. It is off until an owner switches on
+"Leaderboard" under "Features" in the office's settings.
+
+- The clock runs from the end of a turn until the next prompt, and only while none of that person's agents is busy.
+- One wait counts for 10 minutes at most, so lunch does not decide the day.
+- Waiting for a permission does not count: Claude Code and Codex do not say when it was given, only when the tool is done.
+- It starts over at midnight by the server's clock, and when the server restarts.
+
+To stay off it, switch your agents off for that office in your settings
+(`/settings`). What the server keeps for it is in [privacy.md](privacy.md#what-the-server-stores).
+
 ## Office chat
 
 One room per office, the same in every coding agent. It is for the humans: no
@@ -191,6 +205,10 @@ The name can be the start of a username, in any case and without accents
 tomato at Γιώργος"). It is refused, with the reason, when nobody matches,
 when several people do, or when that person has no session in the office. A
 person can do six of these a minute, and a clean office shows none of them.
+
+It is also a poke. Whoever it is done to gets a pop-up in Claude Code and
+OpenCode, "Ada threw a tomato at you", even with the chat open; in the terminal
+chat the line says "at you". Everyone else finds it in the chat, without a pop-up.
 
 ## Asking for something
 

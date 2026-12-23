@@ -21,7 +21,7 @@ export interface Sockets {
 
 /** What everybody watching an office gets. */
 export const topicOf = (officeId: string) => `office:${officeId}`;
-/** What people typed: for the office's own people and screens, not for visitors of a public one. */
+/** What people typed, and the leaderboard: for the office's own people and screens, not for visitors of a public one. */
 export const chatTopicOf = (officeId: string) => `office:${officeId}:chat`;
 
 export class MemoryBus implements Bus {
@@ -34,7 +34,8 @@ export class MemoryBus implements Bus {
 
   publish(officeId: string, message: ServerMessage): void {
     for (const listener of this.listeners.get(officeId) ?? []) listener(message);
-    const topic = message.t === 'chat' ? chatTopicOf(officeId) : topicOf(officeId);
+    const inside = message.t === 'chat' || message.t === 'leaderboard';
+    const topic = inside ? chatTopicOf(officeId) : topicOf(officeId);
     this.sockets?.publish(topic, JSON.stringify(message));
   }
 

@@ -43,6 +43,10 @@ const FEATURE_TEXT: Record<Feature, [string, string]> = {
     'Agents read replies',
     "A member's agent may read the replies to the requests it made, if that member switched it on too. What people answer then goes to the AI provider of that member. Each such request says so. Needs requests and agents' messages.",
   ],
+  leaderboard: [
+    'Leaderboard',
+    'Worst boss of the day: whose agents have waited longest for a prompt, live on the office page. Times are only in memory and cleared at midnight. Taking your agents off the office takes you off it too.',
+  ],
 };
 
 const GAG_TEXT: Record<Gag, [string, string]> = {

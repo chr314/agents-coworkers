@@ -16,9 +16,9 @@ import {
   configFileCandidates,
   footer,
   lifetime,
+  news,
   parseOffice,
   said,
-  sentence,
   settingsFromFile,
   short,
   TEXT,
@@ -106,14 +106,15 @@ async function mirror($: Engine, from: Chat, fresh: readonly ChatMessage[]) {
   await update($, link, () => ({ status: from.state.status, me: from.state.me }));
   await update($, requests, () => openRequests(from.state.requests, from.state.me));
   if (fresh.length === 0) return;
-  if (await isPaneShown($)) {
+  const isShown = await isPaneShown($);
+  if (isShown) {
     toEnd($);
-    return;
+  } else {
+    await update($, unread, (n) => n + fresh.length);
+    await showUnread($);
   }
-  await update($, unread, (n) => n + fresh.length);
-  await showUnread($);
-  const last = fresh[fresh.length - 1];
-  if (last) $.ui.toast(short(sentence(last), 160), { timeoutMs: 6000 });
+  const pop = news(fresh, from.state.me);
+  if (pop && (pop.poke || !isShown)) $.ui.toast(short(pop.text, 160), { timeoutMs: 6000 });
 }
 
 async function send($: Engine, typed: string): Promise<boolean> {

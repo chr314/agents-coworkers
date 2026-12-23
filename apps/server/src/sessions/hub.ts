@@ -6,6 +6,7 @@ import {
   type ServerMessage,
   TOOLS_WITHOUT_GOODBYE,
 } from '@agents-coworkers/protocol';
+import { areWaiting } from './idle.ts';
 import type { LivePerson, LiveSession, Table } from './live.ts';
 import { newSession, reduce, sweep } from './reducer.ts';
 
@@ -16,6 +17,8 @@ export interface HubOptions {
   quietExpireMs?: number;
   maxSessionsPerPerson: number;
   publish: (message: ServerMessage) => void;
+  /** After anything that can start or stop the wait of a person's agents for a prompt. */
+  onWaiting?: (person: LivePerson, waiting: boolean, now: number) => void;
   /** The desks of the room the office uses now. */
   desks: () => readonly DeskDef[];
   state?: { sessions: Table<LiveSession>; ended: Table<number> };
@@ -63,10 +66,12 @@ export class Hub {
       this.entries.delete(key);
       this.ended.set(key, now);
       this.opts.publish({ t: 'gone', now, id: entry.id });
+      this.settle(person, now);
       return true;
     }
     this.opts.publish({ t: 'agent', now, agent: view(entry) });
     for (const moment of moments) this.opts.publish({ t: 'moment', now, id: entry.id, moment });
+    this.settle(person, now);
     return true;
   }
 
@@ -112,6 +117,7 @@ export class Hub {
       } else if (outcome === 'changed') {
         this.opts.publish({ t: 'agent', now, agent: view(entry) });
       }
+      if (outcome !== 'keep') this.settle(entry.person, now);
     }
   }
 
@@ -155,6 +161,11 @@ export class Hub {
 
   idsOf(personId: number): string[] {
     return [...this.entries.values()].filter((e) => e.person.id === personId).map((e) => e.id);
+  }
+
+  private settle(person: LivePerson, now: number): void {
+    const theirs = [...this.entries.values()].filter((e) => e.person.id === person.id).map((e) => e.session);
+    this.opts.onWaiting?.(person, areWaiting(theirs), now);
   }
 
   private countFor(personId: number): number {

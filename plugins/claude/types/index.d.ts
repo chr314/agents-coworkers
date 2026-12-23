@@ -12,6 +12,8 @@ export type ChatMessage = {
   at: number;
   /** Set when the line is something done to a colleague (`!tomato Ada`); `text` then reads on from the name. */
   action?: string;
+  /** Whom it was done to. */
+  targetId?: number;
   /** A notice about a request, or a reply in its thread. */
   request?: { id: number; kind: string; hint?: string };
 };

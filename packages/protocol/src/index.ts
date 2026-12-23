@@ -8,6 +8,7 @@ export * from './art.ts';
 export * from './chat.ts';
 export * from './display.ts';
 export * from './ingest.ts';
+export * from './leaderboard.ts';
 export * from './look.ts';
 export * from './office.ts';
 export * from './pack.ts';

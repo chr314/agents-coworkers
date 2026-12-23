@@ -36,6 +36,16 @@ export declare const TEXT: {
 /** What a line says, without the commands a notice ends with: every chat has its own way to answer. */
 export declare function said(m: ChatMessage): string;
 export declare function sentence(m: ChatMessage): string;
+/** What an action's line says to this person: "threw a tomato at you" when it was at them. */
+export declare function done(m: ChatMessage, me: ChatMe | null): string;
+/**
+ * What to pop up for new messages: something done to this person first, else the newest line. What
+ * colleagues do to each other is left to the chat. A `poke` is shown even while the chat is open.
+ */
+export declare function news(fresh: readonly ChatMessage[], me: ChatMe | null): {
+    text: string;
+    poke: boolean;
+} | null;
 export declare function clock(at: number): string;
 export declare function short(line: string, max: number): string;
 export declare function lifetime(seconds: number): string;

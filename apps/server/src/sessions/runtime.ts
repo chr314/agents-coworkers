@@ -2,6 +2,7 @@ import type { AgentView, DeskDef, ServerMessage } from '@agents-coworkers/protoc
 import { ChatRoom } from '../chat/room.ts';
 import type { Config } from '../config.ts';
 import { Hub } from './hub.ts';
+import { IdleBoard } from './idle.ts';
 import type { Bus, LivePerson, LiveStore, Sockets } from './live.ts';
 
 export interface Running {
@@ -14,6 +15,8 @@ const CHAT_KEEP_MS = 30 * 60_000;
 
 export class Live {
   private running = new Map<string, Running>();
+  /** Apart from `running`, which goes when everybody has left: the day's scores should not. */
+  private boards = new Map<string, IdleBoard>();
 
   constructor(
     private deps: {
@@ -21,6 +24,7 @@ export class Live {
       store: LiveStore;
       bus: Bus;
       desksOf: (officeId: string) => readonly DeskDef[];
+      hasLeaderboard: (officeId: string) => boolean;
     },
   ) {}
 
@@ -37,6 +41,9 @@ export class Live {
         quietExpireMs: config.quietExpireMs,
         maxSessionsPerPerson: config.maxSessionsPerPerson,
         publish,
+        onWaiting: (person, waiting, now) => {
+          if (this.board(officeId, now)?.set(person, waiting, now)) this.publishBoard(officeId, now);
+        },
         desks: () => desksOf(officeId),
         state,
       }),
@@ -70,9 +77,33 @@ export class Live {
     return this.running.get(officeId)?.hub.snapshot(now) ?? { t: 'snapshot', now, agents: [] };
   }
 
+  /** null, and nothing is counted, where the owners have it off. */
+  private board(officeId: string, now: number): IdleBoard | null {
+    if (!this.deps.hasLeaderboard(officeId)) {
+      this.boards.delete(officeId);
+      return null;
+    }
+    let board = this.boards.get(officeId);
+    if (!board) this.boards.set(officeId, (board = new IdleBoard(now)));
+    return board;
+  }
+
+  leaderboard(officeId: string, now = Date.now()): ServerMessage | null {
+    const board = this.board(officeId, now);
+    if (!board) return null;
+    board.turn(now);
+    return { t: 'leaderboard', now, people: board.list() };
+  }
+
+  private publishBoard(officeId: string, now: number): void {
+    const message = this.leaderboard(officeId, now);
+    if (message) this.publish(officeId, message);
+  }
+
   /** The office's settings or its room changed: displays load it again, and find everybody seated in it. */
   changed(officeId: string, now = Date.now()): void {
     this.running.get(officeId)?.hub.reseat();
+    this.board(officeId, now);
     this.publish(officeId, { t: 'office', now });
   }
 
@@ -107,6 +138,7 @@ export class Live {
 
   updatePerson(person: LivePerson, now = Date.now()): void {
     for (const { hub } of this.running.values()) hub.updatePerson(person, now);
+    for (const [id, board] of this.boards) if (board.rename(person)) this.publishBoard(id, now);
   }
 
   dropPerson(officeId: string | null, personId: number, now = Date.now()): void {
@@ -115,6 +147,8 @@ export class Live {
       hub.dropPerson(personId, now);
       chat.release(personId);
     }
+    for (const [id, board] of this.boards)
+      if ((officeId === null || id === officeId) && board.drop(personId)) this.publishBoard(id, now);
   }
 
   /** A poll held open was let in before; the next one is checked again. */
@@ -133,6 +167,7 @@ export class Live {
   }
 
   sweep(now = Date.now()): void {
+    for (const [id, board] of this.boards) if (board.turn(now)) this.publishBoard(id, now);
     for (const [id, { hub, chat }] of this.running) {
       hub.sweep(now);
       const lastChat = chat.lastAt;
@@ -150,6 +185,7 @@ export class Live {
       running.chat.release();
       this.running.delete(officeId);
     }
+    this.boards.delete(officeId);
     this.deps.store.drop(officeId);
   }
 }

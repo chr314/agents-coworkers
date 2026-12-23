@@ -49,6 +49,33 @@ export function sentence(m: ChatMessage): string {
   return `${m.name}${m.action === undefined ? ':' : ''} ${said(m)}`;
 }
 
+const DONE_TO_YOU = new Map([
+  ['tomato', 'threw a tomato at you'],
+  ['paper', 'threw a ball of paper at you'],
+  ['coffee', 'brought you a coffee'],
+  ['cat', 'sent the cat to you'],
+]);
+
+const isPoke = (m: ChatMessage, me: ChatMe | null): boolean =>
+  m.action !== undefined && me !== null && m.targetId === me.id && m.personId !== me.id;
+
+/** What an action's line says to this person: "threw a tomato at you" when it was at them. */
+export function done(m: ChatMessage, me: ChatMe | null): string {
+  return (isPoke(m, me) && DONE_TO_YOU.get(m.action ?? '')) || m.text;
+}
+
+/**
+ * What to pop up for new messages: something done to this person first, else the newest line. What
+ * colleagues do to each other is left to the chat. A `poke` is shown even while the chat is open.
+ */
+export function news(fresh: readonly ChatMessage[], me: ChatMe | null): { text: string; poke: boolean } | null {
+  const poke = fresh.filter((m) => isPoke(m, me)).at(-1);
+  if (poke) return { text: `${poke.name} ${done(poke, me)}`, poke: true };
+  // An older server does not say whom it was done to: then it is shown like any line.
+  const last = fresh.filter((m) => m.action === undefined || m.targetId === undefined).at(-1);
+  return last ? { text: sentence(last), poke: false } : null;
+}
+
 export function clock(at: number): string {
   const d = new Date(at);
   return `${String(d.getHours()).padStart(2, '0')}:${String(d.getMinutes()).padStart(2, '0')}`;

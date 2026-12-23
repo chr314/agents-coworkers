@@ -5,6 +5,7 @@ import { useQuery, useQueryClient } from '@tanstack/preact-query';
 import { useEffect, useRef, useState } from 'preact/hooks';
 import { useRoute } from 'preact-iso';
 import { ApiError, api } from '../../api';
+import { setBoard } from '../../display/leaderboard';
 import { rememberMoment } from '../../display/linked-moment';
 import { loadSetting } from '../../display/load';
 import { Overlay } from '../../display/overlay';
@@ -77,6 +78,7 @@ function Live({ office, art }: { office: OfficeView; art: Art }) {
         office.slug,
         (msg) => {
           if (msg.t === 'office') reload();
+          else if (msg.t === 'leaderboard') setBoard(msg);
           else made.world.apply(msg);
         },
         (online) => made.world.setOnline(online),
@@ -89,6 +91,7 @@ function Live({ office, art }: { office: OfficeView; art: Art }) {
     return () => {
       gone = true;
       disconnect();
+      setBoard(null);
       stage?.destroy();
       delete (window as { office?: unknown }).office;
     };

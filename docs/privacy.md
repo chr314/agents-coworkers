@@ -140,6 +140,7 @@ In memory only, gone at a restart:
 
 - the live sessions and their coarse status
 - the last 50 chat messages of each office
+- where the owners switched the [leaderboard](using.md#the-leaderboard) on: for each person, how long their agents have waited for a prompt today, as one total and the start of the wait going on now. It is worked out from the status events above, cleared at midnight, and there is no list of earlier days or of when somebody was away
 - for the limits, how many requests each address and each person made in the last minute or hour
 
 Nothing else is kept: no e-mail address, no password, no history of what
@@ -163,6 +164,7 @@ lets anyone make offices, one in which nothing happens for `OFFICE_IDLE_DAYS`
 
 - **The office** shows names, characters and coarse status to its members and its paired screens, and the server's admins. An office set to "Anyone with the address" shows them to anyone who has the address.
 - **Saved moments** can be opened by the office's members, its screens and the server's admins, not by visitors of a public office. A link to one (`/<office>?moment=<id>`) is only an address: whoever opens it has to be let in.
+- **The leaderboard**, where it is on, is shown to the office's members, its paired screens and the server's admins, not to visitors of a public office. Somebody who takes their agents off the office is off it at once.
 - **The usernames** of an office's members can be read by its other members, so they can pick whom to ask. Because a username is one person's on the whole server, somebody picking one can learn that it is taken.
 - **The chat** is readable by the members of that office, and by nobody in another office on the same server. Its paired screens show messages in balloons; visitors of a public office do not get them.
 - **A request** to everyone is readable by the members of that office. A request to one person is readable by the asker and the people it has been put to or taken by, and by nobody else. The display never shows a request's text.

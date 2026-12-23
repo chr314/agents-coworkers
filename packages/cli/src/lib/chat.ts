@@ -7,8 +7,15 @@
  *   chat open          a browser link, like /office open
  */
 import { createInterface } from 'node:readline';
-import { type Chat, type ChatMessage, createChat, fetchRequest, timerAfter } from '@agents-coworkers/core/chat';
-import { clock, footer, lifetime, parseOffice, said, TEXT } from '@agents-coworkers/core/office';
+import {
+  type Chat,
+  type ChatMe,
+  type ChatMessage,
+  createChat,
+  fetchRequest,
+  timerAfter,
+} from '@agents-coworkers/core/chat';
+import { clock, done, footer, lifetime, parseOffice, said, TEXT } from '@agents-coworkers/core/office';
 import { type Context, color, type Settings } from './common.ts';
 import { Numbered } from './numbered.ts';
 
@@ -21,8 +28,8 @@ function paint(hex: string, text: string, tty: boolean): string {
   return `\x1b[1;38;2;${r};${g};${b}m${text}\x1b[0m`;
 }
 
-export function chatLine(m: ChatMessage, tty = false): string {
-  const line = m.action === undefined ? `: ${said(m)}` : ` ${m.text}`;
+export function chatLine(m: ChatMessage, tty = false, me: ChatMe | null = null): string {
+  const line = m.action === undefined ? `: ${said(m)}` : ` ${done(m, me)}`;
   return `${tty ? color.dim(clock(m.at)) : clock(m.at)} ${paint(m.color, m.name, tty)}${line}`;
 }
 
@@ -85,7 +92,7 @@ export async function chat(
     for (const m of messages) {
       if (shown.has(String(m.id))) continue;
       shown.add(String(m.id));
-      say(chatLine(m, tty));
+      say(chatLine(m, tty, me));
     }
     for (const line of numbered.news()) say(line);
     if (status === lastStatus || status === 'connecting') return;

@@ -1,5 +1,6 @@
 import type { OfficeAction } from './actions.ts';
 import { AGENT_TOOLS, CATEGORIES, MODES } from './ingest.ts';
+import type { IdleScore } from './leaderboard.ts';
 import { LookChoice } from './look.ts';
 import type { ShownRequest } from './requests.ts';
 import { Color, Nullable, type Static, Strict, Type } from './schema.ts';
@@ -52,5 +53,7 @@ export type ServerMessage =
   | { t: 'act'; now: number; personId: number; targetId: number; agentId?: string; action: OfficeAction }
   /** Every request the display may show, whenever one changes; `solved` were just solved. */
   | { t: 'requests'; now: number; requests: ShownRequest[]; solved: number[] }
+  /** Everybody's score, whenever a clock starts or stops: the display counts the seconds itself. */
+  | { t: 'leaderboard'; now: number; people: IdleScore[] }
   | { t: 'office'; now: number }
   | { t: 'ping'; now: number };

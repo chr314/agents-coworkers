@@ -12,7 +12,7 @@ import { ServerState } from './lib/state.ts';
 import { MAX_MOMENT_BYTES } from './moments/routes.ts';
 import { Moments } from './moments/store.ts';
 import { demoOffice, mainOffice } from './offices/main.ts';
-import { type OfficeRow, Offices } from './offices/store.ts';
+import { type OfficeRow, Offices, settingsOf } from './offices/store.ts';
 import { Streams } from './realtime/streams.ts';
 import { Requests } from './requests/store.ts';
 import { desksOf } from './rooms/desks.ts';
@@ -49,6 +49,10 @@ export function createServer(
     store: new MemoryLiveStore(),
     bus: new MemoryBus(),
     desksOf: (officeId) => desksOf({ offices, rooms, packs }, officeId),
+    hasLeaderboard: (officeId) => {
+      const office = offices.byId(officeId);
+      return office !== null && settingsOf(office).features.leaderboard;
+    },
   });
   const ctx: Ctx = {
     config,

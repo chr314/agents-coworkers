@@ -199,6 +199,7 @@ clock in milliseconds.
 | `chat` | `personId`, `text` | a person said this in the team chat, or their agent did (`text` then starts with `Agent: `); not sent to visitors of a public office |
 | `act` | `personId`, `targetId`, `agentId`, `action` | a person did something to a colleague, or to themselves, from the chat: `tomato`, `paper`, `coffee`, `cat`. `agentId` is which of the target's characters it happens to |
 | `requests` | `requests`, `solved` | every [request](#requests) the display may show, `{ id, kind, personId, takenBy, startsAt }` each, never its text; sent when the socket opens and whenever one changes. `solved`: the ids just solved |
+| `leaderboard` | `people` | the [leaderboard](using.md#the-leaderboard), `{ personId, name, color, total, since }` each: the milliseconds counted so far today, and when the wait going on now began (or `null`), which counts for 10 minutes at most. `total` is below zero when that wait began before midnight. Sent when the socket opens and whenever a clock starts or stops, only while the feature is on, and not to visitors of a public office |
 | `office` | | the office's settings or its room changed; load the office again |
 | `ping` | | every 25 seconds, to keep the connection open |
 

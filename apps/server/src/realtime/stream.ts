@@ -74,6 +74,8 @@ export function streamRoutes(ctx: Ctx): Hono<Env> {
             else raw.unsubscribe(chatTopicOf(officeId));
           };
           hears(viewer);
+          const board = visitor ? null : ctx.live.leaderboard(officeId, ctx.now());
+          if (board) send(board);
           stream = {
             officeId,
             recheck: () => {

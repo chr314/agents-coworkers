@@ -12,6 +12,7 @@ import { api, explain } from '../api';
 import { useKey } from '../keys';
 import { Button, toast, when } from '../ui';
 import { Chat } from './chat';
+import { Leaderboard } from './leaderboard';
 import { rememberMoment, takeMoment } from './linked-moment';
 import { settingFor } from './load';
 import { Menu } from './menu';
@@ -130,6 +131,8 @@ export function Overlay({ office, stage, problems, frame }: Props) {
           ★ {viewing.value.caption || 'Untitled'} · {when(viewing.value.createdAt)}
           {viewing.value.by ? ` · saved by ${viewing.value.by}` : ''}
         </div>
+      ) : office.settings.features.leaderboard ? (
+        <Leaderboard />
       ) : null}
       {panel.value === 'moments' ? (
         <Moments

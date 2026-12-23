@@ -9,7 +9,7 @@ import { OPENCODE_ASK_MS, OPENCODE_CAN, opencodeTranslator, settleWithin } from 
 import { type ChatMessage, cleanLine, createChat, fetchRequest, MAX_COMMAND, MAX_TEXT } from './src/chat.ts';
 import { buildEvent, deadline, EVENTS, type OfficeEvent, send, sessionHash } from './src/events.ts';
 import { connectPath, joinPath, LINK_ROUTES, readLink, signInPath } from './src/links.ts';
-import { configFileCandidates, parseOffice, sentence, settingsFromFile } from './src/office.ts';
+import { configFileCandidates, done, news, parseOffice, sentence, settingsFromFile } from './src/office.ts';
 import { parseArgs } from './src/report.ts';
 import { isPlainHttp } from './src/server.ts';
 import { loadMcp, loadSettings } from './src/settings.ts';
@@ -574,6 +574,30 @@ describe('the office chat client', () => {
     expect(chat.state.status).toBe('off');
     expect(await chat.send('hello')).toEqual({ ok: false, problem: 'Not sent: run connect first.' });
     expect(await chat.personalLink()).toEqual({ problem: 'No link: run connect first.' });
+  });
+
+  test('what pops up: a throw at you first, a throw at a colleague never', () => {
+    const me = { id: 1, name: 'Ada' };
+    const act = (id: number, by: number, targetId: number | undefined, action: string, text: string) => ({
+      ...msg(id, by, text),
+      action,
+      targetId,
+    });
+    const atMe = act(1, 2, 1, 'tomato', 'threw a tomato at Ada');
+    const atCleo = act(2, 2, 3, 'tomato', 'threw a tomato at Cleo');
+    expect(news([atMe, atCleo, msg(3, 2, 'hi')], me)).toEqual({ text: 'Bob threw a tomato at you', poke: true });
+    expect(news([msg(1, 2, 'hi'), atCleo], me)).toEqual({ text: 'Bob: hi', poke: false });
+    expect(news([atCleo], me)).toBeNull();
+    // An older server, which does not say at whom.
+    expect(news([act(1, 2, undefined, 'tomato', 'threw a tomato at Ada')], me)).toEqual({
+      text: 'Bob threw a tomato at Ada',
+      poke: false,
+    });
+    expect(done(act(1, 2, 1, 'coffee', 'brought Ada a coffee'), me)).toBe('brought you a coffee');
+    // An action this client does not know yet, and one at your own agent.
+    expect(done(act(1, 2, 1, 'pie', 'threw a pie at Ada'), me)).toBe('threw a pie at Ada');
+    const own = act(1, 1, 1, 'tomato', 'threw a tomato at their own agent');
+    expect(done(own, me)).toBe('threw a tomato at their own agent');
   });
 
   test('/office words, sentences, and finding the settings file without Node', () => {

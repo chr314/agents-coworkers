@@ -128,6 +128,29 @@ test('two screens of one office, opened apart, seat people alike and roll the sa
   await expect.poll(async () => (await look(adminPage)).people?.length).toBe(1);
 });
 
+test('an owner switches the leaderboard on, and it counts live', async ({ baseURL }) => {
+  const errors = watchErrors(adminPage);
+  const { settings } = await (await admin.request.get('/api/offices/main')).json();
+  const change = (leaderboard: boolean) =>
+    patch(admin.request, baseURL!, '/api/offices/main', {
+      settings: { ...settings, features: { ...settings.features, leaderboard } },
+    });
+  const event = (ev: string, ts: number) =>
+    post(admin.request, baseURL!, '/api/events', { v: 1, sid: 'ab'.repeat(8), ev, ts }, bobToken);
+  const board = adminPage.getByRole('complementary', { name: 'Leaderboard' });
+  await expect(board).toHaveCount(0);
+  await change(true);
+  await expect(board).toContainText('Nobody');
+  await event('stop', 2);
+  await expect(board.getByRole('listitem')).toContainText(/Bob\s*0:0[1-9]/);
+  await event('prompt', 3);
+  await expect(board.locator('.running')).toHaveCount(0);
+  await expect(board.getByRole('listitem')).toHaveCount(1);
+  await change(false);
+  await expect(board).toHaveCount(0);
+  expect(errors).toEqual([]);
+});
+
 test('the home page shows the office as it is, and leads into it', async () => {
   const errors = watchErrors(adminPage);
   await adminPage.goto('/new');

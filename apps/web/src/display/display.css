@@ -43,6 +43,7 @@
 .display .save,
 .display .viewing,
 .display .chat,
+.display .leaderboard,
 .display .who {
   position: fixed;
   z-index: 2;
@@ -89,6 +90,52 @@
   background: var(--panel);
   border: 2px solid var(--accent);
   border-radius: 4px;
+}
+
+/* For the wall screen too, so it stays while the controls are hidden. */
+.display .leaderboard {
+  left: 12px;
+  top: 12px;
+  width: 210px;
+  display: flex;
+  flex-direction: column;
+  padding: 8px 12px;
+  background: var(--panel);
+  border: 2px solid var(--line);
+  border-radius: var(--radius);
+  pointer-events: none;
+}
+
+.display .leaderboard p,
+.display .leaderboard ol {
+  margin: 6px 0 0;
+}
+
+.display .leaderboard ol {
+  padding: 0 0 0 18px;
+}
+
+.display .leaderboard li::marker {
+  color: var(--muted);
+}
+
+.display .leaderboard li b {
+  display: inline-block;
+  max-width: 100px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  vertical-align: bottom;
+}
+
+.display .leaderboard .time {
+  float: right;
+  font-variant-numeric: tabular-nums;
+  color: var(--muted);
+}
+
+.display .leaderboard .running .time {
+  color: var(--accent);
 }
 
 .display .save {
@@ -350,6 +397,11 @@
 }
 
 @media (max-width: 700px) {
+  /* Under the room, which is as wide as the window here, rather than over its desks. */
+  .display .leaderboard {
+    top: 60vw;
+  }
+
   .display .bar {
     max-width: calc(100vw - 24px);
   }

@@ -5,7 +5,7 @@ export const GAGS = ['chatter', 'cat', 'flyby', 'blackout', 'strike', 'slapstick
 export type Gag = (typeof GAGS)[number];
 
 /** Enforced by the server as well as hidden on the display. */
-export const FEATURES = ['chat', 'actions', 'moments', 'requests', 'agents', 'reading'] as const;
+export const FEATURES = ['chat', 'actions', 'moments', 'requests', 'agents', 'reading', 'leaderboard'] as const;
 export type Feature = (typeof FEATURES)[number];
 
 export const VISIBILITY = ['members', 'public'] as const;
@@ -30,6 +30,7 @@ export const OfficeSettings = Type.Object(
         requests: Type.Boolean(),
         agents: Type.Boolean(),
         reading: Type.Boolean(),
+        leaderboard: Type.Boolean(),
       },
       Strict,
     ),
@@ -55,7 +56,15 @@ export const DEFAULT_SETTINGS: OfficeSettings = {
   rig: 'human',
   pace: 1,
   visibility: 'members',
-  features: { chat: true, actions: true, moments: true, requests: true, agents: true, reading: false },
+  features: {
+    chat: true,
+    actions: true,
+    moments: true,
+    requests: true,
+    agents: true,
+    reading: false,
+    leaderboard: false,
+  },
   gags: { chatter: true, cat: true, flyby: true, blackout: true, strike: true, slapstick: true },
 };
 

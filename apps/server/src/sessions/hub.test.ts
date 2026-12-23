@@ -136,7 +136,13 @@ test('demo mode fills an office with pretend people who are nobody in the databa
   const { MemoryBus, MemoryLiveStore } = await import('./live.ts');
   const { Live } = await import('./runtime.ts');
   const { Demo } = await import('./demo.ts');
-  const live = new Live({ config: loadConfig({}), store: new MemoryLiveStore(), bus: new MemoryBus(), desksOf: desks });
+  const live = new Live({
+    config: loadConfig({}),
+    store: new MemoryLiveStore(),
+    bus: new MemoryBus(),
+    desksOf: desks,
+    hasLeaderboard: () => false,
+  });
   const demo = new Demo(live, 1);
   demo.open('office-1');
   // The first events of each pretend session come within its first few (pretend) seconds.

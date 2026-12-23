@@ -269,6 +269,42 @@ test(
   },
 );
 
+const thrown = (id: number, targetId: number, at: string) => ({
+  ...line(id, 2, 'Bob', `threw a tomato at ${at}`),
+  action: 'tomato',
+  targetId,
+});
+
+test(
+  'a throw at you pops up as a poke, whatever was said after it and with the pane open',
+  { options: OPTIONS },
+  async ($, on) => {
+    const { clock, toasts, shown } = office(on, [
+      { status: 200, body: { me: ME, messages: [] } },
+      { status: 200, body: { me: ME, messages: [thrown(30, 1, 'Ada'), line(31, 3, 'Cleo', 'lol')] } },
+    ]);
+    shown.isOpen = true;
+
+    await $.session.start({ cwd: '/', surface: 'terminal', isInteractive: true });
+    await clock.advance(400);
+
+    expect(toasts).toEqual(['Bob threw a tomato at you']);
+  },
+);
+
+test('a throw at a colleague is counted, not popped up', { options: OPTIONS }, async ($, on) => {
+  const { clock, toasts, statuses } = office(on, [
+    { status: 200, body: { me: ME, messages: [] } },
+    { status: 200, body: { me: ME, messages: [thrown(30, 3, 'Cleo')] } },
+  ]);
+
+  await $.session.start({ cwd: '/', surface: 'terminal', isInteractive: true });
+  await clock.advance(400);
+
+  expect(toasts).toEqual([]);
+  expect(statuses.at(-1)).toBe('Office chat: 1 new (/office)');
+});
+
 test('when the server will not do it, its reason is shown and the line stays', { options: OPTIONS }, async ($, on) => {
   const { clock, calls } = office(on, [{ status: 200, body: { me: ME, messages: [] } }], () => ({
     status: 409,
