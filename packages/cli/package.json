@@ -1,6 +1,6 @@
 {
   "name": "@agents-coworkers/cli",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Puts your Claude Code, Codex and OpenCode sessions on your team's pixel-art office screen, with the team chat in each of them. Sends only coarse status, never project names, prompts, commands or files.",
   "type": "module",
   "license": "MIT",

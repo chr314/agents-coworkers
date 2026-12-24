@@ -31,7 +31,7 @@ What follows is the environment, the office settings, and the first admin.
 | `STREAMS_PER_OFFICE` | `50` | office pages and wall screens that may be open on one office at once |
 | `STREAMS_PER_ADDRESS` | `20` | office pages and wall screens one address may have open at once |
 | `PLUGIN_SOURCE` | empty | where the Claude Code plugin is installed from by hand: a Git URL, or `owner/repo` on GitHub. The join page shows an install command with it |
-| `CONNECT_COMMAND` | `npx agents-coworkers@<this version>` | the command the join and connect pages tell people to run. Set it to hand out a build of your own: pack it (`bun pm pack` in `packages/cli`), put the file where teammates can fetch it, e.g. `npx --package=https://files.example.com/agents-coworkers-cli-0.1.0.tgz agents-coworkers` |
+| `CONNECT_COMMAND` | `npx agents-coworkers@<this version>` | the command the join and connect pages tell people to run. Set it to hand out a build of your own: pack it (`bun pm pack` in `packages/cli`), put the file where teammates can fetch it, e.g. `npx --package=https://files.example.com/agents-coworkers-cli-0.2.0.tgz agents-coworkers` |
 | `DEMO` | off | an address, such as `demo`: the server makes one more office there, `/demo`, with a pretend team in it, that anyone can watch; see [offices.md](offices.md#a-demo-office). `1`: the pretend team is in every office instead, new ones too, to see it work before anyone has connected. The team is in memory, never in the database |
 | `STALE_MINUTES` | `20` | a busy session silent this long is put to idle |
 | `EXPIRE_MINUTES` | `180` | a session silent this long leaves the office |

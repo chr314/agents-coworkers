@@ -5,7 +5,7 @@ import { Color, Nullable, type Static, Strict, Type } from './schema.ts';
 
 /** The npm package that connects a person's coding agents; the join page pins this version. */
 export const CLI_PACKAGE = 'agents-coworkers';
-export const CLI_VERSION = '0.1.0';
+export const CLI_VERSION = '0.2.0';
 
 export const SETUP_CODE_S = 30 * 60;
 export const SIGNIN_CODE_S = 120;

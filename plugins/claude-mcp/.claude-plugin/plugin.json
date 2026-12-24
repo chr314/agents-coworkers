@@ -1,6 +1,6 @@
 {
   "name": "agents-coworkers-mcp",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Lets Claude write in your team's agents-coworkers office: send a chat message, ask colleagues for help, a review, an answer or votes, and see how that is going. Signed as your agent; it cannot read the chat. Added only by npx agents-coworkers connect --mcp.",
   "homepage": "https://github.com/chr314/agents-coworkers",
   "repository": "https://github.com/chr314/agents-coworkers",

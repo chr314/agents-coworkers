@@ -17,7 +17,7 @@
     },
     "apps/server": {
       "name": "@agents-coworkers/server",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "dependencies": {
         "@agents-coworkers/core": "workspace:*",
         "@agents-coworkers/protocol": "workspace:*",
@@ -32,7 +32,7 @@
     },
     "apps/web": {
       "name": "@agents-coworkers/web",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "dependencies": {
         "@agents-coworkers/core": "workspace:*",
         "@agents-coworkers/engine": "workspace:*",
@@ -56,7 +56,7 @@
     },
     "packages/alias": {
       "name": "agents-coworkers",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "bin": {
         "agents-coworkers": "bin.js",
       },
@@ -66,7 +66,7 @@
     },
     "packages/cli": {
       "name": "@agents-coworkers/cli",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "bin": {
         "agents-coworkers": "dist/bin.js",
       },
@@ -76,14 +76,14 @@
     },
     "packages/core": {
       "name": "@agents-coworkers/core",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "devDependencies": {
         "@agents-coworkers/protocol": "workspace:*",
       },
     },
     "packages/engine": {
       "name": "@agents-coworkers/engine",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "dependencies": {
         "@agents-coworkers/protocol": "workspace:*",
         "pixi.js": "8.24.0",
@@ -91,7 +91,7 @@
     },
     "packages/protocol": {
       "name": "@agents-coworkers/protocol",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "dependencies": {
         "typebox": "1.4.12",
       },

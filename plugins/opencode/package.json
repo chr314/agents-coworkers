@@ -1,6 +1,6 @@
 {
   "name": "@agents-coworkers/opencode",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Puts your OpenCode sessions on your team's agents-coworkers office screen, with the office chat in OpenCode. Sends only coarse status, never project names, prompts, commands or files.",
   "type": "module",
   "license": "MIT",

@@ -1,6 +1,6 @@
 {
   "name": "agents-coworkers",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Runs @agents-coworkers/cli, which puts your Claude Code, Codex and OpenCode sessions on your team's pixel-art office screen.",
   "type": "module",
   "license": "MIT",

@@ -1,6 +1,6 @@
 {
   "name": "@agents-coworkers/core",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "What every agents-coworkers integration shares, with no dependencies: the status events and the adapters that make them from Claude Code, Codex and OpenCode, the hook entry point, and the office chat client.",
   "type": "module",
   "license": "MIT",

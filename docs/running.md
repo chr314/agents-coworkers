@@ -54,7 +54,7 @@ name: agents-coworkers
 
 services:
   office:
-    image: ghcr.io/chr314/agents-coworkers:0.1.0
+    image: ghcr.io/chr314/agents-coworkers:0.2.0
     restart: unless-stopped
     ports:
       - "127.0.0.1:3000:3000"
@@ -98,7 +98,7 @@ Description=agents-coworkers
 
 [Container]
 ContainerName=office
-Image=ghcr.io/chr314/agents-coworkers:0.1.0
+Image=ghcr.io/chr314/agents-coworkers:0.2.0
 PublishPort=127.0.0.1:3000:3000
 Volume=office-data:/data
 Environment=OFFICES=single
@@ -203,7 +203,7 @@ volume and folder, and another port: `init --name staging --port 3001` writes
    ```yaml
    services:
      office:
-       image: ghcr.io/chr314/agents-coworkers:0.1.0
+       image: ghcr.io/chr314/agents-coworkers:0.2.0
        environment:
          - SERVICE_URL_OFFICE_3000
          - PUBLIC_URL=${SERVICE_URL_OFFICE}
