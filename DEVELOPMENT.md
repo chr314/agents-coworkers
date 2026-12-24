@@ -69,9 +69,10 @@ docs               the handbook, the only copy of it: apps/web/handbook.ts makes
 Every pull request and push to `main` runs `.github/workflows/ci.yml`: lint,
 types and unit tests; the pages in a browser; the Claude Code plugin's checks;
 the four npm packages packed, installed in an empty folder and run on Node 22
-and 26 (and on macOS and Windows); the CLI's tests on macOS and Windows; and the
-server image built and started on Intel and ARM. On a public repository all of
-it is free. `scripts/ci/` holds the checks it runs, which also work locally:
+and 26 (and on Windows); the CLI's tests on Windows; and the server image built
+and started on Intel and ARM. The same on macOS is `macos.yml`, which may fail
+and which no release waits for: GitHub often has no Mac free. On a public
+repository all of it is free. `scripts/ci/` holds the checks it runs, which also work locally:
 
 ```sh
 bash scripts/ci/pack.sh out/packages            # the npm packages, as published
@@ -86,21 +87,28 @@ together (a test checks that they agree).
 
 ### Releasing
 
-1. Give the new version to the four packages (`packages/core`, `packages/cli`,
-   `packages/alias`, `plugins/opencode`), to the two of them that `packages/cli` and
-   `packages/alias` depend on, to both Claude Code plugins
-   (`.claude-plugin/plugin.json` in `plugins/claude` and `plugins/claude-mcp`), and to `CLI_VERSION` in
-   `packages/protocol/src/api.ts`, and its `0.2` to the image in `docs/running.md`;
-   tests check they agree. Merge it to `main`.
-2. Tag that commit and push the tag: `git tag v0.2.0 && git push origin v0.2.0`.
+On `main`, with everything committed:
 
-`.github/workflows/release.yml` then runs the whole of CI on the tagged commit,
+```sh
+bun run release    # asks which version; or say it: bun run release minor
+```
+
+[bumpp](https://github.com/antfu-collective/bumpp) writes the new version in the
+files `bump.config.ts` lists (tests check they agree), runs lint, types and unit
+tests, commits, tags and pushes. If a check fails, nothing is committed:
+`git checkout .` puts the files back. Then approve the release on GitHub, where
+it waits for you once its checks have passed.
+
+`.github/workflows/release.yml` runs the whole of CI on the tagged commit,
 builds the server image and the npm packages once, tries exactly those, and
 only then publishes them: the image as `:0.2.0`, `:0.2` and `:latest`, the
-packages on npm. A tag with a dash, such as `v0.2.0-rc.1`, is a pre-release:
-no `:latest`, and npm's `next` instead of `latest`. If anything fails, nothing
-is published; a run that fails part way through publishing can be re-run, and
-goes on where it stopped.
+packages on npm. Last, it makes the GitHub release; its notes list the pull
+requests since the one before, and link to all changes. If anything fails before
+publishing, nothing is published; a run that fails part way through can be
+re-run, and goes on where it stopped.
+
+A tag with a dash, such as `v0.2.0-rc.1`, is a pre-release: no `:latest`, and
+npm's `next` instead of `latest`.
 
 npm takes the packages by trusted publishing: no token is kept anywhere.
 
@@ -108,7 +116,7 @@ npm takes the packages by trusted publishing: no token is kept anywhere.
 
 On GitHub, in the repository's settings:
 
-- **Rules**: for `main`, require pull requests and the CI checks to pass; for tags `v*`, only you may create them.
+- **Rules**: for `main`, require pull requests and the CI checks to pass, but let yourself bypass that, as `bun run release` pushes to it; for tags `v*`, only you may create them.
 - **Environments**: add one called `release`, limited to tags `v*`. Add yourself as a required reviewer to approve each release before it publishes.
 - **Actions, General**: workflow permissions "Read repository contents".
 - **Security**: switch on private vulnerability reporting, which [SECURITY.md](SECURITY.md) sends people to.
@@ -121,4 +129,4 @@ goes like this:
 2. Download `release-packages` from that run (the packages it built and tried), and publish them yourself, in this order: `npm login`, then `npm publish <file> --access public` for `agents-coworkers-core-*.tgz`, `agents-coworkers-cli-*.tgz`, `agents-coworkers-*.tgz` and `agents-coworkers-opencode-*.tgz`.
 3. On npmjs.com, for each of the four packages, under Settings, Trusted publishing: add GitHub Actions with this repository, the workflow `release.yml` and the environment `release`. Then, under Publishing access, choose to require two-factor authentication and disallow tokens.
 
-From the second release on, the tag is all it takes.
+From the second release on, `bun run release` is all it takes.

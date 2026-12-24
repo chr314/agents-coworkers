@@ -568,9 +568,9 @@ test('the handbook: from its first page to a heading in another, and its Markdow
   await page.goto('/docs/running#backup-with-podman');
   await expect(page.getByText('podman volume export')).toBeInViewport();
   await expect(page.getByText('loginctl enable-linger')).toBeVisible();
-  await expect(page.getByText('docker compose pull')).toBeHidden();
+  await expect(page.getByText('Save this as compose.yaml')).toBeHidden();
   await page.getByRole('radio', { name: 'Docker' }).first().check();
-  await expect(page.getByText('docker compose pull')).toBeVisible();
+  await expect(page.getByText('Save this as compose.yaml')).toBeVisible();
   await expect(page.getByText('podman volume export')).toBeHidden();
   await page.goto('/docs/nothing');
   await expect(page.getByRole('heading', { name: 'Nothing here' })).toBeVisible();

@@ -23,7 +23,7 @@ will change, and asks which ones to connect (`--only` picks them up front,
 
 | Agent       | What connect does |
 | ----------- | ----------------- |
-| Claude Code | installs the agents-coworkers plugin from github.com/chr314/agents-coworkers (Claude Code then keeps it up to date; without GitHub, from the copy in this package) and saves the server address and your token in its settings, the token in Claude Code's secret store. `/office` is the team chat |
+| Claude Code | installs the agents-coworkers plugin from github.com/chr314/agents-coworkers (Claude Code can keep it up to date if you switch on auto-update for it in `/plugin`; without GitHub, from the copy in this package) and saves the server address and your token in its settings, the token in Claude Code's secret store. `/office` is the team chat |
 | Codex       | adds hooks to `~/.codex/hooks.json`, keeping a copy of the file as it was. Codex runs them once you trust them: type `/hooks` in Codex. Codex has no place for a chat: run `npx agents-coworkers chat` beside it |
 | OpenCode    | adds the plugin folder `~/.config/opencode/plugins/agents-coworkers/`, with `/office` as the team chat |
 

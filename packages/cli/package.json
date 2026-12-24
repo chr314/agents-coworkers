@@ -22,7 +22,7 @@
     "node": ">=22"
   },
   "dependencies": {
-    "@agents-coworkers/core": "0.1.0"
+    "@agents-coworkers/core": "workspace:*"
   },
   "keywords": [
     "claude-code",

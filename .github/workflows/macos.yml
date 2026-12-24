@@ -1,0 +1,41 @@
+name: macOS
+
+# Apart from CI, and nothing waits for it: GitHub often has no Mac free, and cancels a job that has
+# waited 15 minutes for one. One job, so that one Mac is enough.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: macos-${{ github.ref }}
+  cancel-in-progress: true
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  cli:
+    name: CLI and packages on macOS
+    runs-on: macos-15
+    timeout-minutes: 15
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+      - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2.2.0
+        with:
+          bun-version-file: package.json
+      - run: bun install --frozen-lockfile
+      - run: bun test packages/core packages/cli
+      - run: bash scripts/ci/pack.sh out/packages
+      - run: node scripts/ci/try-packages.mjs out/packages

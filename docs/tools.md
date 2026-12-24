@@ -52,7 +52,7 @@ will change, and asks about each (`--only codex,opencode` picks them up front,
 
 | Agent | What changes | Then |
 |---|---|---|
-| Claude Code | the agents-coworkers plugin is installed from this project's GitHub marketplace, so Claude Code updates it itself (from the copy `connect` carries, in `~/.local/share/agents-coworkers/claude`, when GitHub cannot be reached; left where it is when it was installed from elsewhere). Its two options are filled in: the server address in Claude Code's settings, the token in its secret store, passed on stdin, never on a command line | start a new session |
+| Claude Code | the agents-coworkers plugin is installed from this project's GitHub marketplace, where Claude Code can [update it by itself](running.md#updating-teammates-agents) if you switch that on (from the copy `connect` carries, in `~/.local/share/agents-coworkers/claude`, when GitHub cannot be reached; left where it is when it was installed from elsewhere). Its two options are filled in: the server address in Claude Code's settings, the token in its secret store, passed on stdin, never on a command line | start a new session |
 | Codex | 13 hooks are added to `$CODEX_HOME/hooks.json` (`~/.codex/hooks.json`). Hooks of your own stay; the file as it was is kept as `hooks.json.before-agents-coworkers` | type `/hooks` in Codex and trust the agents-coworkers hooks: Codex skips a hook until it is trusted |
 | OpenCode | the plugin folder `~/.config/opencode/plugins/agents-coworkers/` (status, and the chat in its TUI), which OpenCode loads by itself. Nothing in `opencode.json` changes. When `opencode.json` loads the npm package `@agents-coworkers/opencode` already, nothing is added: both would report every session twice | restart OpenCode |
 
@@ -276,8 +276,8 @@ while it differs.
 
 ### A build of your own
 
-To hand out a build of your own instead of the npm package, pack it (`npm pack`
-in `packages/cli`), put the file where teammates can fetch it and set
+To hand out a build of your own instead of the npm package, pack it (`bun pm
+pack` in `packages/cli`), put the file where teammates can fetch it and set
 `CONNECT_COMMAND` ([configuration.md](configuration.md#environment-variables)).
 
 ## Another agent

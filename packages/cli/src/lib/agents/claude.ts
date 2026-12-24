@@ -1,7 +1,7 @@
 /**
- * The plugin comes from the project's GitHub marketplace, so Claude Code keeps it
- * up to date itself; when GitHub cannot be reached, from the copy this package
- * carries. The token goes into Claude Code's secret store.
+ * The plugin comes from the project's GitHub marketplace, where Claude Code can
+ * update it by itself for those who switch that on; when GitHub cannot be reached,
+ * from the copy this package carries. The token goes into Claude Code's secret store.
  */
 import { cpSync, rmSync } from 'node:fs';
 import { join } from 'node:path';

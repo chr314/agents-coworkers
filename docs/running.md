@@ -54,7 +54,7 @@ name: agents-coworkers
 
 services:
   office:
-    image: ghcr.io/chr314/agents-coworkers:0.1
+    image: ghcr.io/chr314/agents-coworkers:0.1.0
     restart: unless-stopped
     ports:
       - "127.0.0.1:3000:3000"
@@ -85,8 +85,7 @@ docker compose up -d
 docker compose logs office    # the one-time admin link
 ```
 
-To update it later: `docker compose pull`, then `docker compose up -d`. `0.1` gets
-fixes only; for a newer version, change the number.
+To update it later: change the version in the file, then `docker compose up -d`.
 
 ### Podman
 
@@ -99,7 +98,7 @@ Description=agents-coworkers
 
 [Container]
 ContainerName=office
-Image=ghcr.io/chr314/agents-coworkers:0.1
+Image=ghcr.io/chr314/agents-coworkers:0.1.0
 PublishPort=127.0.0.1:3000:3000
 Volume=office-data:/data
 Environment=OFFICES=single
@@ -127,8 +126,8 @@ loginctl enable-linger        # keep it running while you are signed out
 podman logs office            # the one-time admin link
 ```
 
-To update it later: `podman pull ghcr.io/chr314/agents-coworkers:0.1`, then
-`systemctl --user restart office`.
+To update it later: change the version in the file, then
+`systemctl --user daemon-reload` and `systemctl --user restart office`.
 
 A Compose file, yours or the one `init` writes, works too, with `podman-compose`
 in place of `docker compose`.
@@ -204,7 +203,7 @@ volume and folder, and another port: `init --name staging --port 3001` writes
    ```yaml
    services:
      office:
-       image: ghcr.io/chr314/agents-coworkers:0.1
+       image: ghcr.io/chr314/agents-coworkers:0.1.0
        environment:
          - SERVICE_URL_OFFICE_3000
          - PUBLIC_URL=${SERVICE_URL_OFFICE}
@@ -288,8 +287,13 @@ take effect at once.
 
 ## Updating teammates' agents
 
-Each teammate runs `npx agents-coworkers connect` again (no link needed once
-connected). Claude Code also updates the plugin itself from this repository.
+Each teammate runs `npx agents-coworkers@latest connect` again (no link needed
+once connected), then starts a new session; in Claude Code `/reload-plugins`
+does too, and OpenCode has to be restarted.
+
+Claude Code can also update the plugin by itself, but does so only for those who
+switch it on: `/plugin`, then Marketplaces, agents-coworkers, and auto-update.
+
 If a Codex hook changed, Codex asks once, in `/hooks`, to trust it: it trusts
 a hook by its whole definition.
 

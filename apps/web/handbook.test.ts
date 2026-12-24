@@ -32,7 +32,7 @@ describe('the docs in this repository', () => {
       [...text.matchAll(/ghcr\.io\/chr314\/agents-coworkers:([\w.]+)/g)].map((m) => m[1]!),
     );
     expect(tags).not.toBeEmpty();
-    expect([...new Set(tags)]).toEqual([CLI_VERSION.split('.').slice(0, 2).join('.')]);
+    expect([...new Set(tags)]).toEqual([CLI_VERSION]);
   });
 
   test("the README's links lead somewhere too", async () => {

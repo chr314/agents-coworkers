@@ -97,7 +97,7 @@ test('the unscoped agents-coworkers package runs this same version', () => {
   const alias = join(import.meta.dir, '..', 'alias');
   const pkg = JSON.parse(readFileSync(join(alias, 'package.json'), 'utf8'));
   expect(pkg.version).toBe(CLI_VERSION);
-  expect(pkg.dependencies['@agents-coworkers/cli']).toBe(CLI_VERSION);
+  expect(pkg.dependencies['@agents-coworkers/cli']).toBe('workspace:*');
   const run = spawnSync(process.execPath, [join(alias, 'bin.js'), 'help'], { encoding: 'utf8' });
   expect(run.stdout).toStartWith(`agents-coworkers ${CLI_VERSION}:`);
 });

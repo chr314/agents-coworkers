@@ -21,6 +21,6 @@
     "node": ">=22"
   },
   "dependencies": {
-    "@agents-coworkers/cli": "0.1.0"
+    "@agents-coworkers/cli": "workspace:*"
   }
 }

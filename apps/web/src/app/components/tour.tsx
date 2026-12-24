@@ -83,7 +83,7 @@ const AGENTS: { mark: string; name: string; adds: string; chat: ComponentChildre
   {
     mark: 'claude',
     name: 'Claude Code',
-    adds: 'A plugin, which Claude Code keeps up to date by itself.',
+    adds: 'A plugin, which Claude Code can keep up to date by itself if you switch that on.',
     chat: (
       <>
         <code>/office</code> opens it in a pane, with buttons to answer requests. New messages pop up.

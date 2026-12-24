@@ -3,7 +3,8 @@ name: Release
 # A tag such as v0.1.0, on a commit of main, publishes that version: the server image as
 # ghcr.io/<owner>/<repo>:0.1.0, :0.1 and :latest, and to npm @agents-coworkers/core,
 # @agents-coworkers/cli, its short name agents-coworkers, and @agents-coworkers/opencode. A tag with a
-# dash (v0.2.0-rc.1) is a pre-release: no :latest, and npm's `next` instead of `latest`.
+# dash (v0.2.0-rc.1) is a pre-release: no :latest, and npm's `next` instead of `latest`. Last
+# comes the GitHub release, with GitHub's own notes. `bun run release` makes the tag.
 #
 # Everything is built once and tried as built, and only those same bytes are published, after the
 # whole of CI has passed on the tagged commit. npm takes them by trusted publishing, so there is no
@@ -154,7 +155,6 @@ jobs:
         include:
           - { os: ubuntu-24.04, node: 22 }
           - { os: ubuntu-24.04, node: 26 }
-          - { os: macos-15, node: 22 }
           - { os: windows-2025, node: 22 }
     runs-on: ${{ matrix.os }}
     timeout-minutes: 10
@@ -248,3 +248,19 @@ jobs:
             fi
             npm publish "$file" --access public --tag "$tag"
           done
+
+  github-release:
+    name: GitHub release
+    needs: [verify, publish]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      TAG: ${{ github.ref_name }}
+      PRERELEASE: ${{ needs.verify.outputs.prerelease }}
+    steps:
+      # A re-run may find it made already.
+      - run: gh release view "$TAG" || gh release create "$TAG" --verify-tag --generate-notes --prerelease="$PRERELEASE"

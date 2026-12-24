@@ -96,13 +96,9 @@ jobs:
       - uses: actions/dependency-review-action@bbc44d14a204704ccc493733616cd1e93a0321ec # v5.0.1
 
   cli:
-    name: CLI on ${{ matrix.os }}
-    strategy:
-      fail-fast: false
-      matrix:
-        # Linux runs these in `code`. Here: the paths, settings folders and browser opening of the others.
-        os: [macos-15, windows-2025]
-    runs-on: ${{ matrix.os }}
+    name: CLI on Windows
+    # Linux runs these in `code`, macOS in macos.yml. Here: the paths, settings folders and browser opening of Windows.
+    runs-on: windows-2025
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -146,7 +142,6 @@ jobs:
         include:
           - { os: ubuntu-24.04, node: 22 }
           - { os: ubuntu-24.04, node: 26 }
-          - { os: macos-15, node: 22 }
           - { os: windows-2025, node: 22 }
     runs-on: ${{ matrix.os }}
     timeout-minutes: 10

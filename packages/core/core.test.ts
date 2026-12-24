@@ -639,7 +639,8 @@ describe('the copies', () => {
     const cli = version('packages/cli/package.json');
     expect(version('packages/core/package.json')).toBe(cli);
     expect(JSON.parse(readFileSync(join(root, 'packages/cli/package.json'), 'utf8')).dependencies).toEqual({
-      '@agents-coworkers/core': cli,
+      // Becomes the exact version when packed.
+      '@agents-coworkers/core': 'workspace:*',
     });
     expect(version('plugins/claude/.claude-plugin/plugin.json')).toBe(cli);
     expect(version('plugins/claude-mcp/.claude-plugin/plugin.json')).toBe(cli);
