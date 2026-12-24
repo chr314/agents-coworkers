@@ -11,6 +11,6 @@
     "typecheck": "tsc -p ."
   },
   "dependencies": {
-    "typebox": "1.4.11"
+    "typebox": "1.4.12"
   }
 }

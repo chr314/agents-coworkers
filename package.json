@@ -23,9 +23,9 @@
     "simulate": "bun run apps/server/scripts/simulate.ts"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.11",
-    "@opencode/plugin": "2.6.6",
-    "@opencode/theme": "2.6.6",
+    "@biomejs/biome": "2.6.12",
+    "@opencode/plugin": "2.6.7",
+    "@opencode/theme": "2.6.7",
     "@opentui/solid": "0.9.19",
     "@types/bun": "1.5.0",
     "solid-js": "1.9.21",

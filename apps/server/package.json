@@ -12,10 +12,10 @@
   "dependencies": {
     "@agents-coworkers/core": "workspace:*",
     "@agents-coworkers/protocol": "workspace:*",
-    "@hono/bun": "1.0.2",
+    "@hono/bun": "1.0.3",
     "@modelcontextprotocol/server": "2.6.0",
     "drizzle-orm": "0.45.4",
-    "hono": "5.0.4"
+    "hono": "5.0.5"
   },
   "devDependencies": {
     "drizzle-kit": "0.31.11"
