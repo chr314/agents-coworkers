@@ -270,11 +270,11 @@ export async function loginLink(server: string, token: string): Promise<{ url: s
 type Paint = (text: unknown) => string;
 
 export const color: Readonly<Record<'bold' | 'dim' | 'green' | 'yellow' | 'red', Paint>> = (() => {
-  const on = process.stdout.isTTY && !process.env.NO_COLOR;
+  const on = () => process.stdout.isTTY && !process.env.NO_COLOR;
   const paint =
     (code: number): Paint =>
     (text) =>
-      on ? `\x1b[${code}m${text}\x1b[0m` : String(text);
+      on() ? `\x1b[${code}m${text}\x1b[0m` : String(text);
   return { bold: paint(1), dim: paint(2), green: paint(32), yellow: paint(33), red: paint(31) };
 })();
 

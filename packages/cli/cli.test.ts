@@ -15,6 +15,9 @@ import { init } from './src/lib/init.ts';
 /** A file only its owner may read. Windows has no such mode: there the user's folder keeps others out. */
 const OWNER_ONLY = process.platform === 'win32' ? 0o666 : 0o600;
 
+// The same words whether the tests run in a terminal or not.
+process.env.NO_COLOR = '1';
+
 // Built first, as `npm pack` does: both packages' dist/, and what the package hands out (the Claude
 // marketplace, the OpenCode plugin) in assets/.
 buildPackages();
