@@ -32,7 +32,10 @@ export type ChatMessage = {
 
 export type RequestPerson = { id: number; name: string };
 
-/** A request this person may see, as the poll hands it out; closed ones stay for a day. */
+/**
+ * A request this person may see, as the poll hands it out; closed ones stay for a day. Only fields of
+ * the protocol's `RequestView`, so that the web page can hand one of those to the rules in requests.ts.
+ */
 export type OfficeRequest = {
   id: number;
   /** help, review, question or poll. */
@@ -40,15 +43,19 @@ export type OfficeRequest = {
   /** open, returned, taken, solved, cancelled or expired. */
   state: string;
   from: RequestPerson;
-  /** Their agent made it for them. */
-  byAgent?: boolean;
+  /** `agent` when their agent made it for them. */
+  source?: string;
   /** That agent gets to read the replies. */
   agentReads?: boolean;
   /** null: asked of everyone. */
   to: RequestPerson | null;
   takenBy: RequestPerson | null;
+  /** Whom `to` named instead when they passed it back. */
+  suggested?: RequestPerson | null;
   text: string;
   choices: string[] | null;
+  /** When `to` opened it. */
+  seenAt?: number | null;
   /** When whoever took it gets to it; server time. */
   startsAt: number | null;
   closedBy: RequestPerson | null;
@@ -137,12 +144,14 @@ export function toRequest(value: unknown): OfficeRequest | null {
     kind: r.kind,
     state: r.state,
     from,
-    ...(r.source === 'agent' ? { byAgent: true } : {}),
+    ...(r.source === 'agent' ? { source: 'agent' } : {}),
     ...(r.agentReads === true ? { agentReads: true } : {}),
     to: person(r.to),
     takenBy: person(r.takenBy),
+    suggested: person(r.suggested),
     text: r.text,
     choices: Array.isArray(r.choices) ? r.choices.filter((c): c is string => typeof c === 'string') : null,
+    seenAt: typeof r.seenAt === 'number' ? r.seenAt : null,
     startsAt: typeof r.startsAt === 'number' ? r.startsAt : null,
     closedBy: person(r.closedBy),
     thanked: r.thanked === true,

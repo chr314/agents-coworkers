@@ -1,4 +1,15 @@
 import {
+  askInstead,
+  LATER_MIN,
+  later,
+  openRequests,
+  REQUEST_KINDS,
+  type RequestAction,
+  requestActions,
+  requestGroup,
+  requestStatus,
+} from '@agents-coworkers/core/requests';
+import {
   agentOf,
   isActive,
   KINDS,
@@ -28,15 +39,6 @@ const keep = (r: RequestView) => {
     : [...requests.value, r];
 };
 
-const KIND_LABELS: Record<RequestKind, { tab: string; placeholder: string }> = {
-  help: { tab: 'Help', placeholder: 'What are you stuck on?' },
-  review: { tab: 'Review', placeholder: 'What should they look at?' },
-  question: { tab: 'Question', placeholder: 'What do you want to know?' },
-  poll: { tab: 'Poll', placeholder: 'What should people choose?' },
-};
-
-const LATER_MIN = [15, 30, 60, 120];
-
 const answered = (r: RequestView, me: number) => r.replies.some((x) => x.by.id === me);
 
 /** It waits for something only this person can do. */
@@ -47,10 +49,6 @@ export function needsMe(r: RequestView, me: number): boolean {
   return KINDS[r.kind].shape === 'claim' || !answered(r, me);
 }
 
-/** Someone else says it is solved: the asker may thank them, or say it is not. */
-const toConfirm = (r: RequestView, me: number) =>
-  r.from.id === me && r.state === 'solved' && !r.thanked && r.takenBy !== null;
-
 export function summary(r: RequestView, me: number): string {
   const { wants } = KINDS[r.kind];
   if (r.from.id === me) return `Your ${r.kind} request was passed back`;
@@ -58,22 +56,10 @@ export function summary(r: RequestView, me: number): string {
   return `${r.from.name} asks you for ${wants}`;
 }
 
-function status(r: RequestView, me: number): string {
-  const taker = r.takenBy?.id === me ? 'You' : r.takenBy?.name;
-  const to = r.to?.id === me ? 'you' : r.to?.name;
-  switch (r.state) {
-    case 'open':
-      if (r.to === null) return 'Open to everyone';
-      return `Waiting for ${to}${r.seenAt !== null && r.from.id === me ? ', who has seen it' : ''}`;
-    case 'returned':
-      return r.suggested ? `${to} can't. They suggest ${r.suggested.name}` : `${to} can't right now`;
-    case 'taken':
-      return (r.startsAt ?? 0) > Date.now()
-        ? `${taker} will start around ${when(r.startsAt!)}`
-        : `${taker} ${taker === 'You' ? 'are' : 'is'} on it`;
-    default:
-      return taker ? `Solved with ${taker === 'You' ? 'you' : taker}` : 'Closed';
-  }
+function status(r: RequestView, me: Person): string {
+  const said = requestStatus(r, me);
+  if (said !== '') return said[0]!.toUpperCase() + said.slice(1);
+  return r.to === null ? 'Open to everyone' : `Waiting for ${r.to.id === me.id ? 'you' : r.to.name}`;
 }
 
 export function Requests({
@@ -85,19 +71,19 @@ export function Requests({
   wanted: number | null;
   onClose: () => void;
 }) {
-  const me = office.me!.id;
+  const me = office.me!;
   const asking = useSignal(false);
   const people = useQuery({ queryKey: ['people', office.slug], queryFn: () => api.people(office.slug) });
-  const others = (people.data ?? []).filter((p) => p.id !== me);
+  const others = (people.data ?? []).filter((p) => p.id !== me.id);
   useKey('escape', () => (asking.value ? (asking.value = false) : onClose()));
 
-  const active = requests.value.filter((r) => isActive(r.state));
-  const mine = requests.value.filter((r) => r.from.id === me && (isActive(r.state) || toConfirm(r, me)));
-  const forMe = active.filter((r) => r.from.id !== me && (r.to?.id === me || r.takenBy?.id === me));
-  const rest = active.filter((r) => r.from.id !== me && !forMe.includes(r));
+  const open = openRequests(requests.value, me);
+  const forMe = open.filter((r) => requestGroup(r, me) === 'forMe');
+  const mine = open.filter((r) => requestGroup(r, me) === 'mine');
+  const rest = open.filter((r) => requestGroup(r, me) === 'office');
 
   // The asker is told once their colleague has it in front of them.
-  const unseen = forMe.filter((r) => r.to?.id === me && r.seenAt === null).map((r) => r.id);
+  const unseen = forMe.filter((r) => r.to?.id === me.id && r.seenAt === null).map((r) => r.id);
   useEffect(() => {
     for (const id of unseen) api.request(office.slug, id, { op: 'seen' }).then(keep, () => {});
   }, [unseen.join()]);
@@ -132,15 +118,13 @@ export function Requests({
         {group('For you', forMe)}
         {group('You asked', mine)}
         {group('In the office', rest)}
-        {forMe.length + mine.length + rest.length === 0 && !asking.value ? (
-          <p class="muted">Nobody is asking for anything.</p>
-        ) : null}
+        {open.length === 0 && !asking.value ? <p class="muted">Nobody is asking for anything.</p> : null}
       </div>
     </aside>
   );
 }
 
-function Request(props: { slug: string; r: RequestView; me: number; others: Person[]; wanted: boolean }) {
+function Request(props: { slug: string; r: RequestView; me: Person; others: Person[]; wanted: boolean }) {
   const { slug, r, me, others, wanted } = props;
   const busy = useSignal(false);
   const reply = useSignal('');
@@ -168,24 +152,16 @@ function Request(props: { slug: string; r: RequestView; me: number; others: Pers
     if (text !== '' && (await act({ op: 'reply', text }))) reply.value = '';
   };
 
-  const own = r.from.id === me;
-  const claim = KINDS[r.kind].shape === 'claim';
-  const mineToTake = !own && claim && r.state === 'open' && (r.to === null || r.to.id === me);
-  const holding = !own && r.state === 'taken' && r.takenBy?.id === me;
-  const askedByName = mineToTake && r.to !== null;
+  const own = r.from.id === me.id;
+  const actions = requestActions(r, me);
   const talk = r.replies.filter((x) => x.text !== null);
-  const button = (label: string, op: RequestOp, kind?: 'primary' | 'danger') => (
-    <Button kind={kind} disabled={busy.value} onClick={() => void act(op)}>
-      {label}
-    </Button>
-  );
 
   return (
     <article class={`request${wanted ? ' current' : ''}`} ref={card}>
       <div class="spread">
         <strong>
           {r.source === 'agent' ? (own ? 'Your agent' : agentOf(r.from.name)) : own ? 'You' : r.from.name} ·{' '}
-          {KIND_LABELS[r.kind].tab}
+          {REQUEST_KINDS.find((k) => k.kind === r.kind)?.label}
         </strong>
         <small class="muted">{when(r.createdAt)}</small>
       </div>
@@ -194,7 +170,7 @@ function Request(props: { slug: string; r: RequestView; me: number; others: Pers
       {r.agentReads ? <small class="muted">{own ? 'Your agent' : agentOf(r.from.name)} reads the replies</small> : null}
 
       {r.choices ? (
-        <Choices r={r} me={me} busy={busy.value} vote={(choice) => void act({ op: 'reply', choice })} />
+        <Choices r={r} me={me.id} busy={busy.value} vote={(choice) => void act({ op: 'reply', choice })} />
       ) : null}
       {talk.length > 0 ? (
         <div class="thread">
@@ -207,59 +183,19 @@ function Request(props: { slug: string; r: RequestView; me: number; others: Pers
       ) : null}
 
       <div class="row">
-        {mineToTake ? button("I'm on it", { op: 'take' }, 'primary') : null}
-        {askedByName || holding ? button('Done', { op: 'done' }, holding ? 'primary' : undefined) : null}
-        {askedByName || holding ? button("I can't", { op: 'pass' }) : null}
-        {mineToTake ? (
-          <Pick
-            label="Later…"
-            disabled={busy.value}
-            options={LATER_MIN.map((m) => [
-              String(m),
-              m < 60 ? `In ${m} min` : m === 60 ? 'In an hour' : `In ${m / 60} hours`,
-            ])}
-            onPick={(m) => void act({ op: 'take', inMinutes: Number(m) })}
-          />
-        ) : null}
-
-        {own && isActive(r.state) ? (
-          <>
-            {button(claim ? 'Solved' : 'Close it', { op: 'done' }, r.state === 'returned' ? undefined : 'primary')}
-            {r.kind === 'poll' ? null : (
-              <Pick
-                label="Ask someone else…"
-                disabled={busy.value}
-                options={[
-                  ...(r.to === null && r.state === 'open' ? [] : [['all', 'Everyone'] as [string, string]]),
-                  ...others
-                    .filter((p) => p.id !== r.to?.id)
-                    .map((p): [string, string] => [
-                      String(p.id),
-                      p.id === r.suggested?.id ? `${p.name} (suggested)` : p.name,
-                    ]),
-                ]}
-                onPick={(to) => void act({ op: 'redirect', to: to === 'all' ? null : Number(to) })}
-              />
-            )}
-            {button('Cancel it', { op: 'cancel' }, 'danger')}
-          </>
-        ) : null}
-        {toConfirm(r, me) ? (
-          <>
-            {button(`Thank ${r.takenBy!.name}`, { op: 'thanks' }, 'primary')}
-            {r.closedBy?.id === r.takenBy!.id ? button('Still stuck', { op: 'stuck' }) : null}
-          </>
-        ) : null}
+        {actions.map((a) => (
+          <Action key={a.key} action={a} r={r} me={me} others={others} busy={busy.value} act={act} />
+        ))}
       </div>
 
-      {isActive(r.state) && r.kind !== 'poll' ? (
+      {actions.some((a) => 'needs' in a && a.needs === 'text') ? (
         <form class="reply" onSubmit={send}>
           <input
             type="text"
             maxLength={MAX_REPLY_TEXT}
             autocomplete="off"
             aria-label="Reply"
-            placeholder={own || claim ? 'Reply' : 'Your answer'}
+            placeholder={own || KINDS[r.kind].shape === 'claim' ? 'Reply' : 'Your answer'}
             value={reply.value}
             onInput={(e) => (reply.value = e.currentTarget.value)}
           />
@@ -270,6 +206,60 @@ function Request(props: { slug: string; r: RequestView; me: number; others: Pers
       ) : null}
     </article>
   );
+}
+
+/** One thing this person can do with it. Votes and replies are not here: they have places of their own. */
+function Action(props: {
+  action: RequestAction;
+  r: RequestView;
+  me: Person;
+  others: Person[];
+  busy: boolean;
+  act: (op: RequestOp) => Promise<boolean>;
+}) {
+  const { action, r, me, others, busy, act } = props;
+  if ('op' in action) {
+    const { op } = action;
+    if (op.op === 'reply') return null;
+    // One's own is mostly here to be closed, unless it came back and needs somebody else.
+    const main = action.main || (op.op === 'done' && r.from.id === me.id && r.state !== 'returned');
+    return (
+      <Button
+        kind={main ? 'primary' : op.op === 'cancel' ? 'danger' : undefined}
+        disabled={busy}
+        onClick={() => void act(op)}
+      >
+        {action.label}
+      </Button>
+    );
+  }
+  if (action.needs === 'minutes')
+    return (
+      <Pick
+        label={action.label}
+        disabled={busy}
+        options={LATER_MIN.map((m) => [String(m), `In ${later(m)}`])}
+        onPick={(m) => void act({ op: 'take', inMinutes: Number(m) })}
+      />
+    );
+  if (action.needs === 'person') {
+    const { everyone, people } = askInstead(r, others);
+    return (
+      <Pick
+        label={action.label}
+        disabled={busy}
+        options={[
+          ...(everyone ? [['all', 'Everyone'] as [string, string]] : []),
+          ...people.map((p): [string, string] => [
+            String(p.id),
+            p.id === r.suggested?.id ? `${p.name} (suggested)` : p.name,
+          ]),
+        ]}
+        onPick={(to) => void act({ op: 'redirect', to: to === 'all' ? null : Number(to) })}
+      />
+    );
+  }
+  return null;
 }
 
 function Choices(props: { r: RequestView; me: number; busy: boolean; vote: (choice: number) => void }) {
@@ -361,9 +351,9 @@ function Ask({ slug, others, onClose }: { slug: string; others: Person[]; onClos
   return (
     <form class="ask" onSubmit={submit}>
       <div class="row">
-        {(Object.keys(KIND_LABELS) as RequestKind[]).map((k) => (
-          <Button key={k} aria-pressed={k === kind.value} onClick={() => (kind.value = k)}>
-            {KIND_LABELS[k].tab}
+        {REQUEST_KINDS.map((k) => (
+          <Button key={k.kind} aria-pressed={k.kind === kind.value} onClick={() => (kind.value = k.kind)}>
+            {k.label}
           </Button>
         ))}
       </div>
@@ -381,7 +371,10 @@ function Ask({ slug, others, onClose }: { slug: string; others: Person[]; onClos
         rows={3}
         maxLength={MAX_REQUEST_TEXT}
         aria-label="What you need"
-        placeholder={KIND_LABELS[kind.value].placeholder}
+        placeholder={
+          // A poll's choices have fields of their own here, so its one-line example does not fit.
+          poll ? 'What should people choose?' : REQUEST_KINDS.find((k) => k.kind === kind.value)?.placeholder
+        }
         value={text.value}
         onInput={(e) => (text.value = e.currentTarget.value)}
         ref={(el) => {

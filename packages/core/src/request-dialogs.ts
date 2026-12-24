@@ -5,6 +5,7 @@
 import type { Chat, Done, OfficeRequest, RequestPerson } from './chat.ts';
 import { short } from './office.ts';
 import {
+  askInstead,
   LATER_MIN,
   later,
   newRequest,
@@ -71,8 +72,8 @@ async function answer(chat: Chat, ui: Dialogs, r: OfficeRequest): Promise<Done |
       return minutes === undefined ? null : chat.act(r.id, { op: 'take', inMinutes: Number(minutes) });
     }
     case 'person': {
-      const others = (await chat.colleagues()).filter((p) => p.id !== r.to?.id || r.state !== 'open');
-      const to = await pickPerson(ui, 'Ask whom instead?', others, r.to !== null || r.state !== 'open');
+      const { people, everyone } = askInstead(r, await chat.colleagues());
+      const to = await pickPerson(ui, 'Ask whom instead?', people, everyone);
       return to === undefined ? null : chat.act(r.id, { op: 'redirect', to });
     }
     case 'text': {

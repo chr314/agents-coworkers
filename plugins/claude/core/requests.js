@@ -12,24 +12,44 @@ const isActive = (r) => r.state === 'open' || r.state === 'returned' || r.state 
 const isClaim = (r) => r.kind === 'help' || r.kind === 'review';
 /** A colleague marked it solved: the asker may thank them, or say it is not. */
 const isToConfirm = (r, me) => r.from.id === me.id && r.state === 'solved' && !r.thanked && r.takenBy !== null;
+const GROUPS = ['forMe', 'mine', 'office'];
+/** Whether it waits for this person, is their own, or is just going on in the office. */
+export function requestGroup(r, me) {
+    if (r.from.id === me.id)
+        return 'mine';
+    return r.takenBy?.id === me.id || (r.state === 'open' && r.to?.id === me.id) ? 'forMe' : 'office';
+}
 /** What waits for this person first, then what they asked, then the rest of the office's. */
 export function openRequests(list, me) {
     if (me === null)
         return [];
-    const rank = (r) => r.from.id === me.id ? 1 : r.takenBy?.id === me.id || (r.state === 'open' && r.to?.id === me.id) ? 0 : 2;
+    const rank = (r) => GROUPS.indexOf(requestGroup(r, me));
     return list.filter((r) => isActive(r) || isToConfirm(r, me)).sort((a, b) => rank(a) - rank(b) || a.id - b.id);
+}
+/** Whom the asker can put it to instead: anyone but whoever it is waiting for now. */
+export function askInstead(r, colleagues) {
+    const isWaiting = r.state === 'open';
+    return {
+        everyone: !isWaiting || r.to !== null,
+        people: colleagues.filter((p) => !isWaiting || p.id !== r.to?.id),
+    };
 }
 export function requestTitle(r, me) {
     const to = r.to === null ? 'everyone' : r.to.id === me?.id ? 'you' : r.to.name;
     return r.from.id === me?.id
-        ? `${r.byAgent ? 'Your agent' : 'You'} asked ${to} for ${wants(r.kind)}`
-        : `${r.from.name}${r.byAgent ? "'s agent" : ''}${r.agentReads ? ', which reads the replies,' : ''} asks ${to} for ${wants(r.kind)}`;
+        ? `${r.source === 'agent' ? 'Your agent' : 'You'} asked ${to} for ${wants(r.kind)}`
+        : `${r.from.name}${r.source === 'agent' ? "'s agent" : ''}${r.agentReads ? ', which reads the replies,' : ''} asks ${to} for ${wants(r.kind)}`;
 }
 /** Where it stands, or '' while it simply waits. */
 export function requestStatus(r, me, now = Date.now()) {
-    const taker = r.takenBy === null ? null : r.takenBy.id === me?.id ? 'you' : r.takenBy.name;
-    if (r.state === 'returned')
-        return `${r.to?.name ?? 'they'} can't right now`;
+    const named = (p) => (p === null ? null : p.id === me?.id ? 'you' : p.name);
+    const taker = named(r.takenBy);
+    if (r.state === 'open' && r.from.id === me?.id && r.to && r.seenAt)
+        return `${r.to.name} has seen it`;
+    if (r.state === 'returned') {
+        const instead = named(r.suggested ?? null);
+        return `${named(r.to) ?? 'they'} can't right now${instead ? `, try ${instead}` : ''}`;
+    }
     if (r.state === 'solved')
         return taker === null ? 'solved' : `solved with ${taker}`;
     if (r.state !== 'taken' || taker === null)

@@ -1,7 +1,23 @@
 import { expect, test } from 'bun:test';
-import type { Chat, NewRequest, OfficeRequest, RequestOp } from './src/chat.ts';
+import {
+  KINDS,
+  MAX_LATER_MIN,
+  REQUEST_KINDS as PROTOCOL_KINDS,
+  type RequestOp as ProtocolOp,
+  type RequestView,
+} from '@agents-coworkers/protocol';
+import { type Chat, type NewRequest, type OfficeRequest, type RequestOp, toRequest } from './src/chat.ts';
 import { requestDialogs } from './src/request-dialogs.ts';
-import { newRequest, openRequests, requestActions, requestStatus, requestTitle } from './src/requests.ts';
+import {
+  askInstead,
+  LATER_MIN,
+  newRequest,
+  openRequests,
+  REQUEST_KINDS,
+  requestActions,
+  requestStatus,
+  requestTitle,
+} from './src/requests.ts';
 
 const ada = { id: 1, name: 'Ada' };
 const bob = { id: 2, name: 'Bob' };
@@ -39,6 +55,39 @@ test('each person is offered what the server would let them do', () => {
   expect(keys({ ...solved, closedBy: bob }, bob)).toEqual(['thanks']);
   expect(keys({ ...solved, thanked: true }, bob)).toEqual([]);
   expect(keys(solved)).toEqual([]);
+});
+
+test('the kinds, ops and fields are those of the protocol, which the core cannot import', () => {
+  const op = (x: RequestOp): ProtocolOp => x;
+  const fields = (x: RequestView): OfficeRequest => x;
+  expect([op, fields]).toHaveLength(2);
+
+  expect(REQUEST_KINDS.map((k) => k.kind)).toEqual([...PROTOCOL_KINDS]);
+  for (const { kind, wants } of REQUEST_KINDS) {
+    expect<string>(wants).toBe(KINDS[kind].wants);
+    expect(keys(request({ kind })).includes('take')).toBe(KINDS[kind].shape === 'claim');
+  }
+  expect(Math.max(...LATER_MIN)).toBeLessThanOrEqual(MAX_LATER_MIN);
+});
+
+test('the asker hears it was seen, and whom to try when it comes back', () => {
+  const seen = toRequest({ ...request(), seenAt: 5 })!;
+  expect(requestStatus(seen, bob)).toBe('Ada has seen it');
+  expect(requestStatus(seen, ada)).toBe('');
+  expect(requestStatus(request(), bob)).toBe('');
+
+  const back = toRequest({ ...request({ state: 'returned' }), suggested: cleo })!;
+  expect(requestStatus(back, bob)).toBe("Ada can't right now, try Cleo");
+  expect(requestStatus(back, ada)).toBe("you can't right now, try Cleo");
+  expect(requestStatus(request({ state: 'returned' }), bob)).toBe("Ada can't right now");
+});
+
+test('it can be put to anyone but whoever has it in front of them now', () => {
+  const colleagues = [ada, cleo];
+  expect(askInstead(request(), colleagues)).toEqual({ everyone: true, people: [cleo] });
+  expect(askInstead(request({ to: null }), colleagues)).toEqual({ everyone: false, people: colleagues });
+  // Passed back, the same colleague may be asked again.
+  expect(askInstead(request({ state: 'returned' }), colleagues)).toEqual({ everyone: true, people: colleagues });
 });
 
 test('a poll shows its votes, and which is yours', () => {

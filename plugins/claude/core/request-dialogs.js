@@ -1,5 +1,5 @@
 import { short } from './office.js';
-import { LATER_MIN, later, newRequest, openRequests, REQUEST_KINDS, requestActions, requestStatus, requestTitle, } from './requests.js';
+import { askInstead, LATER_MIN, later, newRequest, openRequests, REQUEST_KINDS, requestActions, requestStatus, requestTitle, } from './requests.js';
 const ASK = 'ask';
 const EVERYONE = 'everyone';
 async function pickPerson(ui, title, people, everyone) {
@@ -38,8 +38,8 @@ async function answer(chat, ui, r) {
             return minutes === undefined ? null : chat.act(r.id, { op: 'take', inMinutes: Number(minutes) });
         }
         case 'person': {
-            const others = (await chat.colleagues()).filter((p) => p.id !== r.to?.id || r.state !== 'open');
-            const to = await pickPerson(ui, 'Ask whom instead?', others, r.to !== null || r.state !== 'open');
+            const { people, everyone } = askInstead(r, await chat.colleagues());
+            const to = await pickPerson(ui, 'Ask whom instead?', people, everyone);
             return to === undefined ? null : chat.act(r.id, { op: 'redirect', to });
         }
         case 'text': {

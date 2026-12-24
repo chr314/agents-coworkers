@@ -163,6 +163,12 @@ export class Hub {
     return [...this.entries.values()].filter((e) => e.person.id === personId).map((e) => e.id);
   }
 
+  /** Says again of everybody whether their agents wait. */
+  settleAll(now: number): void {
+    const people = new Map([...this.entries.values()].map((e) => [e.person.id, e.person]));
+    for (const person of people.values()) this.settle(person, now);
+  }
+
   private settle(person: LivePerson, now: number): void {
     const theirs = [...this.entries.values()].filter((e) => e.person.id === person.id).map((e) => e.session);
     this.opts.onWaiting?.(person, areWaiting(theirs), now);

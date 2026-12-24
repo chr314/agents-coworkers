@@ -34,7 +34,10 @@ export type RequestPerson = {
     id: number;
     name: string;
 };
-/** A request this person may see, as the poll hands it out; closed ones stay for a day. */
+/**
+ * A request this person may see, as the poll hands it out; closed ones stay for a day. Only fields of
+ * the protocol's `RequestView`, so that the web page can hand one of those to the rules in requests.ts.
+ */
 export type OfficeRequest = {
     id: number;
     /** help, review, question or poll. */
@@ -42,15 +45,19 @@ export type OfficeRequest = {
     /** open, returned, taken, solved, cancelled or expired. */
     state: string;
     from: RequestPerson;
-    /** Their agent made it for them. */
-    byAgent?: boolean;
+    /** `agent` when their agent made it for them. */
+    source?: string;
     /** That agent gets to read the replies. */
     agentReads?: boolean;
     /** null: asked of everyone. */
     to: RequestPerson | null;
     takenBy: RequestPerson | null;
+    /** Whom `to` named instead when they passed it back. */
+    suggested?: RequestPerson | null;
     text: string;
     choices: string[] | null;
+    /** When `to` opened it. */
+    seenAt?: number | null;
     /** When whoever took it gets to it; server time. */
     startsAt: number | null;
     closedBy: RequestPerson | null;

@@ -26,10 +26,14 @@ export type OfficeRequest = {
   kind: string;
   state: string;
   from: RequestPerson;
+  source?: string;
+  agentReads?: boolean;
   to: RequestPerson | null;
   takenBy: RequestPerson | null;
+  suggested?: RequestPerson | null;
   text: string;
   choices: string[] | null;
+  seenAt?: number | null;
   startsAt: number | null;
   closedBy: RequestPerson | null;
   thanked: boolean;

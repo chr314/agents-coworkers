@@ -67,6 +67,65 @@ describe('the leaderboard', () => {
     expect(o.sent()).toHaveLength(2);
   });
 
+  test('switched on, it counts whoever is waiting already, from then on', () => {
+    const o = office(false);
+    o.say(ada, 'stop');
+    o.say(bob, 'prompt', 'b');
+    o.tick(5 * MIN);
+    o.set(true);
+    o.tick(2 * MIN);
+    expect(o.time(ada)).toBe(2 * MIN);
+    expect(o.time(bob)).toBeNull();
+    // Saved again with something else changed, the clock runs on.
+    o.set(true);
+    o.tick(MIN);
+    expect(o.time(ada)).toBe(3 * MIN);
+  });
+
+  test('a background subagent that outlives the turn holds the clock only while it works', () => {
+    const o = office();
+    const state = () => {
+      const all = o.ctx.live.snapshot(o.main.id, o.ctx.now());
+      return all.t === 'snapshot' ? all.agents[0]?.state : undefined;
+    };
+    o.say(ada, 'prompt');
+    o.say(ada, 'subagent_start');
+    o.say(ada, 'subagent_start');
+    o.say(ada, 'stop');
+    o.say(ada, 'tool_start', 'a', { sub: true, cat: 'edit' });
+    o.say(ada, 'subagent_stop');
+    o.tick(4 * MIN);
+    expect(state()).toBe('working');
+    expect(o.time(ada)).toBeNull();
+    o.say(ada, 'subagent_stop');
+    expect(state()).toBe('idle');
+    o.tick(3 * MIN);
+    expect(o.time(ada)).toBe(3 * MIN);
+  });
+
+  test('a subagent that ends within the turn does not end the turn', () => {
+    const o = office();
+    o.say(ada, 'prompt');
+    o.say(ada, 'subagent_start');
+    o.say(ada, 'tool_start', 'a', { sub: true, cat: 'edit' });
+    o.say(ada, 'subagent_stop');
+    o.tick(3 * MIN);
+    expect(o.time(ada)).toBeNull();
+  });
+
+  test('a screen that connects just after midnight clears the board on all of them', () => {
+    const o = office();
+    o.say(ada, 'stop');
+    o.tick(3 * MIN);
+    o.say(ada, 'prompt');
+    const midnight = new Date(o.ctx.now()).setHours(24, 0, 5, 0);
+    o.tick(midnight - o.ctx.now());
+    const before = o.sent().length;
+    o.ctx.live.leaderboard(o.main.id, o.ctx.now());
+    o.ctx.live.sweep(o.ctx.now());
+    expect(o.sent().slice(before)).toMatchObject([{ people: [] }]);
+  });
+
   test('one wait counts for ten minutes at most, and the next one adds to it', () => {
     const o = office();
     o.say(ada, 'stop');
@@ -134,7 +193,8 @@ describe('the leaderboard', () => {
     expect(o.time(ada)).toBe(MIN);
     o.set(false);
     o.set(true);
-    expect(o.time(ada)).toBeNull();
+    // Still waiting, so counted again, from nothing.
+    expect(o.time(ada)).toBe(0);
   });
 
   test('goes to members and screens, not to visitors', () => {

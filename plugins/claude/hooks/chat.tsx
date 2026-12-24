@@ -24,6 +24,7 @@ import {
   TEXT,
 } from '../core/office.js';
 import {
+  askInstead,
   LATER_MIN,
   later,
   newRequest,
@@ -296,6 +297,7 @@ export const register: Register = (on, options) => {
               const status = requestStatus(r, state.me);
               const here = step !== null && step.what !== 'new' && step.id === r.id ? step.what : null;
               const id = `r${r.id}`;
+              const instead = askInstead(r, others);
               return (
                 <Box flexDirection="column">
                   <Text>
@@ -321,7 +323,7 @@ export const register: Register = (on, options) => {
                           onPress={() => void act($, r.id, { op: 'take', inMinutes: m })}
                         />
                       ))}
-                    {here === 'person' && (r.to !== null || r.state !== 'open') && (
+                    {here === 'person' && instead.everyone && (
                       <Button
                         key={`${id}-to-all`}
                         label="Everyone"
@@ -329,15 +331,13 @@ export const register: Register = (on, options) => {
                       />
                     )}
                     {here === 'person' &&
-                      others
-                        .filter((p) => p.id !== r.to?.id || r.state !== 'open')
-                        .map((p) => (
-                          <Button
-                            key={`${id}-to-${p.id}`}
-                            label={p.name}
-                            onPress={() => void act($, r.id, { op: 'redirect', to: p.id })}
-                          />
-                        ))}
+                      instead.people.map((p) => (
+                        <Button
+                          key={`${id}-to-${p.id}`}
+                          label={p.name}
+                          onPress={() => void act($, r.id, { op: 'redirect', to: p.id })}
+                        />
+                      ))}
                     {here !== null && back}
                   </Box>
                   {here === 'text' && 'Input' in ui && (

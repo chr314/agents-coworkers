@@ -15,7 +15,10 @@ export interface Session {
   /** Newest reporter timestamp seen; older events don't change state. */
   lastTs: number;
   lastSeen: number;
-  /** Its turn ended and the next prompt has not come. Not set for a session that only went silent. */
+  /**
+   * Its turn ended and the next prompt has not come, though a subagent may still be at work. Not set
+   * for a session that only went silent.
+   */
   waiting: boolean;
   resume: { state: AgentState; activity: Category | null; waiting: boolean } | null;
 }
@@ -80,6 +83,8 @@ export function reduce(s: Session, e: IngestEvent, now: number): ReduceResult {
       return result;
     case 'subagent_stop':
       s.subagents = Math.max(0, s.subagents - 1);
+      // The last one outlived the turn, and nothing else is going to end what it was seen doing.
+      if (s.subagents === 0 && s.waiting && s.state === 'working') endTurn(s, now);
       return result;
     case 'tool_start':
       s.toolCount += 1;
@@ -96,8 +101,10 @@ export function reduce(s: Session, e: IngestEvent, now: number): ReduceResult {
   // parent using that tool itself.
   if (e.sub && (e.ev === 'tool_start' || e.ev === 'tool_end' || e.ev === 'tool_fail')) {
     if (s.state === 'idle') {
+      const { waiting } = s;
       s.turnStartedAt ??= now;
       setState(s, 'working', 'subagent', now);
+      s.waiting = waiting;
     }
     return result;
   }

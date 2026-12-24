@@ -91,8 +91,11 @@ export class Live {
   leaderboard(officeId: string, now = Date.now()): ServerMessage | null {
     const board = this.board(officeId, now);
     if (!board) return null;
-    board.turn(now);
-    return { t: 'leaderboard', now, people: board.list() };
+    const turned = board.turn(now);
+    const message: ServerMessage = { t: 'leaderboard', now, people: board.list() };
+    // Whoever asks first after midnight must not be the only one to see it start over.
+    if (turned) this.publish(officeId, message);
+    return message;
   }
 
   private publishBoard(officeId: string, now: number): void {
@@ -102,8 +105,11 @@ export class Live {
 
   /** The office's settings or its room changed: displays load it again, and find everybody seated in it. */
   changed(officeId: string, now = Date.now()): void {
-    this.running.get(officeId)?.hub.reseat();
-    this.board(officeId, now);
+    const hub = this.running.get(officeId)?.hub;
+    hub?.reseat();
+    const isCounting = this.boards.has(officeId);
+    // Just switched on: whose agents wait already may send nothing more until their next prompt.
+    if (this.board(officeId, now) && !isCounting) hub?.settleAll(now);
     this.publish(officeId, { t: 'office', now });
   }
 
@@ -167,7 +173,7 @@ export class Live {
   }
 
   sweep(now = Date.now()): void {
-    for (const [id, board] of this.boards) if (board.turn(now)) this.publishBoard(id, now);
+    for (const id of this.boards.keys()) this.leaderboard(id, now);
     for (const [id, { hub, chat }] of this.running) {
       hub.sweep(now);
       const lastChat = chat.lastAt;
